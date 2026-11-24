@@ -2,17 +2,8 @@
 
 | League Name | Discord | About |
 |-------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[ccj](https://members.iracing.com/membersite/member/LeagueView.do?league=15560){:target="_blank"} | |fun |
-|[HNG League](https://members.iracing.com/membersite/member/LeagueView.do?league=15559){:target="_blank"} | | |
-|[RedgateSimRacingSeries](https://members.iracing.com/membersite/member/LeagueView.do?league=15558){:target="_blank"} | | |
-|[Veteran Administered League of Oval Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15562){:target="_blank"} | |Saturday night open setup racing |
-|[Switchback GT3 League](https://members.iracing.com/membersite/member/LeagueView.do?league=15563){:target="_blank"} |[Discord](https://discord.gg/ybA2Gcyc7m){:target="_blank"} |Welcome the the newest up\-and\-coming Australian GT3 League\! |
-|[TCR Race of Champions](https://members.iracing.com/membersite/member/LeagueView.do?league=15561){:target="_blank"} | | |
-|[Sparty Party Offseason Cup Series \(SPOCS\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15564){:target="_blank"} | |A fun offseason league using a lot of free or legacy tracks\. We will run from November to February using the Gen 6 cars\. Come in and join the fun\! |
-|[USSA \- GT3 SERIES \(OPEN SETUP\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15565){:target="_blank"} |[Discord](https://discord.gg/RqKED5Ua23){:target="_blank"} | |
-|[Fiftyone Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15566){:target="_blank"} | | |
 |[All Talk Racing Podcast Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15569){:target="_blank"} | | |
-|[CVRA Dirtcar Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15570){:target="_blank"} | | |
+|[CVRA KoD Dirtcar](https://members.iracing.com/membersite/member/LeagueView.do?league=15570){:target="_blank"} | | |
 |[Five Star Racing Experience](https://members.iracing.com/membersite/member/LeagueView.do?league=15568){:target="_blank"} | |FSRX Cup Series |
 |[Midwest Motorsports League](https://members.iracing.com/membersite/member/LeagueView.do?league=15574){:target="_blank"} | | |
 |[paddock](https://members.iracing.com/membersite/member/LeagueView.do?league=15571){:target="_blank"} | | |
@@ -55,11 +46,19 @@
 |[V8Thunder](https://members.iracing.com/membersite/member/LeagueView.do?league=15608){:target="_blank"} | |European NASCAR League established 2004 |
 |[Karting Solutions](https://members.iracing.com/membersite/member/LeagueView.do?league=15601){:target="_blank"} | | |
 |[Boxenluder RS Miniship](https://members.iracing.com/membersite/member/LeagueView.do?league=15610){:target="_blank"} | |You Already Know What it is |
-|[SFR League](https://members.iracing.com/membersite/member/LeagueView.do?league=15616){:target="_blank"} | |Open set, pro lates |
+|[SFR League](https://members.iracing.com/membersite/member/LeagueView.do?league=15616){:target="_blank"} |[Discord](https://discord.gg/cZHMkftnUv){:target="_blank"} |Open set, pro lates |
 |[SM ESPORT](https://members.iracing.com/membersite/member/LeagueView.do?league=15615){:target="_blank"} | |SM ESPORT |
 |[The Proving Ground Trucks](https://members.iracing.com/membersite/member/LeagueView.do?league=15611){:target="_blank"} | | |
 |[LTH Racing Lyga \[AM\]](https://members.iracing.com/membersite/member/LeagueView.do?league=15614){:target="_blank"} | | |
 |[SUPERLAP Apex Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15613){:target="_blank"} | | |
 |[SUPERLAP Short Track Rookies](https://members.iracing.com/membersite/member/LeagueView.do?league=15617){:target="_blank"} | | |
 |[SUPERLAP Sunday Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=15612){:target="_blank"} | | |
+|[2 Twisted Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15620){:target="_blank"} | |Short Track Racing League |
+|[3 Wide Motorsports ARCA Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15619){:target="_blank"} |[Discord](https://discord.gg/BHPNKyrbf){:target="_blank"} |Friday night ARCA Racing at some of NASCARS most popular tracks |
+|[Clark St\. James x IRPAS Specials](https://members.iracing.com/membersite/member/LeagueView.do?league=15618){:target="_blank"} | |Dual league events |
+|[Kart Chaser iRacing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15623){:target="_blank"} | |The official home of all Kart Chaser hosted iRacing series and events\. |
+|[Premier Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15624){:target="_blank"} |[Discord](https://discord.gg/de3Q3ZcBYE){:target="_blank"} |PREMIER RACING LEAGUE \(PRL\)COMPETITIVE RACING\. REAL COMMUNITY\. ONE CHAMPION\. Welcome to PRL, an iRacing league dedicated to competitive racing, clean competition, and building a strong racing community\! |
+|[redneck mafia racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15626){:target="_blank"} |[Discord](https://discord.gg/h5PtB4NE9){:target="_blank"} |no drama have fun racing  USA |
+|[VELOCITY CUP SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=15625){:target="_blank"} | |Next Gen League |
+|[Wallaby iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15622){:target="_blank"} | | |
 
