@@ -21,7 +21,7 @@
 |[RPM European GT3 Series](https://members.iracing.com/membersite/member/LeagueView.do?league=7826){:target="_blank"} |RPM GT3 Season 20 |80 |2386 |Open | | | | |
 |[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S19 WCR GT3 by Trophi\.ai |75 |2602 |Open | | | | |
 |[REPUBLICA 1810](https://members.iracing.com/membersite/member/LeagueView.do?league=14725){:target="_blank"} |CAMPEONATO GT3 REPUBLICA 1810 \- III |75 |2386 | | | | | |
-|[GT3 Xperience by BavarianSimTec](https://members.iracing.com/membersite/member/LeagueView.do?league=13425){:target="_blank"} |Season 4 |73 |2596 |Open | | | | |
+|[GT3 Xperience by BavarianSimTec](https://members.iracing.com/membersite/member/LeagueView.do?league=13425){:target="_blank"} |Season 4 |73 |2596 |Open |Autodromo Nazionale Monza |Mon, December 07 11:45AM EST |Mon, December 07 04:45PM GMT |Tue, December 08 03:45AM AEDT |
 |[Série Boost Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=12195){:target="_blank"} |GT CHALLENGE \- AUTOMNE 2026 |70 |2255 | | | | | |
 |[Latvia Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13129){:target="_blank"} |Season 3 |63 |2439 |Both | | | | |
 |[REPUBLICA 1810](https://members.iracing.com/membersite/member/LeagueView.do?league=14725){:target="_blank"} |CAMPEONATO GT3 REPUBLICA 1810 \- IV |63 |2353 | | | | | |
@@ -56,15 +56,15 @@
 |[GSRC\.inc GT3  Silver Split \- Waste Options](https://members.iracing.com/membersite/member/LeagueView.do?league=5306){:target="_blank"} |2026D GT3 Silver Series \- Waste Options |51 |1944 | | | | | |
 |[F1BC GT3 Sport](https://members.iracing.com/membersite/member/LeagueView.do?league=10107){:target="_blank"} |GT3 Sport 2026/4 |51 |1916 | | | | | |
 |[RMPT](https://members.iracing.com/membersite/member/LeagueView.do?league=14528){:target="_blank"} |Season 2 |50 |1887 | | | | | |
-|[SimRC\.de GT3 Meisterschaft](https://members.iracing.com/membersite/member/LeagueView.do?league=8674){:target="_blank"} |Season 10 \- Herbst 2026 |50 |2978 | | | | | |
+|[SimRC\.de GT3 Meisterschaft](https://members.iracing.com/membersite/member/LeagueView.do?league=8674){:target="_blank"} |Season 10 \- Herbst 2026 |50 |2987 | | | | | |
 |[TRP RACING LEGUE 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=15249){:target="_blank"} |TRP RACING LEGUE 2026 |50 |2680 | | | | | |
 |[Pokemon Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=15327){:target="_blank"} |Pokemon Cup S2 |50 |1484 | | | | | |
 |[PROGRID \| GT3 Elite](https://members.iracing.com/membersite/member/LeagueView.do?league=14692){:target="_blank"} |PROGRID \| GT3 Elite \- Temp 3 |50 |3928 | | | | | |
 |[GTWC Season 11 By High Point Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=13392){:target="_blank"} |GTWC Season 11 |50 |2099 | |Circuit de Spa-Francorchamps |Sun, December 06 07:45PM EST |Mon, December 07 12:45AM GMT |Mon, December 07 11:45AM AEDT |
+|[60PLUS Racing Adventures](https://members.iracing.com/membersite/member/LeagueView.do?league=2022){:target="_blank"} |60 Plus Season 40 \- GT3 |49 |1618 |Fixed | | | | |
 |[Rookie Racing League \(RTM\)](https://members.iracing.com/membersite/member/LeagueView.do?league=11570){:target="_blank"} |Rookie Touring Masters \#2 \| 2026 |48 |1870 |Open | | | | |
 |[Federación de Automovilismo Deportivo Uruguayo](https://members.iracing.com/membersite/member/LeagueView.do?league=14372){:target="_blank"} |CAMPEONATO GT3 |48 |2285 | | | | | |
 |[tracc\.eu Racing Community](https://members.iracing.com/membersite/member/LeagueView.do?league=10622){:target="_blank"} |VTuber tracc\.eu Challenge \- S26\|3 |48 |1678 |Fixed | | | | |
-|[60PLUS Racing Adventures](https://members.iracing.com/membersite/member/LeagueView.do?league=2022){:target="_blank"} |60 Plus Season 40 \- GT3 |48 |1615 |Fixed |WeatherTech Raceway at Laguna Seca |Fri, December 04 02:00PM EST |Fri, December 04 07:00PM GMT |Sat, December 05 06:00AM AEDT |
 |[Champion Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=185){:target="_blank"} |iRTSS Fall/Winter Wednesday Night Series |48 |2040 |Both |Circuit de Spa-Francorchamps |Tue, December 08 08:30PM EST |Wed, December 09 01:30AM GMT |Wed, December 09 12:30PM AEDT |
 |[Ultimate GT Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=13150){:target="_blank"} |Ultimate GT Championship S3 |47 |2120 |Both | | | | |
 |[OMEC: Osborne Motors Endurance Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=9139){:target="_blank"} |OMEC \- Season 16 |46 |1932 | | | | | |
@@ -113,7 +113,7 @@
 |[NASRA \(5\) \- Prosper Engineering Endurance Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5608){:target="_blank"} |Endurance Season 2 |29 |1553 |Fixed |Autodromo Internazionale Enzo e Dino Ferrari |Tue, December 08 07:00PM EST |Wed, December 09 12:00AM GMT |Wed, December 09 11:00AM AEDT |
 |[ATRacers](https://members.iracing.com/membersite/member/LeagueView.do?league=12412){:target="_blank"} |Temporada 14 \- GT3 \- Cristal Water Piscinas |29 |1551 |Both |Autodromo Nazionale Monza |Wed, December 09 07:30PM EST |Thu, December 10 12:30AM GMT |Thu, December 10 11:30AM AEDT |
 |[SRVN\.nl iRacing \(Powered by KNAF\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15445){:target="_blank"} |NK Split 3 |29 |2025 | | | | | |
-|[Podium Wolves Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15482){:target="_blank"} |GT3 Inaugural |29 |1602 |Both |Autódromo José Carlos Pace |Fri, December 04 06:00PM EST |Fri, December 04 11:00PM GMT |Sat, December 05 10:00AM AEDT |
+|[Podium Wolves Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15482){:target="_blank"} |GT3 Inaugural |29 |1602 |Both |Autódromo José Carlos Pace |Fri, December 04 07:00PM EST |Sat, December 05 12:00AM GMT |Sat, December 05 11:00AM AEDT |
 |[Blue Flags & Dads](https://members.iracing.com/membersite/member/LeagueView.do?league=12713){:target="_blank"} |2026S4 GT3 West |28 |1831 |Both | | | | |
 |[Dark Helmet Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9172){:target="_blank"} |DHRL GTD Season 11 |28 |1952 |Both |Sebring International Raceway |Sun, December 06 07:30PM EST |Mon, December 07 12:30AM GMT |Mon, December 07 11:30AM AEDT |
 |[Summit Racing Series \- GT3](https://members.iracing.com/membersite/member/LeagueView.do?league=7478){:target="_blank"} |Summit Racing Series GT3 Season 3 |28 |1896 | | | | | |
@@ -136,13 +136,13 @@
 |[802 GT3 Series](https://members.iracing.com/membersite/member/LeagueView.do?league=3510){:target="_blank"} |802 GT3 |20 |1431 |Fixed |Circuit de Spa-Francorchamps |Sat, December 05 08:00PM EST |Sun, December 06 01:00AM GMT |Sun, December 06 12:00PM AEDT |
 |[Academy Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4297){:target="_blank"} |Thursday Night Lights GT3 Tour |20 |1653 |Both |Silverstone Circuit |Thu, December 10 07:00PM EST |Fri, December 11 12:00AM GMT |Fri, December 11 11:00AM AEDT |
 |[Shifted South X RaceNRoam League](https://members.iracing.com/membersite/member/LeagueView.do?league=14722){:target="_blank"} |A Main SS & RNR |19 |1724 |Open | | | | |
+|[Virtual Motorsport Belgium League](https://members.iracing.com/membersite/member/LeagueView.do?league=15497){:target="_blank"} |VMB League season 1 |19 |2106 | | | | | |
 |[Machinecult Eseries](https://members.iracing.com/membersite/member/LeagueView.do?league=4153){:target="_blank"} |Super GT S2 |18 |1333 |Both | | | | |
 |[AXRL PC](https://members.iracing.com/membersite/member/LeagueView.do?league=14282){:target="_blank"} |AXRL PC GT3 Super Series \- Season 1 |18 |1344 |Both | | | | |
 |[Crown Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=13293){:target="_blank"} |Season 2 |18 |6303 | | | | | |
 |[USSA \- GT3 SERIES \(OPEN SETUP\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15565){:target="_blank"} |USSA GT3 SERIES SEASON 1 |18 |1053 | |Mid-Ohio Sports Car Course |Thu, December 10 07:00PM EST |Fri, December 11 12:00AM GMT |Fri, December 11 11:00AM AEDT |
 |[Racing Revolution GT3](https://members.iracing.com/membersite/member/LeagueView.do?league=15663){:target="_blank"} |2026 Off Season GT3 |18 |1819 | |Watkins Glen International |Wed, December 09 07:30PM EST |Thu, December 10 12:30AM GMT |Thu, December 10 11:30AM AEDT |
 |[Happy Hour Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8318){:target="_blank"} |2026 S4 \- GT3 \(Tues 8:00pm\) |17 |1726 |Fixed | | | | |
-|[Virtual Motorsport Belgium League](https://members.iracing.com/membersite/member/LeagueView.do?league=15497){:target="_blank"} |VMB League season 1 |17 |2089 | |Autodromo Nazionale Monza |Fri, December 04 02:00PM EST |Fri, December 04 07:00PM GMT |Sat, December 05 06:00AM AEDT |
 |[PRA Sports Car Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12822){:target="_blank"} |Saturday Night Sportscar Series \- Season 4 |16 |1391 | | | | | |
 |[Liga VPG \- Virtual Pilots Group](https://members.iracing.com/membersite/member/LeagueView.do?league=13601){:target="_blank"} |VPG T4/2026 \- GT3 |16 |1537 | | | | | |
 |[Shifted South X RaceNRoam League](https://members.iracing.com/membersite/member/LeagueView.do?league=14722){:target="_blank"} |Heat 2 SS & RNR |16 |1726 |Open | | | | |
@@ -201,8 +201,9 @@
 |[STONECOLD RACING LEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=5970){:target="_blank"} |STONECOLD RACING POP\-UP EVENTS |113 |1443 | | | | | |
 |[F1BC WES Endurances](https://members.iracing.com/membersite/member/LeagueView.do?league=9741){:target="_blank"} |2026 |113 |2857 | | | | | |
 |[Anarchy Motorsports Series](https://members.iracing.com/membersite/member/LeagueView.do?league=27){:target="_blank"} |AMS Cup Series |98 |2638 |Fixed | | | | |
+|[SRL Friday Night Races](https://members.iracing.com/membersite/member/LeagueView.do?league=5478){:target="_blank"} |TCR Pre\-Season |93 |2819 |Fixed | | | | |
 |[VLN Eifel CUP S3](https://members.iracing.com/membersite/member/LeagueView.do?league=13622){:target="_blank"} |Eifel CUP |92 |1846 | | | | | |
-|[The iLemons League](https://members.iracing.com/membersite/member/LeagueView.do?league=4019){:target="_blank"} |Lawn Mowing Lemons |91 |1318 | | | | | |
+|[The iLemons League](https://members.iracing.com/membersite/member/LeagueView.do?league=4019){:target="_blank"} |Lawn Mowing Lemons |91 |1318 | |Sebring International Raceway |Sat, December 05 12:50PM EST |Sat, December 05 05:50PM GMT |Sun, December 06 04:50AM AEDT |
 |[Azz Tech Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11528){:target="_blank"} |ATRL Endurance Series S3 |91 |2963 |Both | | | | |
 |[AUS SPRINT SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=8178){:target="_blank"} |Aus Sprints V8 GEN 3 Practice |91 |None | | | | | |
 |[The iLemons League](https://members.iracing.com/membersite/member/LeagueView.do?league=4019){:target="_blank"} |Late Night Lemons |90 |1355 | |Autodromo Nazionale Monza |Tue, December 08 09:50PM EST |Wed, December 09 02:50AM GMT |Wed, December 09 01:50PM AEDT |
@@ -211,7 +212,6 @@
 |[STARS Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=4804){:target="_blank"} |Stars & Stripes Racing League |88 |2661 | | | | | |
 |[SPR \| Sportscar Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=13670){:target="_blank"} |Sportscar Champ\. |88 |2061 | | | | | |
 |[OLD FARTS SIM RACING](https://members.iracing.com/membersite/member/LeagueView.do?league=314){:target="_blank"} |Practice Races |86 |2118 | | | | | |
-|[SRL Friday Night Races](https://members.iracing.com/membersite/member/LeagueView.do?league=5478){:target="_blank"} |TCR Pre\-Season |85 |2818 |Fixed |Oulton Park Circuit |Fri, December 04 03:20PM EST |Fri, December 04 08:20PM GMT |Sat, December 05 07:20AM AEDT |
 |[SPR \| Sportscar Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=13670){:target="_blank"} |Sportscar Training |84 |1580 | |Circuit de Spa-Francorchamps |Tue, December 08 01:00PM EST |Tue, December 08 06:00PM GMT |Wed, December 09 05:00AM AEDT |
 |[Tasman Racing League \- Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12932){:target="_blank"} |Season 0 |82 |1554 | | | | | |
 |[eNASCAR College iRacing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=8169){:target="_blank"} |2026\-27 College Series \- Final |81 |4506 | | | | | |
@@ -230,7 +230,7 @@
 |[NHMRL](https://members.iracing.com/membersite/member/LeagueView.do?league=6669){:target="_blank"} |2026 Five Flags / ETI SSS |74 |1988 |Fixed |Five Flags Speedway |Mon, December 07 07:30PM EST |Tue, December 08 12:30AM GMT |Tue, December 08 11:30AM AEDT |
 |[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S19 WCRSA Presented by Rdoks |73 |2351 |Open | | | | |
 |[OutCast Motorsports Gen4 Grand National Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12714){:target="_blank"} |OutCast Gen6 Season |72 |1921 |Fixed |Rockingham Speedway |Thu, December 10 07:00PM EST |Fri, December 11 12:00AM GMT |Fri, December 11 11:00AM AEDT |
-|[Envy SimSports](https://members.iracing.com/membersite/member/LeagueView.do?league=11752){:target="_blank"} |Intercontinental SportsCar Championship Powered by Sim Swag Tech |71 |1898 |Both |Watkins Glen International |Fri, December 04 04:00PM EST |Fri, December 04 09:00PM GMT |Sat, December 05 08:00AM AEDT |
+|[Envy SimSports](https://members.iracing.com/membersite/member/LeagueView.do?league=11752){:target="_blank"} |Intercontinental SportsCar Championship Powered by Sim Swag Tech |71 |1898 |Both |Watkins Glen International |Fri, December 04 08:00PM EST |Sat, December 05 01:00AM GMT |Sat, December 05 12:00PM AEDT |
 |[The OBRL presented by VctryLnSprts](https://members.iracing.com/membersite/member/LeagueView.do?league=2293){:target="_blank"} |2026 OBRL Gen4 Cup \- Season 1 |70 |2022 |Fixed | | | | |
 |[Solo Racing Sports Car Series](https://members.iracing.com/membersite/member/LeagueView.do?league=4504){:target="_blank"} |2026 Solo Racing Sports Car Series |70 |2356 |Open | | | | |
 |[iRacing Mexico Club MX](https://members.iracing.com/membersite/member/LeagueView.do?league=11936){:target="_blank"} |10 \- \[P\] \- Indy GT3 Challenge by After Ban |70 |None |Open | | | | |
@@ -245,6 +245,7 @@
 |[League Battles](https://members.iracing.com/membersite/member/LeagueView.do?league=12147){:target="_blank"} |RnR Battle |67 |1824 | | | | | |
 |[The Italian Job Simracing ASD \(ITJ\)](https://members.iracing.com/membersite/member/LeagueView.do?league=9944){:target="_blank"} |The GTX \- GT CUP 5th edition Season5 |67 |2067 |Both | | | | |
 |[Bite Point Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12233){:target="_blank"} |Season 3 \- Around the World Tour |66 |2135 |Open | | | | |
+|[PACE Eifel Endurance Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12153){:target="_blank"} |PACE Eifel Endurance Series \- Season 1 |65 |3594 |Open |Nürburgring Combined |Sun, December 06 01:00PM EST |Sun, December 06 06:00PM GMT |Mon, December 07 05:00AM AEDT |
 |[The National Association of Intercollegiate Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=14805){:target="_blank"} |Prix\-Season |65 |1952 |Open | | | | |
 |[PCA \- 2026 Main League](https://members.iracing.com/membersite/member/LeagueView.do?league=3167){:target="_blank"} |2026 PCA Arrive & Drive |65 |1638 | | | | | |
 |[\#Yes2Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=5789){:target="_blank"} |Exhibitions and Test Races \- 2026 |64 |2537 |Fixed |Daytona International Speedway |Sat, December 05 11:08PM EST |Sun, December 06 04:08AM GMT |Sun, December 06 03:08PM AEDT |
@@ -252,7 +253,6 @@
 |[7DRIVE Simracing League](https://members.iracing.com/membersite/member/LeagueView.do?league=7875){:target="_blank"} |RingSeries 2026 powered by VERSUM |63 |2385 |Both | | | | |
 |[Bite Point Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12233){:target="_blank"} |BPRL Season 7 |63 |2093 |Open |Road Atlanta |Thu, December 10 08:00PM EST |Fri, December 11 01:00AM GMT |Fri, December 11 12:00PM AEDT |
 |[Bill Calder \- Retreads Racing League \(55\+\)](https://members.iracing.com/membersite/member/LeagueView.do?league=6024){:target="_blank"} |RETREADS \- DIRT |62 |1449 |Fixed | | | | |
-|[PACE Eifel Endurance Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12153){:target="_blank"} |PACE Eifel Endurance Series \- Season 1 |62 |3594 |Open |Nürburgring Combined |Sun, December 06 01:00PM EST |Sun, December 06 06:00PM GMT |Mon, December 07 05:00AM AEDT |
 |[NASRA \(4\) \- C\.O\.P\.S\. Truck Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5302){:target="_blank"} |\(9\) \- Season Twelve |62 |2178 |Fixed | | | | |
 |[Elbows Out Racing IMSA Invitational](https://members.iracing.com/membersite/member/LeagueView.do?league=13920){:target="_blank"} |EOR Invitational By Sim Motion 2026 S4 |62 |2231 |Open | | | | |
 |[PREMIER ENDURANCE LEAGUE \- GT3 OPEN](https://members.iracing.com/membersite/member/LeagueView.do?league=12123){:target="_blank"} |PEL \- DASHOFFROAD GT3 OPEN SERIES SEASON 4 |61 |4160 | | | | | |
@@ -272,7 +272,7 @@
 |[ChampCar iRacing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=2580){:target="_blank"} |2026 Practice Sessions |57 |2204 |Fixed | | | | |
 |[RGR Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9913){:target="_blank"} |2026 Fun Stuff |56 |2124 |Fixed | | | | |
 |[Club Scandinavia League](https://members.iracing.com/membersite/member/LeagueView.do?league=1367){:target="_blank"} |2026 Special Events |56 |3347 |Both | | | | |
-|[G&R Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13452){:target="_blank"} |Season 4: Proto\-GT Sprint Series |56 |2012 |Fixed |Circuit de Spa-Francorchamps |Fri, December 04 05:00PM EST |Fri, December 04 10:00PM GMT |Sat, December 05 09:00AM AEDT |
+|[G&R Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13452){:target="_blank"} |Season 4: Proto\-GT Sprint Series |56 |2012 |Fixed | | | | |
 |[SRL Friday Night Races](https://members.iracing.com/membersite/member/LeagueView.do?league=5478){:target="_blank"} |Fun Race |55 |3051 |Fixed | | | | |
 |[GLR GTR Simulators Sports Car Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12070){:target="_blank"} |GTR Simulators Sports Cars Season 4 |55 |1453 | |Qualcomm Circuit (Naval Base Coronado) |Thu, December 10 07:00PM EST |Fri, December 11 12:00AM GMT |Fri, December 11 11:00AM AEDT |
 |[Atlantic Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=14335){:target="_blank"} |ASRL Fall Series |55 |1661 |Fixed |Autódromo José Carlos Pace |Fri, December 04 06:30PM EST |Fri, December 04 11:30PM GMT |Sat, December 05 10:30AM AEDT |
@@ -347,7 +347,7 @@
 |[Matt Malone Patreon League](https://members.iracing.com/membersite/member/LeagueView.do?league=12430){:target="_blank"} |Season 5 |39 |2189 |Fixed |Wild West Motorsports Park |Tue, December 08 06:30PM EST |Tue, December 08 11:30PM GMT |Wed, December 09 10:30AM AEDT |
 |[TFH Hire Legend Cars E\-Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11509){:target="_blank"} |Legend Car E\-Series Season 5 |39 |2947 |Fixed | | | | |
 |[TP Race league ENDURANCE](https://members.iracing.com/membersite/member/LeagueView.do?league=15418){:target="_blank"} |ENDURANCE GTP\-GT3 |39 |2677 | |Daytona International Speedway |Wed, December 09 04:30PM EST |Wed, December 09 09:30PM GMT |Thu, December 10 08:30AM AEDT |
-|[Classic Indycar Series](https://members.iracing.com/membersite/member/LeagueView.do?league=1381){:target="_blank"} |2026/2027 Season \(13th season\) |38 |2168 |Open |Circuito de Jerez - Ángel Nieto |Fri, December 04 03:15PM EST |Fri, December 04 08:15PM GMT |Sat, December 05 07:15AM AEDT |
+|[Classic Indycar Series](https://members.iracing.com/membersite/member/LeagueView.do?league=1381){:target="_blank"} |2026/2027 Season \(13th season\) |38 |2168 |Open |Circuito de Jerez - Ángel Nieto |Sat, December 05 02:00PM EST |Sat, December 05 07:00PM GMT |Sun, December 06 06:00AM AEDT |
 |[///OGRL Old Guy Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9339){:target="_blank"} |Fun Runs  \- 2026 |38 |1685 |Both | | | | |
 |[Golden Racing Dirt Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12931){:target="_blank"} |Dirt 3 |38 |1695 |Open | | | | |
 |[SUPERCARS NZ GEN 3 V8 CHAMPIONSHIP](https://members.iracing.com/membersite/member/LeagueView.do?league=6569){:target="_blank"} | V8 SPRING ENDURO CHAMPIONSHIP 2026 |38 |2269 | | | | | |
@@ -493,7 +493,7 @@
 |[\(XSLR\) \- Cross Series League Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=5860){:target="_blank"} |Season 11 |18 |1631 |Open | | | | |
 |[SOAGs Go Learning](https://members.iracing.com/membersite/member/LeagueView.do?league=13000){:target="_blank"} |Season 5 |18 |1320 | | | | | |
 |[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |$5 To WIn Mixed Run |18 |1454 | |Irwindale Speedway |Tue, December 08 09:30PM EST |Wed, December 09 02:30AM GMT |Wed, December 09 01:30PM AEDT |
-|[Senior Sportsmanship League](https://members.iracing.com/membersite/member/LeagueView.do?league=3725){:target="_blank"} |Senior Sportsmen 2026S4 |18 |1768 |Fixed |Willow Springs International Raceway |Fri, December 04 01:45PM EST |Fri, December 04 06:45PM GMT |Sat, December 05 05:45AM AEDT |
+|[Senior Sportsmanship League](https://members.iracing.com/membersite/member/LeagueView.do?league=3725){:target="_blank"} |Senior Sportsmen 2026S4 |18 |1755 |Fixed | | | | |
 |[G2 Racing Team](https://members.iracing.com/membersite/member/LeagueView.do?league=15282){:target="_blank"} |2026 |18 |None | | | | | |
 |[Fritosport Racing Series \- IMSA Ladder Series](https://members.iracing.com/membersite/member/LeagueView.do?league=7841){:target="_blank"} |IMSA Ladder Series |18 |1755 | | | | | |
 |[Masters Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5539){:target="_blank"} |2026 Season 19 🏁 Races |18 |1883 |Fixed | | | | |
@@ -574,7 +574,7 @@
 |[Aged Out Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=12953){:target="_blank"} |Kenaz Sim Sports \- Summer 2 \- FIA F4 |11 |1436 |Open | | | | |
 |[GLR CLIO Series](https://members.iracing.com/membersite/member/LeagueView.do?league=8963){:target="_blank"} |CLIO Series Season 1 |11 |1015 | |Watkins Glen International |Sat, December 05 07:00PM EST |Sun, December 06 12:00AM GMT |Sun, December 06 11:00AM AEDT |
 |[Fantastic Ultimate Club Klassic](https://members.iracing.com/membersite/member/LeagueView.do?league=14677){:target="_blank"} |2026 Barber Series |11 |1244 | |Barber Motorsports Park |Tue, December 08 07:00PM EST |Wed, December 09 12:00AM GMT |Wed, December 09 11:00AM AEDT |
-|[Fantastic Ultimate Club Klassic](https://members.iracing.com/membersite/member/LeagueView.do?league=14677){:target="_blank"} |2026 Season 2 |11 |1344 | |Virginia International Raceway |Sun, December 06 06:00PM EST |Sun, December 06 11:00PM GMT |Mon, December 07 10:00AM AEDT |
+|[Fantastic Ultimate Club Klassic](https://members.iracing.com/membersite/member/LeagueView.do?league=14677){:target="_blank"} |2026 Season 2 |11 |1344 | |Virginia International Raceway |Sun, December 06 07:00PM EST |Mon, December 07 12:00AM GMT |Mon, December 07 11:00AM AEDT |
 |[Duff Beer](https://members.iracing.com/membersite/member/LeagueView.do?league=4362){:target="_blank"} |SEASON 6: PUMPKIN SPICE SEASON |11 |1481 | | | | | |
 |[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |Off Week & Powderpuff Events |11 |2556 | |Talladega Superspeedway |Sun, December 06 02:00PM EST |Sun, December 06 07:00PM GMT |Mon, December 07 06:00AM AEDT |
 |[Half Fast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10925){:target="_blank"} |Official Practice |11 |None |Fixed | | | | |

@@ -66,8 +66,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------|-----------|-----|------------------------|----------------------------|----------------------------|-----------------------------|
-|[RJ Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15557){:target="_blank"} |Road To Cup |Fixed |Charlotte Motor Speedway |Fri, December 04 07:30PM EST |Sat, December 05 12:30AM GMT |Sat, December 05 11:30AM AEDT |
+|------------------------------------------------------------------------------------------------------------|-----------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
+|[RJ Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15557){:target="_blank"} |Road To Cup |Fixed |USA International Speedway |Fri, December 04 07:30PM EST |Sat, December 05 12:30AM GMT |Sat, December 05 11:30AM AEDT |
 
 ### Super Late Model
 
@@ -86,6 +86,14 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-----|---------------------------|----------------------------|----------------------------|-----------------------------|
 |[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |Victory IndyCar December 2026 Championship\! | |Indianapolis Motor Speedway |Sat, December 05 11:00AM EST |Sat, December 05 04:00PM GMT |Sun, December 06 03:00AM AEDT |
+
+### FIA F4
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|----------------------------------------------------------------------------------------------------------------------------|----------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
+|[Precision Winter Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15677){:target="_blank"} |PWRS Test Season | |Virginia International Raceway |Sat, December 05 05:00PM EST |Sat, December 05 10:00PM GMT |Sun, December 06 09:00AM AEDT |
 
 ### Ray FF1600
 
@@ -114,6 +122,14 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |--------------------------------------------------------------------------------------------------------------------------|------------------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[LaunchPointGG Racing Leagues](https://members.iracing.com/membersite/member/LeagueView.do?league=11945){:target="_blank"} |LaunchPointGG Premier Series \- Season Two |Open |Virginia International Raceway |Sun, December 06 09:00PM EST |Mon, December 07 02:00AM GMT |Mon, December 07 01:00PM AEDT |
+
+### Radical SR8
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-----|---------------|----------------------------|----------------------------|-----------------------------|
+|[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |I'MSAved 2026 Winter Radical SR8 Season | |Tsukuba Circuit |Sun, December 06 07:00PM EST |Mon, December 07 12:00AM GMT |Mon, December 07 11:00AM AEDT |
 
 # Dirt Oval
 

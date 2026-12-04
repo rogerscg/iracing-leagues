@@ -5,9 +5,7 @@
 |[SFR League](https://members.iracing.com/membersite/member/LeagueView.do?league=15616){:target="_blank"} |[Discord](https://discord.gg/cZHMkftnUv){:target="_blank"} |Open set, pro lates |
 |[SM ESPORT](https://members.iracing.com/membersite/member/LeagueView.do?league=15615){:target="_blank"} | |SM ESPORT |
 |[LTH Racing Lyga \[AM\]](https://members.iracing.com/membersite/member/LeagueView.do?league=15614){:target="_blank"} | | |
-|[SUPERLAP Apex Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15613){:target="_blank"} | | |
 |[SUPERLAP Short Track Rookies](https://members.iracing.com/membersite/member/LeagueView.do?league=15617){:target="_blank"} | | |
-|[SUPERLAP Sunday Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=15612){:target="_blank"} | | |
 |[2 Twisted Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15620){:target="_blank"} | |Short Track Racing League |
 |[3 Wide Motorsports ARCA Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15619){:target="_blank"} |[Discord](https://discord.gg/BHPNKyrbf){:target="_blank"} |Friday night ARCA Racing at some of NASCARS most popular tracks |
 |[Clark St\. James x IRPAS Specials](https://members.iracing.com/membersite/member/LeagueView.do?league=15618){:target="_blank"} | |Dual league events |
@@ -62,4 +60,7 @@
 |[USAC NOS Energy National Midgets](https://members.iracing.com/membersite/member/LeagueView.do?league=15669){:target="_blank"} |[Discord](https://discord.gg/tejkYdC8sT){:target="_blank"} |USAC NOS Energy National Midgets |
 |[PaceLaps](https://members.iracing.com/membersite/member/LeagueView.do?league=15659){:target="_blank"} | |Testing league for development of https://pacelaps\.com |
 |[Trackbar Studios Special Events](https://members.iracing.com/membersite/member/LeagueView.do?league=15656){:target="_blank"} | | |
+|[Precision Winter Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15677){:target="_blank"} | |The Precision Winter Racing Series \(PWRS\) is a free, six\-round FIA F4 championship on iRacing, organized by Precision Karting\. The 2027 season runs Saturday evenings from January 9 through February 13, with fixed setups, open qualifying, and rolling starts\. |
+|[Premier Stock Car Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15679){:target="_blank"} | | |
+|[Waste Gates](https://members.iracing.com/membersite/member/LeagueView.do?league=15678){:target="_blank"} | |if you know, you know |
 
