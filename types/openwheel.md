@@ -36,6 +36,7 @@
 |[Giggity Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12677){:target="_blank"} |1\. Timeless INDY Series \(IL\-15\) |17 |1510 |Both |Indianapolis Motor Speedway |Mon, December 07 09:00PM EST |Tue, December 08 02:00AM GMT |Tue, December 08 01:00PM AEDT |
 |[60PLUS Racing Adventures](https://members.iracing.com/membersite/member/LeagueView.do?league=2022){:target="_blank"} |60 Plus Season 40 \- Oval Indy NXT |15 |1062 |Fixed | | | | |
 |[GLR Indy NXT](https://members.iracing.com/membersite/member/LeagueView.do?league=13724){:target="_blank"} |GLR Indy NXT Season 2 |14 |1628 | |WeatherTech Raceway at Laguna Seca |Wed, December 09 07:00PM EST |Thu, December 10 12:00AM GMT |Thu, December 10 11:00AM AEDT |
+|[Go Time\!](https://members.iracing.com/membersite/member/LeagueView.do?league=12024){:target="_blank"} |Indy Lite |13 |1441 | |Barber Motorsports Park |Mon, December 07 09:15PM EST |Tue, December 08 02:15AM GMT |Tue, December 08 01:15PM AEDT |
 
 ### Dallara IR18
 
@@ -44,6 +45,7 @@
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
 |-----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Votive Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11184){:target="_blank"} |VOTIVE PRACTICE |104 |1930 |Fixed | | | | |
+|[PRI Hoosier 500 Mile Race](https://members.iracing.com/membersite/member/LeagueView.do?league=3477){:target="_blank"} |2026 |86 |None | |Indianapolis Motor Speedway |Sat, December 05 03:00PM EST |Sat, December 05 08:00PM GMT |Sun, December 06 07:00AM AEDT |
 |[Votive Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11184){:target="_blank"} |Votive INDY Oval Series \- Season 5 |58 |4776 |Fixed | | | | |
 |[GODLEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=14380){:target="_blank"} |División Olimpo \- Temporada 2 |58 |3604 |Fixed |Daytona International Speedway |Tue, December 08 02:00PM EST |Tue, December 08 07:00PM GMT |Wed, December 09 06:00AM AEDT |
 |[Formula Indy Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5389){:target="_blank"} |Formula Indy Series \- Season 9 |57 |3166 |Fixed | | | | |
@@ -142,14 +144,14 @@
 |[UK FF1600 Esports Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=10078){:target="_blank"} |2025 UK FF1600 Esports Cup |35 |4385 | | | | | |
 |[RSCS Indy Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=5561){:target="_blank"} |RSCS IRL S1 |35 |1502 |Fixed | | | | |
 |[Copa Magna](https://members.iracing.com/membersite/member/LeagueView.do?league=11110){:target="_blank"} |Formula Cup 2026 |30 |2591 |Fixed | | | | |
-|[JPs Chump Kart](https://members.iracing.com/membersite/member/LeagueView.do?league=12775){:target="_blank"} |Chump Kart Season 4 |29 |1219 | | | | | |
+|[JPs Chump Kart](https://members.iracing.com/membersite/member/LeagueView.do?league=12775){:target="_blank"} |Chump Kart Season 4 |29 |1219 | |Indianapolis Motor Speedway |Sat, December 05 07:45PM EST |Sun, December 06 12:45AM GMT |Sun, December 06 11:45AM AEDT |
 |[LAS Esport](https://members.iracing.com/membersite/member/LeagueView.do?league=8419){:target="_blank"} |LAS Esport SFL Essais libre |29 |2743 |Fixed | | | | |
 |[Copa Magna](https://members.iracing.com/membersite/member/LeagueView.do?league=11110){:target="_blank"} |Formula Cup 2026 Segunda Div |29 |1409 |Fixed | | | | |
 |[NXTGEN Indycar Season 1](https://members.iracing.com/membersite/member/LeagueView.do?league=11537){:target="_blank"} |Test nights |20 |2565 | | | | | |
 |[Oman Automobile Association](https://members.iracing.com/membersite/member/LeagueView.do?league=10531){:target="_blank"} |OAA S1 |20 |1517 | | | | | |
 |[FRITOSPORT Racing Series \- Open Wheel Ladder Series](https://members.iracing.com/membersite/member/LeagueView.do?league=10238){:target="_blank"} |open wheel ladder series |18 |1810 | |Suzuka International Racing Course |Mon, December 07 08:00PM EST |Tue, December 08 01:00AM GMT |Tue, December 08 12:00PM AEDT |
 |[Tuesday Night Thunder \- Shock](https://members.iracing.com/membersite/member/LeagueView.do?league=5929){:target="_blank"} |Shock Season 12 |16 |2752 |Open |Nashville Fairgrounds Speedway |Tue, December 08 08:30PM EST |Wed, December 09 01:30AM GMT |Wed, December 09 12:30PM AEDT |
-|[Max Tach Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13163){:target="_blank"} |2026 F3 Grand Prix World Tour |12 |1284 |Both |Miami International Autodrome |Fri, December 04 08:00PM EST |Sat, December 05 01:00AM GMT |Sat, December 05 12:00PM AEDT |
+|[Max Tach Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13163){:target="_blank"} |2026 F3 Grand Prix World Tour |12 |1272 |Both |Long Beach Street Circuit |Fri, December 11 08:00PM EST |Sat, December 12 01:00AM GMT |Sat, December 12 12:00PM AEDT |
 
 ### Indy Pro 2000 PM-18
 
@@ -164,10 +166,10 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------------|-------------------------|-------|----|-----|----------------------------------|----------------------------|----------------------------|-----------------------------|
+|---------------------------------------------------------------------------------------------------------------------------|-------------------------|-------|----|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
 |[BTR TV \- Historic F1 Masters](https://members.iracing.com/membersite/member/LeagueView.do?league=12110){:target="_blank"} |Season 2/2026 |30 |2271 | |Red Bull Ring |Sat, December 05 02:30PM EST |Sat, December 05 07:30PM GMT |Sun, December 06 06:30AM AEDT |
 |[The Daredevil Series](https://members.iracing.com/membersite/member/LeagueView.do?league=9822){:target="_blank"} |DAREDEVIL SERIES SEASON 8 |29 |2649 | |St. Petersburg Grand Prix |Wed, December 09 07:00PM EST |Thu, December 10 12:00AM GMT |Thu, December 10 11:00AM AEDT |
-|[Retro CART League](https://members.iracing.com/membersite/member/LeagueView.do?league=8719){:target="_blank"} |Season 17 \(Lotus 79\) |22 |1110 |Fixed |WeatherTech Raceway at Laguna Seca |Fri, December 04 07:00PM EST |Sat, December 05 12:00AM GMT |Sat, December 05 11:00AM AEDT |
+|[Retro CART League](https://members.iracing.com/membersite/member/LeagueView.do?league=8719){:target="_blank"} |Season 17 \(Lotus 79\) |23 |1128 |Fixed | | | | |
 
 ### McLaren MP4-30
 
@@ -254,12 +256,4 @@
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
 |-------------------------------------------------------------------------------------------------------|-------------|-------|----|-----|-------------|--------|------|------|
 |[Virtual GP](https://members.iracing.com/membersite/member/LeagueView.do?league=3963){:target="_blank"} |VGP 2026 SF23 |22 |3577 |Open | | | | |
-
-### [Legacy] Dallara IR-05
-
-[Back to Top](#)  
-
-| League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------|---------------|-------|----|-----|-------------|--------|------|------|
-|[RSCS Indy Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=5561){:target="_blank"} |IRL Mini Series |29 |1342 |Fixed | | | | |
 
