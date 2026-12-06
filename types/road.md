@@ -37,10 +37,10 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|------------------|----------------------------|----------------------------|-----------------------------|
-|[ARA League Season 9](https://members.iracing.com/membersite/member/LeagueView.do?league=15317){:target="_blank"} |Split 2 |56 |1948 | |Circuit de Lédenon |Sat, December 05 11:01AM EST |Sat, December 05 04:01PM GMT |Sun, December 06 03:01AM AEDT |
-|[ARA League Season 9](https://members.iracing.com/membersite/member/LeagueView.do?league=15317){:target="_blank"} |Split 1 |52 |2956 | |Circuit de Lédenon |Sat, December 05 11:00AM EST |Sat, December 05 04:00PM GMT |Sun, December 06 03:00AM AEDT |
-|[ARA League Season 9](https://members.iracing.com/membersite/member/LeagueView.do?league=15317){:target="_blank"} |Split 3 |43 |1402 | |Circuit de Lédenon |Sat, December 05 11:02AM EST |Sat, December 05 04:02PM GMT |Sun, December 06 03:02AM AEDT |
+|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|-------------|--------|------|------|
+|[ARA League Season 9](https://members.iracing.com/membersite/member/LeagueView.do?league=15317){:target="_blank"} |Split 2 |57 |1957 | | | | | |
+|[ARA League Season 9](https://members.iracing.com/membersite/member/LeagueView.do?league=15317){:target="_blank"} |Split 1 |53 |2980 | | | | | |
+|[ARA League Season 9](https://members.iracing.com/membersite/member/LeagueView.do?league=15317){:target="_blank"} |Split 3 |43 |1407 | | | | | |
 |[ARA League Season 9](https://members.iracing.com/membersite/member/LeagueView.do?league=15317){:target="_blank"} |Official Practice |29 |None | | | | | |
 |[CSR \- Community Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10570){:target="_blank"} |CSR Caterham Euro Academy |17 |1856 |Open | | | | |
 |[BearPope Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=897){:target="_blank"} |Bearpope Caterham Academy 2026 |16 |1892 |Open | | | | |
@@ -97,7 +97,7 @@
 |[AUS SPRINT SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=8178){:target="_blank"} |Aus Sprints season 29 Saturday |73 |1520 | | | | | |
 |[STONECOLD RACING LEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=5970){:target="_blank"} |Stonecold V8 Thursdays \- Season 2 2026 |52 |1641 | | | | | |
 |[OzOval V8SC Oval Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10491){:target="_blank"} |2026B |45 |2189 |Fixed |Charlotte Motor Speedway |Sun, December 06 03:00AM EST |Sun, December 06 08:00AM GMT |Sun, December 06 07:00PM AEDT |
-|[SimRigs V8 Veterans Season 30](https://members.iracing.com/membersite/member/LeagueView.do?league=6788){:target="_blank"} |Season 30 |41 |None | |Autodromo Internazionale del Mugello |Sat, December 05 05:00PM EST |Sat, December 05 10:00PM GMT |Sun, December 06 09:00AM AEDT |
+|[SimRigs V8 Veterans Season 30](https://members.iracing.com/membersite/member/LeagueView.do?league=6788){:target="_blank"} |Season 30 |41 |None | |Autodromo Internazionale del Mugello |Sun, December 06 01:00AM EST |Sun, December 06 06:00AM GMT |Sun, December 06 05:00PM AEDT |
 |[TRL Super League](https://members.iracing.com/membersite/member/LeagueView.do?league=5340){:target="_blank"} |TRL Supercars Super Series 2026 |38 |1232 | |Adelaide Street Circuit |Fri, December 11 05:00AM EST |Fri, December 11 10:00AM GMT |Fri, December 11 09:00PM AEDT |
 |[OZ\-E SIM RACING \- V8](https://members.iracing.com/membersite/member/LeagueView.do?league=11564){:target="_blank"} |V8  SUPERCARS GEN3 SEASON 10 |37 |1860 |Both | | | | |
 

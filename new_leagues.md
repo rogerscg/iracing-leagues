@@ -2,8 +2,6 @@
 
 | League Name | Discord | About |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[SFR League](https://members.iracing.com/membersite/member/LeagueView.do?league=15616){:target="_blank"} |[Discord](https://discord.gg/cZHMkftnUv){:target="_blank"} |Open set, pro lates |
-|[SUPERLAP Short Track Rookies](https://members.iracing.com/membersite/member/LeagueView.do?league=15617){:target="_blank"} | | |
 |[2 Twisted Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15620){:target="_blank"} | |Short Track Racing League |
 |[3 Wide Motorsports ARCA Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15619){:target="_blank"} |[Discord](https://discord.gg/BHPNKyrbf){:target="_blank"} |Friday night ARCA Racing at some of NASCARS most popular tracks |
 |[Clark St\. James x IRPAS Specials](https://members.iracing.com/membersite/member/LeagueView.do?league=15618){:target="_blank"} | |Dual league events |
@@ -59,7 +57,10 @@
 |[PaceLaps](https://members.iracing.com/membersite/member/LeagueView.do?league=15659){:target="_blank"} | |Testing league for development of https://pacelaps\.com |
 |[Trackbar Studios Special Events](https://members.iracing.com/membersite/member/LeagueView.do?league=15656){:target="_blank"} | | |
 |[Precision Winter Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15677){:target="_blank"} | |The Precision Winter Racing Series \(PWRS\) is a free, six\-round FIA F4 championship on iRacing, organized by Precision Karting\. The 2027 season runs Saturday evenings from January 9 through February 13, with fixed setups, open qualifying, and rolling starts\. |
-|[Premier Stock Car Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15679){:target="_blank"} | | |
-|[Waste Gates](https://members.iracing.com/membersite/member/LeagueView.do?league=15678){:target="_blank"} | |if you know, you know |
+|[Premier Stock Car Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15679){:target="_blank"} | |Recruiting Now DM dpafusion On Discord |
+|[Waste Gates](https://members.iracing.com/membersite/member/LeagueView.do?league=15678){:target="_blank"} | |We run oval and street races every week\! |
 |[I\-85 Asphalt Series \- WHELEN Modified Div\.](https://members.iracing.com/membersite/member/LeagueView.do?league=15680){:target="_blank"} | |I\-85 Asphalt Series |
+|[BTR Historic Nascar Legends](https://members.iracing.com/membersite/member/LeagueView.do?league=15681){:target="_blank"} | |Race the cars from the 1987 Nascar season, The season will follow the schedule of the 1987 season with the exception of Riverside California as iRacing does not include that track\. Contact admins for available paint jobs for your car\. There will be no duplicate cars\. EX\. not having 5 Dale Earnhardt cars\. |
+|[Driven by Gratitude TPR](https://members.iracing.com/membersite/member/LeagueView.do?league=15682){:target="_blank"} | | |
+|[Hammer Down Midgets](https://members.iracing.com/membersite/member/LeagueView.do?league=15683){:target="_blank"} |[Discord](https://discord.gg/DjDcgWhFrX){:target="_blank"} |Fixed setup dirt midget league |
 

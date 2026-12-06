@@ -39,6 +39,14 @@
 |[Racers Elite \- Snowball Derby/Frostbite 500](https://members.iracing.com/membersite/member/LeagueView.do?league=12943){:target="_blank"} |2026 2nd Annual Racers Elite Frostbite 500 |Fixed |Talladega Superspeedway |Sat, December 12 11:50AM EST |Sat, December 12 04:50PM GMT |Sun, December 13 03:50AM AEDT |
 |[Copa Magna](https://members.iracing.com/membersite/member/LeagueView.do?league=11110){:target="_blank"} |Master Cup 2026 |Fixed |Daytona International Speedway |Tue, December 08 08:20PM EST |Wed, December 09 01:20AM GMT |Wed, December 09 12:20PM AEDT |
 
+### NASCAR O'Reilly Series
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------------------------|--------------------------------|-----|---------------|----------------------------|----------------------------|-----------------------------|
+|[Victory Lane Outlaws](https://members.iracing.com/membersite/member/LeagueView.do?league=13173){:target="_blank"} |O\-O\-O'Reilly's Series Season 2 |Fixed |Kansas Speedway |Mon, December 07 08:55PM EST |Tue, December 08 01:55AM GMT |Tue, December 08 12:55PM AEDT |
+
 ### NASCAR Truck Series
 
 [Back to Top](#)  
@@ -49,6 +57,7 @@
 |[USSA \- 110% HORSEPOWER TRUCK SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=14724){:target="_blank"} |TRUCKS SEASON 2\. |Fixed |Daytona International Speedway |Wed, December 09 07:00PM EST |Thu, December 10 12:00AM GMT |Thu, December 10 11:00AM AEDT |
 |[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |Eternity Trucks December 2026 Championship | |Michigan International Speedway |Mon, December 07 09:00PM EST |Tue, December 08 02:00AM GMT |Tue, December 08 01:00PM AEDT |
 |[Prime Grid Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=6851){:target="_blank"} |PGR Trucks Series Season 1 |Fixed |Texas Motor Speedway |Sun, December 06 07:30PM EST |Mon, December 07 12:30AM GMT |Mon, December 07 11:30AM AEDT |
+|[HVRL Truck Series](https://members.iracing.com/membersite/member/LeagueView.do?league=10954){:target="_blank"} |HVRL Truck Series Season 6 |Fixed |Daytona International Speedway |Sun, December 06 07:30PM EST |Mon, December 07 12:30AM GMT |Mon, December 07 11:30AM AEDT |
 
 # Oval
 
@@ -57,8 +66,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------------|-------------------------|-----|----------------------|----------------------------|----------------------------|-----------------------------|
-|[Good Brothers Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=3487){:target="_blank"} |GBR Grand National Season |Both |Bristol Motor Speedway |Sat, December 05 09:45PM EST |Sun, December 06 02:45AM GMT |Sun, December 06 01:45PM AEDT |
+|-----------------------------------------------------------------------------------------------------------------|--------------------------------|-----|-------------------------------|----------------------------|----------------------------|-----------------------------|
+|[Good Brothers Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=3487){:target="_blank"} |GBR Grand National Season |Both |[Legacy] Phoenix Raceway - 2008 |Sat, December 12 09:45PM EST |Sun, December 13 02:45AM GMT |Sun, December 13 01:45PM AEDT |
+|[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |Bushwacker Grand National Series | |Daytona International Speedway |Sun, December 13 06:00PM EST |Sun, December 13 11:00PM GMT |Mon, December 14 10:00AM AEDT |
 
 ### Super Late Model
 
@@ -69,23 +79,6 @@
 |[USSA \- SUPER LATE MODEL SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=14741){:target="_blank"} |SLM SEASON 2\. | |Dover Motor Speedway |Mon, December 07 07:00PM EST |Tue, December 08 12:00AM GMT |Tue, December 08 11:00AM AEDT |
 
 # Open-wheel
-
-### Dallara IR18
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-----|---------------------------|----------------------------|----------------------------|-----------------------------|
-|[Misfit Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=14496){:target="_blank"} |2026 INDY Season | |Barber Motorsports Park |Sat, December 05 08:15PM EST |Sun, December 06 01:15AM GMT |Sun, December 06 12:15PM AEDT |
-|[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |Victory IndyCar December 2026 Championship\! | |Indianapolis Motor Speedway |Sat, December 05 11:00AM EST |Sat, December 05 04:00PM GMT |Sun, December 06 03:00AM AEDT |
-
-### FIA F4
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------|----------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
-|[Precision Winter Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15677){:target="_blank"} |PWRS Test Season | |Virginia International Raceway |Sat, December 05 05:00PM EST |Sat, December 05 10:00PM GMT |Sun, December 06 09:00AM AEDT |
 
 ### Ray FF1600
 
@@ -120,7 +113,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-----|---------------|----------------------------|----------------------------|-----------------------------|
+|------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
+|[NxtLvl Racing\.](https://members.iracing.com/membersite/member/LeagueView.do?league=11085){:target="_blank"} |2027 S6 Radical SR8 Winter Season | |Sebring International Raceway |Sun, December 13 06:00PM EST |Sun, December 13 11:00PM GMT |Mon, December 14 10:00AM AEDT |
 |[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |I'MSAved 2026 Winter Radical SR8 Season | |Tsukuba Circuit |Sun, December 06 07:00PM EST |Mon, December 07 12:00AM GMT |Mon, December 07 11:00AM AEDT |
 
 # Dirt Oval
@@ -143,14 +137,6 @@
 |[Coloring Books for Kids Charity](https://members.iracing.com/membersite/member/LeagueView.do?league=15528){:target="_blank"} |Coloring Books for KIds event\! | |Cedar Lake Speedway |Sat, December 12 09:00PM EST |Sun, December 13 02:00AM GMT |Sun, December 13 01:00PM AEDT |
 
 # Multi-class/Unclassified
-
-### GT3 2025
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------|--------------------|-----|-----------------------|----------------------------|----------------------------|-----------------------------|
-|[Misfit Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=14496){:target="_blank"} |2026 IMSA GT3 Series | |Barber Motorsports Park |Sat, December 05 06:00PM EST |Sat, December 05 11:00PM GMT |Sun, December 06 10:00AM AEDT |
 
 ### Hosted All Cars Class
 
