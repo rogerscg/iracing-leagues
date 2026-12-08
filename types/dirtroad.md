@@ -8,8 +8,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|-------------------------------------------------------------------------------------------------------------------|------------------------------------|-------|----|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
-|[Thunder Valley Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=11759){:target="_blank"} |PRO 2/4 \- 20/20 Invert Championship |30 |1537 |Fixed |USA International Speedway |Sun, December 06 08:00PM EST |Mon, December 07 01:00AM GMT |Mon, December 07 12:00PM AEDT |
+|-------------------------------------------------------------------------------------------------------------------|------------------------------------|-------|----|-----|----------------------|----------------------------|----------------------------|-----------------------------|
+|[Thunder Valley Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=11759){:target="_blank"} |PRO 2/4 \- 20/20 Invert Championship |30 |1525 |Fixed |Bristol Motor Speedway |Sun, December 13 08:00PM EST |Mon, December 14 01:00AM GMT |Mon, December 14 12:00PM AEDT |
 
 ### Pro 2 Lite Truck
 
