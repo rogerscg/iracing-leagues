@@ -5,14 +5,6 @@
 
 # NASCAR
 
-### NASCAR 2003 Gen 4
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------|-----------------------------|-----|------------------------|----------------------------|----------------------------|-----------------------------|
-|[V8Thunder\.co\.uk](https://members.iracing.com/membersite/member/LeagueView.do?league=15608){:target="_blank"} |2027 Alpine Cup Winter Series | |Charlotte Motor Speedway |Wed, December 09 02:01PM EST |Wed, December 09 07:01PM GMT |Thu, December 10 06:01AM AEDT |
-
 ### NASCAR 2022 NextGen
 
 [Back to Top](#)  
@@ -26,8 +18,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------------|----------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
-|[USSA \- 110% HORSEPOWER TRUCK SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=14724){:target="_blank"} |TRUCKS SEASON 2\. |Fixed |Daytona International Speedway |Wed, December 09 07:00PM EST |Thu, December 10 12:00AM GMT |Thu, December 10 11:00AM AEDT |
+|---------------------------------------------------------------------------------------------------------------------|----------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Draft Bastards](https://members.iracing.com/membersite/member/LeagueView.do?league=13673){:target="_blank"} |Draft Bastards Season 5 |Fixed |Daytona International Speedway |Wed, December 16 08:30PM EST |Thu, December 17 01:30AM GMT |Thu, December 17 12:30PM AEDT |
 |[The Pickle Gang Race Hub](https://members.iracing.com/membersite/member/LeagueView.do?league=9228){:target="_blank"} |Rollin Thunder Racing League |Fixed |Chicagoland Speedway |Sat, December 12 04:00PM EST |Sat, December 12 09:00PM GMT |Sun, December 13 08:00AM AEDT |
 
@@ -51,6 +42,14 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |-----------------------------------------------------------------------------------------------------------------------------------|------------------|-----|------------------|----------------------------|----------------------------|-----------------------------|
 |[Sim Racers Group\- Wednesday Advanced](https://members.iracing.com/membersite/member/LeagueView.do?league=12445){:target="_blank"} |2027 S1 \- SRG NXT | |Snetterton Circuit |Wed, December 16 08:58PM EST |Thu, December 17 01:58AM GMT |Thu, December 17 12:58PM AEDT |
+
+### Formula Vees - Base
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------------------------------------|---------------------|-----|--------------------|----------------------------|----------------------------|-----------------------------|
+|[Formula Vee Trophy by TGR NATION](https://members.iracing.com/membersite/member/LeagueView.do?league=13632){:target="_blank"} |RaceOfChampions Q4/26 |Fixed |Summit Point Raceway |Sun, December 13 06:00PM EST |Sun, December 13 11:00PM GMT |Mon, December 14 10:00AM AEDT |
 
 ### Ray FF1600
 
@@ -85,6 +84,14 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |---------------------------------------------------------------------------------------------------------------|-------------------------------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
 |[Ten10 Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=13434){:target="_blank"} |Moonday Night Racing Season 5 \- Multiclass |Fixed |St. Petersburg Grand Prix |Mon, December 14 07:25PM EST |Tue, December 15 12:25AM GMT |Tue, December 15 11:25AM AEDT |
+
+### Renault Clio
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------------------|------------------|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
+|[Clio Community](https://members.iracing.com/membersite/member/LeagueView.do?league=13974){:target="_blank"} |Clio Dirt Season 3 |Both |Crandon International Raceway |Thu, December 17 01:30PM EST |Thu, December 17 06:30PM GMT |Fri, December 18 05:30AM AEDT |
 
 # Prototype
 
@@ -160,27 +167,17 @@
 
 # Multi-class/Unclassified
 
-### GT3Career
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------|-------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
-|[HVRL Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14436){:target="_blank"} |HVRL Road Series Season 2 | |Daytona International Speedway |Thu, December 10 08:00PM EST |Fri, December 11 01:00AM GMT |Fri, December 11 12:00PM AEDT |
-
 ### Hosted All Cars Class
 
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
+|-------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Swinton Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=7790){:target="_blank"} |SRS 11/26\-03/27 |Fixed |Pocono Raceway |Sun, December 13 07:00AM EST |Sun, December 13 12:00PM GMT |Sun, December 13 11:00PM AEDT |
 |[Grid Titans Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15535){:target="_blank"} |Grid Titans Series \- Season I | |Nürburgring Grand-Prix-Strecke |Sat, December 12 05:00PM EST |Sat, December 12 10:00PM GMT |Sun, December 13 09:00AM AEDT |
+|[HVRL Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14436){:target="_blank"} |HVRL Road Series Season 2 | |Daytona International Speedway |Thu, December 10 08:00PM EST |Fri, December 11 01:00AM GMT |Fri, December 11 12:00PM AEDT |
 |[League of Extraordinarily Average Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=7272){:target="_blank"} |LEAR CROWN JEWEL EVENTS 26\-27 | |Five Flags Speedway |Tue, December 15 09:00PM EST |Wed, December 16 02:00AM GMT |Wed, December 16 01:00PM AEDT |
-|[Roulette Legends Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=10477){:target="_blank"} |Streeter Stocks Beatin and Bangin | |USA International Speedway |Wed, December 09 07:45PM EST |Thu, December 10 12:45AM GMT |Thu, December 10 11:45AM AEDT |
-|[FCL Racing Ireland](https://members.iracing.com/membersite/member/LeagueView.do?league=14141){:target="_blank"} |Endurance Training Championship |Open |Nürburgring Combined |Sun, December 13 04:00PM EST |Sun, December 13 09:00PM GMT |Mon, December 14 08:00AM AEDT |
 |[2027 VSCA SportsCar Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=14877){:target="_blank"} |2027 | |Daytona International Speedway |Sat, December 12 07:00AM EST |Sat, December 12 12:00PM GMT |Sat, December 12 11:00PM AEDT |
 |[Happy Hour Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8318){:target="_blank"} |2027 S1 \-GT3 \(Tues 8:00pm\) |Fixed |Daytona International Speedway |Tue, December 15 08:00PM EST |Wed, December 16 01:00AM GMT |Wed, December 16 12:00PM AEDT |
-|[Midwest Racing Fun League](https://members.iracing.com/membersite/member/LeagueView.do?league=9851){:target="_blank"} |Draft This ,,I,, Superspeedway Series |Both |Daytona International Speedway |Wed, December 09 09:00PM EST |Thu, December 10 02:00AM GMT |Thu, December 10 01:00PM AEDT |
 |[Midwest Racing Fun League](https://members.iracing.com/membersite/member/LeagueView.do?league=9851){:target="_blank"} |Midwest GT3 Challenge Series |Both |Daytona International Speedway |Wed, December 16 10:10PM EST |Thu, December 17 03:10AM GMT |Thu, December 17 02:10PM AEDT |
 

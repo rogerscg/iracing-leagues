@@ -5,16 +5,11 @@
 |[AlgaeCup World Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15640){:target="_blank"} | |2027 Lambo Super Trofeo North America Virtual Championship |
 |[Brayden's Iracing Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15646){:target="_blank"} |[Discord](https://discord.gg/ffD6erHKa){:target="_blank"} |Championships across different classes |
 |[Copa Navideña 26\-27](https://members.iracing.com/membersite/member/LeagueView.do?league=15638){:target="_blank"} | |4 carreras 25 pilotos un coche un botellon |
-|[CS HOSTED EVENTS](https://members.iracing.com/membersite/member/LeagueView.do?league=15637){:target="_blank"} | | |
 |[DICKIE JONES](https://members.iracing.com/membersite/member/LeagueView.do?league=15651){:target="_blank"} | | |
 |[Emmazing Interseason GT Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15654){:target="_blank"} | |A lightweight version of RPM, designed to keep the community racing together during the off\-season\.  90\-minute races on Wednesdays, the same driver classes and championship points system as RPM, and popular tracks from the official GT Sprint and IMSA schedules\.  No stewarding, no no\-show penalties, no spot claiming\. Everyone is welcome to join whenever they feel like racing\.  iRacing credits for the top 3 in each class in the final championship standings\.  Less commitment\. More racing\.  Hosted by Emma Keller\. 🩷 |
-|[Enduro Motion](https://members.iracing.com/membersite/member/LeagueView.do?league=15633){:target="_blank"} | |Fun League |
 |[Firecracker 400 benefiting the Bundle of Joy Fund](https://members.iracing.com/membersite/member/LeagueView.do?league=15650){:target="_blank"} | |December 18th, 8:30 EST |
 |[fiveiron](https://members.iracing.com/membersite/member/LeagueView.do?league=15645){:target="_blank"} | | |
 |[Hyperion Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15655){:target="_blank"} | | |
-|[lobotomized drivers](https://members.iracing.com/membersite/member/LeagueView.do?league=15636){:target="_blank"} | | |
-|[LSR LAND MANAGEMENT RACING SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=15632){:target="_blank"} | | |
-|[midwest iracing league](https://members.iracing.com/membersite/member/LeagueView.do?league=15634){:target="_blank"} | | |
 |[Open Top Sim Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=15642){:target="_blank"} | |MX\-5 racing amongst competitive friends in all disciplines |
 |[Race for Ashlee Irwin](https://members.iracing.com/membersite/member/LeagueView.do?league=15648){:target="_blank"} | |Racing for cancer |
 |[SCAR](https://members.iracing.com/membersite/member/LeagueView.do?league=15652){:target="_blank"} | |Simulated Competitive Auto Racing |
@@ -23,7 +18,6 @@
 |[SIM\_ARCADE\_WINTER\_CUP](https://members.iracing.com/membersite/member/LeagueView.do?league=15643){:target="_blank"} | | |
 |[straycat](https://members.iracing.com/membersite/member/LeagueView.do?league=15639){:target="_blank"} | | |
 |[Syndicate Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15641){:target="_blank"} |[Discord](https://discord.gg/VQCNwap5){:target="_blank"} | |
-|[Update](https://members.iracing.com/membersite/member/LeagueView.do?league=15635){:target="_blank"} | |Test |
 |[Zero Shot Racing Cup \(ZSHRC\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15644){:target="_blank"} | |A sim racing league for builders and founders, on America's most iconic race tracks |
 |[Win a real gt4 seat  League](https://members.iracing.com/membersite/member/LeagueView.do?league=15649){:target="_blank"} |[Discord](https://discord.gg/3TAVmAupe){:target="_blank"} |The Racing Men Sim to Real Challenge is nearly ready\.  We’re waiting for final confirmation from USAC regarding driver licensing requirements\. Once confirmed, we’ll be ready to announce the launch\.  £99 entry\. Up to 1,200 competitors\. Four selection stages\. One winner\.  📣 INTERESTED? JOIN OUR DISCORD\!  Join the Racing Men community for competition updates, launch announcements and questions:  👉 https://discord\.gg/HB4VVzh8G  🏆 WHAT YOU’RE COMPETING FOR  The winner will join Racing Men Official for the full five\-round 2027 Zenith championship in America, driving a Ginetta G56 GT4 V8, freshly built for 2027\.  The winning package includes:  ✅ A seat for the full five\-round championship ✅ Travel and accommodation for the winner ✅ Media coverage throughout their season ✅ A fitted race suit matching the team’s main drivers ✅ Eight hours of testing at Sebring on the Thursday before the opening race ✅ Friday testing at every championship round  🇬🇧 YOUR REAL\-WORLD RACING STARTS IN |
 |[Arepa Racing Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=15665){:target="_blank"} | |Las Arepas más rápidas de Latinoamérica |
@@ -60,6 +54,11 @@
 |[Empire Super Dirt Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15688){:target="_blank"} | |Dirt Oval League |
 |[HTX SIM LEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=15696){:target="_blank"} | |HTX SIM LEAGUE runs Tuesday\-night GT3 and GTP multiclass racing with separate drivers’ championships\. Season 1 runs January 12–April 13, 2027\. Lobby opens at 8:45 PM Central, open qualifying starts at 9:45 PM, and the green flag is at 10:00 PM\. Compete • Improve • Belong\. |
 |[The Dirt Dynasty Midget Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15697){:target="_blank"} | |Home of the drivers that chase DYNASTY\! Since 2026, The DDMS has grown to be a strong, well built league we hope people look forward to racing\. Free entry to join\! |
-|[TPG Special Events](https://members.iracing.com/membersite/member/LeagueView.do?league=15695){:target="_blank"} | | |
+|[The Proving Ground \| Special Events](https://members.iracing.com/membersite/member/LeagueView.do?league=15695){:target="_blank"} | | |
 |[3 Pillar Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15694){:target="_blank"} |[Discord](https://discord.gg/7RWFG8CAF){:target="_blank"} |Gen4 Series |
+|[8 Mile Grid](https://members.iracing.com/membersite/member/LeagueView.do?league=15699){:target="_blank"} | |The Ultimate Head\-to\-Head |
+|[BURP THE THROTTLE](https://members.iracing.com/membersite/member/LeagueView.do?league=15702){:target="_blank"} | |DIRT PRO\-LATE MODELS |
+|[Grid Up practice](https://members.iracing.com/membersite/member/LeagueView.do?league=15703){:target="_blank"} | |practice session |
+|[TBD UMP league](https://members.iracing.com/membersite/member/LeagueView.do?league=15698){:target="_blank"} | |UMP Modified Races |
+|[DLN Holiday Shootout](https://members.iracing.com/membersite/member/LeagueView.do?league=15700){:target="_blank"} | |J Henny Promotions |
 
