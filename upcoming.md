@@ -43,6 +43,22 @@
 |-----------------------------------------------------------------------------------------------------------------------------------|------------------|-----|------------------|----------------------------|----------------------------|-----------------------------|
 |[Sim Racers Group\- Wednesday Advanced](https://members.iracing.com/membersite/member/LeagueView.do?league=12445){:target="_blank"} |2027 S1 \- SRG NXT | |Snetterton Circuit |Wed, December 16 08:58PM EST |Thu, December 17 01:58AM GMT |Thu, December 17 12:58PM AEDT |
 
+### FIA F4
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------------------------------|-----------------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
+|[Sim Racers Group Family Show](https://members.iracing.com/membersite/member/LeagueView.do?league=14032){:target="_blank"} |SRG 2027 S1 Family Show | |Oulton Park Circuit |Tue, December 15 08:58PM EST |Wed, December 16 01:58AM GMT |Wed, December 16 12:58PM AEDT |
+
+### Formula Vee - Classic
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------------------------|-----------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
+|[A Bunch of Vegetables](https://members.iracing.com/membersite/member/LeagueView.do?league=7845){:target="_blank"} |test season | |Mount Washington Hillclimb |Fri, December 18 01:07PM EST |Fri, December 18 06:07PM GMT |Sat, December 19 05:07AM AEDT |
+
 ### Formula Vees - Base
 
 [Back to Top](#)  
@@ -50,6 +66,14 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |------------------------------------------------------------------------------------------------------------------------------|---------------------|-----|--------------------|----------------------------|----------------------------|-----------------------------|
 |[Formula Vee Trophy by TGR NATION](https://members.iracing.com/membersite/member/LeagueView.do?league=13632){:target="_blank"} |RaceOfChampions Q4/26 |Fixed |Summit Point Raceway |Sun, December 13 06:00PM EST |Sun, December 13 11:00PM GMT |Mon, December 14 10:00AM AEDT |
+
+### Lotus 79
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------------------|----------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
+|[Retro CART League](https://members.iracing.com/membersite/member/LeagueView.do?league=8719){:target="_blank"} |Season 18 \(Lotus 79\) |Fixed |St. Petersburg Grand Prix |Fri, December 11 07:00PM EST |Sat, December 12 12:00AM GMT |Sat, December 12 11:00AM AEDT |
 
 ### Ray FF1600
 
@@ -139,6 +163,14 @@
 |--------------------------------------------------------------------------------------------------------|----------------|-----|---------------------|----------------------------|----------------------------|-----------------------------|
 |[SFR League](https://members.iracing.com/membersite/member/LeagueView.do?league=15616){:target="_blank"} |Winter Hell Tour | |Volusia Speedway Park |Sat, December 12 08:00PM EST |Sun, December 13 01:00AM GMT |Sun, December 13 12:00PM AEDT |
 
+### Dirt Midget
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|----------------------------------------------------------------------------------------------------------------------------|----------------------------|-----|---------------|----------------------------|----------------------------|-----------------------------|
+|[Brayden's Iracing Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15646){:target="_blank"} |Midget Championship Season 1 | |Eldora Speedway |Fri, December 18 02:55AM EST |Fri, December 18 07:55AM GMT |Fri, December 18 06:55PM AEDT |
+
 ### Dirt Sprintcar - 410
 
 [Back to Top](#)  
@@ -155,16 +187,6 @@
 |-----------------------------------------------------------------------------------------------------------------------------|-------------------------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
 |[Coloring Books for Kids Charity](https://members.iracing.com/membersite/member/LeagueView.do?league=15528){:target="_blank"} |Coloring Books for KIds event\! | |Cedar Lake Speedway |Sat, December 12 09:00PM EST |Sun, December 13 02:00AM GMT |Sun, December 13 01:00PM AEDT |
 
-# Dirt Road
-
-### Pro 2 Truck
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------|------------------------|-----|-----------------|----------------------------|----------------------------|-----------------------------|
-|[2026 Turkey Bowl](https://members.iracing.com/membersite/member/LeagueView.do?league=12329){:target="_blank"} |2026 Winter Dirt Slinger | |Knoxville Raceway |Thu, December 10 09:14PM EST |Fri, December 11 02:14AM GMT |Fri, December 11 01:14PM AEDT |
-
 # Multi-class/Unclassified
 
 ### Hosted All Cars Class
@@ -174,10 +196,17 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |-------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Swinton Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=7790){:target="_blank"} |SRS 11/26\-03/27 |Fixed |Pocono Raceway |Sun, December 13 07:00AM EST |Sun, December 13 12:00PM GMT |Sun, December 13 11:00PM AEDT |
-|[Grid Titans Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15535){:target="_blank"} |Grid Titans Series \- Season I | |Nürburgring Grand-Prix-Strecke |Sat, December 12 05:00PM EST |Sat, December 12 10:00PM GMT |Sun, December 13 09:00AM AEDT |
-|[HVRL Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14436){:target="_blank"} |HVRL Road Series Season 2 | |Daytona International Speedway |Thu, December 10 08:00PM EST |Fri, December 11 01:00AM GMT |Fri, December 11 12:00PM AEDT |
 |[League of Extraordinarily Average Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=7272){:target="_blank"} |LEAR CROWN JEWEL EVENTS 26\-27 | |Five Flags Speedway |Tue, December 15 09:00PM EST |Wed, December 16 02:00AM GMT |Wed, December 16 01:00PM AEDT |
 |[2027 VSCA SportsCar Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=14877){:target="_blank"} |2027 | |Daytona International Speedway |Sat, December 12 07:00AM EST |Sat, December 12 12:00PM GMT |Sat, December 12 11:00PM AEDT |
 |[Happy Hour Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8318){:target="_blank"} |2027 S1 \-GT3 \(Tues 8:00pm\) |Fixed |Daytona International Speedway |Tue, December 15 08:00PM EST |Wed, December 16 01:00AM GMT |Wed, December 16 12:00PM AEDT |
 |[Midwest Racing Fun League](https://members.iracing.com/membersite/member/LeagueView.do?league=9851){:target="_blank"} |Midwest GT3 Challenge Series |Both |Daytona International Speedway |Wed, December 16 10:10PM EST |Thu, December 17 03:10AM GMT |Thu, December 17 02:10PM AEDT |
+|[Broken Wing Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8158){:target="_blank"} |BWEC Season 9 |Both |Watkins Glen International |Tue, December 15 07:30PM EST |Wed, December 16 12:30AM GMT |Wed, December 16 11:30AM AEDT |
+
+### Touring Car
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------------------------|---------|-----|-------------------------------|----------------------------|----------------------------|-----------------------------|
+|[SRL Friday Night TCR](https://members.iracing.com/membersite/member/LeagueView.do?league=13171){:target="_blank"} |Season 13 | |Circuito de Jerez - Ángel Nieto |Fri, December 11 03:20PM EST |Fri, December 11 08:20PM GMT |Sat, December 12 07:20AM AEDT |
 
