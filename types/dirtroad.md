@@ -17,10 +17,10 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-------|----|-----|-----------------|----------------------------|----------------------------|-----------------------------|
-|[Special Stage](https://members.iracing.com/membersite/member/LeagueView.do?league=11820){:target="_blank"} |Season 14 \- Pro 2 Lites |111 |3110 | |Oran Park Raceway |Fri, December 11 08:30PM EST |Sat, December 12 01:30AM GMT |Sat, December 12 12:30PM AEDT |
+|----------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-------|----|-----|-------------|----------------------------|----------------------------|-----------------------------|
+|[Special Stage](https://members.iracing.com/membersite/member/LeagueView.do?league=11820){:target="_blank"} |Season 14 \- Pro 2 Lites |114 |3111 | | | | | |
+|[Giggity Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12677){:target="_blank"} |5\. No Man's Land Dirt Series \(Pro Lite 2\) |23 |2033 |Both |Chili Bowl |Fri, December 18 09:15PM EST |Sat, December 19 02:15AM GMT |Sat, December 19 01:15PM AEDT |
 |[\#Yes2Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=5789){:target="_blank"} |Pro 2 Superlite \- 2026/Oct\-Nov |23 |3854 |Fixed | | | | |
-|[Giggity Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12677){:target="_blank"} |5\. No Man's Land Dirt Series \(Pro Lite 2\) |21 |2030 |Both |Kokomo Speedway |Fri, December 11 09:15PM EST |Sat, December 12 02:15AM GMT |Sat, December 12 01:15PM AEDT |
 |[Pro\-Circuit Sim Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14878){:target="_blank"} |Season one pro lite |17 |2092 | | | | | |
 |[\#Yes2Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=5789){:target="_blank"} |YesFest/TINYTRUCK \(2026\) |17 |3190 |Fixed | | | | |
 
@@ -31,7 +31,7 @@
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
 |------------------------------------------------------------------------------------------------------------------------|--------------------------|-------|----|-----|-------------|--------|------|------|
 |[iRacing Short Course Series](https://members.iracing.com/membersite/member/LeagueView.do?league=3946){:target="_blank"} |2026 PRO 2 NATIONAL SERIES |35 |5000 |Open | | | | |
-|[Half Decent Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12215){:target="_blank"} |Pro 2 Trucks |18 |1666 |Fixed | | | | |
+|[Half Decent Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12215){:target="_blank"} |Pro 2 Trucks |19 |1673 |Fixed | | | | |
 |[\#Yes2Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=5789){:target="_blank"} |YesFest/SLAMTRUCK \- 2026 |15 |2961 |Fixed | | | | |
 
 ### Pro 4 Truck

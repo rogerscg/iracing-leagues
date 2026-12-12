@@ -17,7 +17,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|-------|----|-----|--------------------------------------------|----------------------------|----------------------------|-----------------------------|
+|----------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|-------|----|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Copa Martillo](https://members.iracing.com/membersite/member/LeagueView.do?league=13946){:target="_blank"} |Copa Martillo Porsche Cup |103 |2435 |Fixed | | | | |
 |[Porsche Esports F1BC](https://members.iracing.com/membersite/member/LeagueView.do?league=9335){:target="_blank"} |Porsche 500km Interlagos 2026 |96 |2652 |Both | | | | |
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S18 Euro/Global Porsche Cup Challenge |65 |2864 |Both | | | | |
@@ -34,7 +34,7 @@
 |[Simunation Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11242){:target="_blank"} |Porsche cup bajnokság |50 |2610 |Both | | | | |
 |[PCA SPORT 2026 \(GP\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7979){:target="_blank"} |PCA Sport \- S16 |50 |1358 |Both |Circuit des 24 Heures du Mans |Wed, December 16 08:45PM EST |Thu, December 17 01:45AM GMT |Thu, December 17 12:45PM AEDT |
 |[ADAC SimRacing Cup \- Carrera Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=7760){:target="_blank"} |Saison 2026 |43 |3711 | | | | | |
-|[EDR Broadcast](https://members.iracing.com/membersite/member/LeagueView.do?league=15484){:target="_blank"} |EDR Broadcast Porsche Cup AU/NZ Season 1 |43 |2388 |Fixed |Autodromo Internazionale Enzo e Dino Ferrari |Fri, December 11 02:20AM EST |Fri, December 11 07:20AM GMT |Fri, December 11 06:20PM AEDT |
+|[EDR Broadcast](https://members.iracing.com/membersite/member/LeagueView.do?league=15484){:target="_blank"} |EDR Broadcast Porsche Cup AU/NZ Season 1 |43 |2397 |Fixed |Adelaide Street Circuit |Fri, December 18 02:10AM EST |Fri, December 18 07:10AM GMT |Fri, December 18 06:10PM AEDT |
 |[MCM Racing Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=9442){:target="_blank"} |MCM Racing Porsche Cup NA 2026 \- PREMIER |42 |1525 |Fixed |Daytona International Speedway |Mon, December 14 07:00PM EST |Tue, December 15 12:00AM GMT |Tue, December 15 11:00AM AEDT |
 |[SIM RACING\-SERIES SRS](https://members.iracing.com/membersite/member/LeagueView.do?league=12546){:target="_blank"} |Porsche Cup 2026 |42 |2148 | | | | | |
 |[PCA CHALLENGE 2026 \(GP\)](https://members.iracing.com/membersite/member/LeagueView.do?league=13042){:target="_blank"} |PCA Challenge \- S16 |41 |1150 | |Circuit des 24 Heures du Mans |Thu, December 17 08:45PM EST |Fri, December 18 01:45AM GMT |Fri, December 18 12:45PM AEDT |
@@ -59,7 +59,7 @@
 |[Rennsimulator\.ch](https://members.iracing.com/membersite/member/LeagueView.do?league=14238){:target="_blank"} |Season 2 |11 |2158 |Fixed | | | | |
 |[3 J's Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12909){:target="_blank"} |3 J's Racing Porsche Cup 992\.2 Season 1 |10 |1630 |Both |Virginia International Raceway |Wed, December 16 07:30PM EST |Thu, December 17 12:30AM GMT |Thu, December 17 11:30AM AEDT |
 |[Alpha Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=12386){:target="_blank"} |Practicas MCM |10 |None | | | | | |
-|[LARL Porsche Cup Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14632){:target="_blank"} |LARL Porsche Cup Season 2 |10 |2531 |Open |Canadian Tire Motorsports Park |Thu, December 17 08:00PM EST |Fri, December 18 01:00AM GMT |Fri, December 18 12:00PM AEDT |
+|[LARL Porsche Cup Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14632){:target="_blank"} |LARL Porsche Cup Season 2 |10 |2531 |Open |Circuit Zandvoort |Thu, December 17 08:00PM EST |Fri, December 18 01:00AM GMT |Fri, December 18 12:00PM AEDT |
 
 ### Ford Mustang GT4
 
@@ -75,25 +75,25 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|-------|----|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
+|--------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|-------|----|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
 |[The Gentlemen's Sim Racing Club Inc](https://members.iracing.com/membersite/member/LeagueView.do?league=3143){:target="_blank"} |2026D GT4 Challenge \- Waste Options |71 |2694 |Both | | | | |
 |[Road To Glory](https://members.iracing.com/membersite/member/LeagueView.do?league=14651){:target="_blank"} |Season2: Elevation |34 |2702 | | | | | |
 |[Simsports Canada \- GT4](https://members.iracing.com/membersite/member/LeagueView.do?league=14410){:target="_blank"} |GT4 \- Fall 2026 season |27 |1756 | |Road Atlanta |Sun, December 13 06:00PM EST |Sun, December 13 11:00PM GMT |Mon, December 14 10:00AM AEDT |
 |[GT Meister Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10095){:target="_blank"} |GTMR GT4 Season 1 |24 |1802 |Both | | | | |
 |[GT4](https://members.iracing.com/membersite/member/LeagueView.do?league=14752){:target="_blank"} |GT4 S1 |22 |1443 | |Watkins Glen International |Tue, December 15 08:00PM EST |Wed, December 16 01:00AM GMT |Wed, December 16 12:00PM AEDT |
-|[HiPole iRacing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=14408){:target="_blank"} |嗨跑赛车 iRacing 白银冲刺赛2026 全新赛季 |18 |2745 | | | | | |
+|[HiPole iRacing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=14408){:target="_blank"} |嗨跑赛车 iRacing 白银冲刺赛2026 全新赛季 |19 |2722 | | | | | |
 |[CSiRL \| Championship Sportscar iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11685){:target="_blank"} |OVERTAKE Series \- S5 \| GT4 MADNESS |15 |1425 |Both | | | | |
 |[Machinecult Eseries](https://members.iracing.com/membersite/member/LeagueView.do?league=4153){:target="_blank"} |Super TT Season 1 |14 |1496 |Both | | | | |
-|[Burnouts Racing Garage](https://members.iracing.com/membersite/member/LeagueView.do?league=13921){:target="_blank"} |BRG:  GT4 Season 2  Q4 26 |10 |1672 | |Motorsport Arena Oschersleben |Fri, December 11 07:57PM EST |Sat, December 12 12:57AM GMT |Sat, December 12 11:57AM AEDT |
+|[Burnouts Racing Garage](https://members.iracing.com/membersite/member/LeagueView.do?league=13921){:target="_blank"} |BRG:  GT4 Season 2  Q4 26 |10 |1668 | |Mount Panorama Circuit |Fri, December 18 07:57PM EST |Sat, December 19 12:57AM GMT |Sat, December 19 11:57AM AEDT |
 
 ### GTE Class
 
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------|----------------------------------------|-------|----|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
-|[SRi GTE Championship Season 3](https://members.iracing.com/membersite/member/LeagueView.do?league=11112){:target="_blank"} |Friday GTE Season 3 |67 |2407 | |Algarve International Circuit |Fri, December 11 02:00PM EST |Fri, December 11 07:00PM GMT |Sat, December 12 06:00AM AEDT |
-|[Olivier iRacing League 🏁](https://members.iracing.com/membersite/member/LeagueView.do?league=10930){:target="_blank"} |GTE Cup 🏁 |54 |2361 | |Mobility Resort Motegi |Fri, December 11 01:00PM EST |Fri, December 11 06:00PM GMT |Sat, December 12 05:00AM AEDT |
+|----------------------------------------------------------------------------------------------------------------------------|----------------------------------------|-------|----|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
+|[SRi GTE Championship Season 3](https://members.iracing.com/membersite/member/LeagueView.do?league=11112){:target="_blank"} |Friday GTE Season 3 |67 |2416 | | | | | |
+|[Olivier iRacing League 🏁](https://members.iracing.com/membersite/member/LeagueView.do?league=10930){:target="_blank"} |GTE Cup 🏁 |54 |2367 | |Autodromo Internazionale del Mugello |Fri, December 18 01:00PM EST |Fri, December 18 06:00PM GMT |Sat, December 19 05:00AM AEDT |
 |[RED SOX RACING LEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=160){:target="_blank"} |2026 RED SOX RACING \- FALL GTE SERIES V |38 |1917 | | | | | |
 |[End Game Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10357){:target="_blank"} |EGR GTE Challenge Season 1 |33 |2008 |Both | | | | |
 |[Manawatu Car Club E series](https://members.iracing.com/membersite/member/LeagueView.do?league=12633){:target="_blank"} |Summer E Series 26 |30 |1824 | | | | | |
@@ -150,7 +150,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|-------|----|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
+|--------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|-------|----|-----|----------------------------------|----------------------------|----------------------------|-----------------------------|
 |[The Gentlemen's Sim Racing Club Inc](https://members.iracing.com/membersite/member/LeagueView.do?league=3143){:target="_blank"} |2026D Mazda Mx5 Challenge |93 |2707 |Both | | | | |
 |[APEX THIS](https://members.iracing.com/membersite/member/LeagueView.do?league=3265){:target="_blank"} |S29 \- MX5 Sunday |79 |2394 |Both | | | | |
 |[Broken Wing Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8158){:target="_blank"} |Miata Championship S3 |62 |2252 |Both | | | | |
@@ -179,7 +179,7 @@
 |[O30C Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13246){:target="_blank"} |Fall 2026 |17 |1804 | | | | | |
 |[Lucky Motorsports Solutions Road Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=4373){:target="_blank"} |MX\-5 |17 |1734 |Open | | | | |
 |[Podium Wolves Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15482){:target="_blank"} |MX5 Inaugural |16 |1402 |Both |Motorsport Arena Oschersleben |Sat, December 12 10:00AM EST |Sat, December 12 03:00PM GMT |Sun, December 13 02:00AM AEDT |
-|[GLR MX\-5](https://members.iracing.com/membersite/member/LeagueView.do?league=13162){:target="_blank"} |MX\-5 Season 2 |14 |1364 | |Oulton Park Circuit |Fri, December 11 07:00PM EST |Sat, December 12 12:00AM GMT |Sat, December 12 11:00AM AEDT |
+|[GLR MX\-5](https://members.iracing.com/membersite/member/LeagueView.do?league=13162){:target="_blank"} |MX\-5 Season 2 |14 |1370 | |WeatherTech Raceway at Laguna Seca |Fri, December 18 07:00PM EST |Sat, December 19 12:00AM GMT |Sat, December 19 11:00AM AEDT |
 |[Cantor Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15324){:target="_blank"} |MX\-5 Cup Season 1 |13 |2106 |Open |Road America |Wed, December 16 08:00PM EST |Thu, December 17 01:00AM GMT |Thu, December 17 12:00PM AEDT |
 |[Free Time Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=11526){:target="_blank"} |OnlyDudes MX\-5 |13 |913 |Fixed | | | | |
 |[KittySpeed](https://members.iracing.com/membersite/member/LeagueView.do?league=9624){:target="_blank"} |KittySpeed Season 8 |13 |1512 | | | | | |
@@ -235,7 +235,7 @@
 |[GTChampions Road](https://members.iracing.com/membersite/member/LeagueView.do?league=10585){:target="_blank"} |Hachi\-Roku Cup |33 |1774 |Both |Suzuka International Racing Course |Sat, December 12 12:15PM EST |Sat, December 12 05:15PM GMT |Sun, December 13 04:15AM AEDT |
 |[Mid\-Atlantic 86 Club iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8721){:target="_blank"} |Season 16 |31 |1931 |Open | | | | |
 |[End Game Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10357){:target="_blank"} |EGR GR86 Challenge Season 2 |29 |1846 |Both | | | | |
-|[CLUBE DA VELOCIDADE](https://members.iracing.com/membersite/member/LeagueView.do?league=14506){:target="_blank"} |CDV \- 2026 \- TOYOTA GR86 |28 |1890 | |Autódromo José Carlos Pace |Fri, December 11 06:00PM EST |Fri, December 11 11:00PM GMT |Sat, December 12 10:00AM AEDT |
+|[CLUBE DA VELOCIDADE](https://members.iracing.com/membersite/member/LeagueView.do?league=14506){:target="_blank"} |CDV \- 2026 \- TOYOTA GR86 |28 |1890 | |Autódromo José Carlos Pace |Sat, December 12 06:00PM EST |Sat, December 12 11:00PM GMT |Sun, December 13 10:00AM AEDT |
 |[LIGA SERRUCHO](https://members.iracing.com/membersite/member/LeagueView.do?league=15092){:target="_blank"} |LIGA SERRUCHO COPA TOYOTA GR 86 |26 |1639 |Fixed |Motorsport Arena Oschersleben |Thu, December 17 07:30PM EST |Fri, December 18 12:30AM GMT |Fri, December 18 11:30AM AEDT |
 |[GRS Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14973){:target="_blank"} |GR86 Season 2 |24 |1326 |Both |Indianapolis Motor Speedway |Wed, December 16 03:00PM EST |Wed, December 16 08:00PM GMT |Thu, December 17 07:00AM AEDT |
 |[Cars and Canards](https://members.iracing.com/membersite/member/LeagueView.do?league=12341){:target="_blank"} |2026 Cars & Canards GR Cup Fall Showdown |22 |1582 |Open |Virginia International Raceway |Thu, December 17 07:50PM EST |Fri, December 18 12:50AM GMT |Fri, December 18 11:50AM AEDT |
@@ -246,14 +246,15 @@
 |[AXRL PC](https://members.iracing.com/membersite/member/LeagueView.do?league=14282){:target="_blank"} |AXRL PC Offseason Downunder |17 |1564 |Both |Adelaide Street Circuit |Tue, December 15 03:00AM EST |Tue, December 15 08:00AM GMT |Tue, December 15 07:00PM AEDT |
 |[Gladiator Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=13443){:target="_blank"} |GR86 Rookie Season 1 |16 |1369 |Fixed |Virginia International Raceway |Mon, December 14 08:30PM EST |Tue, December 15 01:30AM GMT |Tue, December 15 12:30PM AEDT |
 |[CSiRL \| Championship Sportscar iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11685){:target="_blank"} |Overtake Series \- S6 \| GR86 Cup |12 |1348 |Both |Okayama International Circuit |Tue, December 15 07:00PM EST |Wed, December 16 12:00AM GMT |Wed, December 16 11:00AM AEDT |
+|[eRacingGP](https://members.iracing.com/membersite/member/LeagueView.do?league=14711){:target="_blank"} |eRacing GP Global Edition 20 \- Gold Class |10 |2539 | | | | | |
 
 ### [Legacy] V8Supercars
 
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------|--------------------------|-------|----|-----|--------------------------------------|----------------------------|----------------------------|-----------------------------|
-|[Skid Mark Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10396){:target="_blank"} |Supercar Saturday Series |52 |2068 |Fixed |Qualcomm Circuit (Naval Base Coronado) |Fri, December 11 07:00PM EST |Sat, December 12 12:00AM GMT |Sat, December 12 11:00AM AEDT |
+|------------------------------------------------------------------------------------------------------------------------|--------------------------|-------|----|-----|-----------------------|----------------------------|----------------------------|-----------------------------|
+|[Skid Mark Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10396){:target="_blank"} |Supercar Saturday Series |53 |2125 |Fixed |Adelaide Street Circuit |Fri, December 18 07:00PM EST |Sat, December 19 12:00AM GMT |Sat, December 19 11:00AM AEDT |
 |[Machinecult Eseries](https://members.iracing.com/membersite/member/LeagueView.do?league=4153){:target="_blank"} |Sports Sedans S19 |19 |1686 |Both | | | | |
 |[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |2026 Tuesday Winter Series |17 |1202 | |Barber Motorsports Park |Tue, December 15 08:00PM EST |Wed, December 16 01:00AM GMT |Wed, December 16 12:00PM AEDT |
 

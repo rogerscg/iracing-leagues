@@ -19,8 +19,10 @@
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |---------------------------------------------------------------------------------------------------------------------|----------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
+|[APEX THIS](https://members.iracing.com/membersite/member/LeagueView.do?league=3265){:target="_blank"} |S30 \- Oval Wednesday |Both |Las Vegas Motor Speedway |Wed, December 16 07:00PM EST |Thu, December 17 12:00AM GMT |Thu, December 17 11:00AM AEDT |
 |[Draft Bastards](https://members.iracing.com/membersite/member/LeagueView.do?league=13673){:target="_blank"} |Draft Bastards Season 5 |Fixed |Daytona International Speedway |Wed, December 16 08:30PM EST |Thu, December 17 01:30AM GMT |Thu, December 17 12:30PM AEDT |
 |[The Pickle Gang Race Hub](https://members.iracing.com/membersite/member/LeagueView.do?league=9228){:target="_blank"} |Rollin Thunder Racing League |Fixed |Chicagoland Speedway |Sat, December 12 04:00PM EST |Sat, December 12 09:00PM GMT |Sun, December 13 08:00AM AEDT |
+|[TadPole Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13116){:target="_blank"} |Powder Puff | |Daytona International Speedway |Sun, December 13 07:30PM EST |Mon, December 14 12:30AM GMT |Mon, December 14 11:30AM AEDT |
 
 # Oval
 
@@ -32,6 +34,22 @@
 |-----------------------------------------------------------------------------------------------------------------|--------------------------------|-----|-------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Good Brothers Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=3487){:target="_blank"} |GBR Grand National Season |Both |[Legacy] Phoenix Raceway - 2008 |Sat, December 12 09:45PM EST |Sun, December 13 02:45AM GMT |Sun, December 13 01:45PM AEDT |
 |[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |Bushwacker Grand National Series | |Daytona International Speedway |Mon, December 14 07:00PM EST |Tue, December 15 12:00AM GMT |Tue, December 15 11:00AM AEDT |
+
+### Hosted All Cars Class
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------------------------|-----------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
+|[2026 Elite Winter Derby](https://members.iracing.com/membersite/member/LeagueView.do?league=2326){:target="_blank"} |2026 Winter Derby |Fixed |Five Flags Speedway |Sat, December 19 08:00PM EST |Sun, December 20 01:00AM GMT |Sun, December 20 12:00PM AEDT |
+
+### Super Late Model
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------------------------------|--------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
+|[Universal Motorsports Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=13487){:target="_blank"} |SNOWBALL BRAWL | |Five Flags Speedway |Sun, December 13 05:00PM EST |Sun, December 13 10:00PM GMT |Mon, December 14 09:00AM AEDT |
 
 # Open-wheel
 
@@ -64,16 +82,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------|---------------------|-----|--------------------|----------------------------|----------------------------|-----------------------------|
+|------------------------------------------------------------------------------------------------------------------------------|---------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
 |[Formula Vee Trophy by TGR NATION](https://members.iracing.com/membersite/member/LeagueView.do?league=13632){:target="_blank"} |RaceOfChampions Q4/26 |Fixed |Summit Point Raceway |Sun, December 13 06:00PM EST |Sun, December 13 11:00PM GMT |Mon, December 14 10:00AM AEDT |
-
-### Lotus 79
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------|----------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
-|[Retro CART League](https://members.iracing.com/membersite/member/LeagueView.do?league=8719){:target="_blank"} |Season 18 \(Lotus 79\) |Fixed |St. Petersburg Grand Prix |Fri, December 11 07:00PM EST |Sat, December 12 12:00AM GMT |Sat, December 12 11:00AM AEDT |
+|[FV Weekend Warriors](https://members.iracing.com/membersite/member/LeagueView.do?league=6956){:target="_blank"} |WW FV 2027 S1 |Open |Long Beach Street Circuit |Sat, December 19 01:30PM EST |Sat, December 19 06:30PM GMT |Sun, December 20 05:30AM AEDT |
 
 ### Ray FF1600
 
@@ -127,14 +138,6 @@
 |-------------------------------------------------------------------------------------------------------------|---------------------------------|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
 |[NxtLvl Racing\.](https://members.iracing.com/membersite/member/LeagueView.do?league=11085){:target="_blank"} |2027 S6 Radical SR8 Winter Season | |Sebring International Raceway |Sun, December 13 06:00PM EST |Sun, December 13 11:00PM GMT |Mon, December 14 10:00AM AEDT |
 
-### Riley Daytona Prototype
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------|---------------------|-----|---------------------|----------------------------|----------------------------|-----------------------------|
-|[Machinecult Eseries](https://members.iracing.com/membersite/member/LeagueView.do?league=4153){:target="_blank"} |Riley's go to America |Both |Chicago Street Course |Fri, December 11 03:30AM EST |Fri, December 11 08:30AM GMT |Fri, December 11 07:30PM AEDT |
-
 # Road
 
 ### Supercars Gen 3
@@ -146,14 +149,6 @@
 |[FMA](https://members.iracing.com/membersite/member/LeagueView.do?league=11768){:target="_blank"} |FMA Supercars Season 1 |Fixed |Shell V-Power Motorsport Park at The Bend |Wed, December 16 08:15PM EST |Thu, December 17 01:15AM GMT |Thu, December 17 12:15PM AEDT |
 
 # Dirt Oval
-
-### Dirt Late Model - Limited
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------|--------------|-----|----------------------|----------------------------|----------------------------|-----------------------------|
-|[SoBo Shootout](https://members.iracing.com/membersite/member/LeagueView.do?league=12356){:target="_blank"} |dirt latemodel | |Bristol Motor Speedway |Fri, December 11 09:00PM EST |Sat, December 12 02:00AM GMT |Sat, December 12 01:00PM AEDT |
 
 ### Dirt Late Model - Pro
 
@@ -189,6 +184,14 @@
 
 # Multi-class/Unclassified
 
+### GT3 2025
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------------------|-------------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
+|[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 WCR GT3 by Trophi\.ai |Open |Autodromo Nazionale Monza |Thu, December 17 09:00PM EST |Fri, December 18 02:00AM GMT |Fri, December 18 01:00PM AEDT |
+
 ### Hosted All Cars Class
 
 [Back to Top](#)  
@@ -201,12 +204,6 @@
 |[Happy Hour Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8318){:target="_blank"} |2027 S1 \-GT3 \(Tues 8:00pm\) |Fixed |Daytona International Speedway |Tue, December 15 08:00PM EST |Wed, December 16 01:00AM GMT |Wed, December 16 12:00PM AEDT |
 |[Midwest Racing Fun League](https://members.iracing.com/membersite/member/LeagueView.do?league=9851){:target="_blank"} |Midwest GT3 Challenge Series |Both |Daytona International Speedway |Wed, December 16 10:10PM EST |Thu, December 17 03:10AM GMT |Thu, December 17 02:10PM AEDT |
 |[Broken Wing Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8158){:target="_blank"} |BWEC Season 9 |Both |Watkins Glen International |Tue, December 15 07:30PM EST |Wed, December 16 12:30AM GMT |Wed, December 16 11:30AM AEDT |
-
-### Touring Car
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------|---------|-----|-------------------------------|----------------------------|----------------------------|-----------------------------|
-|[SRL Friday Night TCR](https://members.iracing.com/membersite/member/LeagueView.do?league=13171){:target="_blank"} |Season 13 | |Circuito de Jerez - Ángel Nieto |Fri, December 11 03:20PM EST |Fri, December 11 08:20PM GMT |Sat, December 12 07:20AM AEDT |
+|[Xcelerate Racing 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=5884){:target="_blank"} |XRL’s 2026 Snow Ball | |Five Flags Speedway |Sat, December 19 07:30PM EST |Sun, December 20 12:30AM GMT |Sun, December 20 11:30AM AEDT |
+|[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 WCRSA Presented by Rdoks |Open |Watkins Glen International |Mon, December 14 09:00PM EST |Tue, December 15 02:00AM GMT |Tue, December 15 01:00PM AEDT |
 
