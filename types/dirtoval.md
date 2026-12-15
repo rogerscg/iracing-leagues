@@ -63,6 +63,7 @@
 |[APPALACHIAN DIRT TOUR](https://members.iracing.com/membersite/member/LeagueView.do?league=14981){:target="_blank"} |PRO LATE MODELS PRESENTED BY FLASH SIM SPORTS |34 |2206 | |Lincoln Speedway |Fri, December 18 08:59PM EST |Sat, December 19 01:59AM GMT |Sat, December 19 12:59PM AEDT |
 |[BYGAWD \*\*\* TOUR](https://members.iracing.com/membersite/member/LeagueView.do?league=14864){:target="_blank"} |bygawd hell tour season 1 |33 |3801 | | | | | |
 |[Rollin Thunder Racing \- Dirt Oval](https://members.iracing.com/membersite/member/LeagueView.do?league=14192){:target="_blank"} |Rollin Thunder Racing Dirt |31 |1258 |Fixed | | | | |
+|[H\.A\.D\.R\.A\.](https://members.iracing.com/membersite/member/LeagueView.do?league=14650){:target="_blank"} |HADRA |30 |3970 | | | | | |
 |[Hales Corners Speedway SIM Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4161){:target="_blank"} |Winter 26\-27 Pro Late Models |29 |2356 |Fixed | | | | |
 |[VapourTrail Speedway Series](https://members.iracing.com/membersite/member/LeagueView.do?league=6456){:target="_blank"} |Southern Cross Pro Late Model Tour |28 |2668 | | | | | |
 |[DIRTKARS PRO LATE MODEL SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=7932){:target="_blank"} |Season 13 Pro Late Models |26 |1415 | |Federated Auto Parts Raceway at I-55 |Thu, December 17 09:00PM EST |Fri, December 18 02:00AM GMT |Fri, December 18 01:00PM AEDT |
@@ -109,9 +110,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------|-----------------------------|-------|----|-----|----------------|----------------------------|----------------------------|-----------------------------|
+|--------------------------------------------------------------------------------------------------------------------|-----------------------------|-------|----|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
 |[RDR Racing Association](https://members.iracing.com/membersite/member/LeagueView.do?league=12319){:target="_blank"} |RDR National Midget Series S3 |138 |3143 | | | | | |
-|[Velocity Midget Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14787){:target="_blank"} |season 2 |24 |2247 | |Lincoln Speedway |Mon, December 14 08:00PM EST |Tue, December 15 01:00AM GMT |Tue, December 15 12:00PM AEDT |
+|[Velocity Midget Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14787){:target="_blank"} |season 2 |25 |2228 | |Federated Auto Parts Raceway at I-55 |Mon, December 21 08:00PM EST |Tue, December 22 01:00AM GMT |Tue, December 22 12:00PM AEDT |
 |[RDR Racing Association](https://members.iracing.com/membersite/member/LeagueView.do?league=12319){:target="_blank"} |RDR Regional Midget Series S2 |22 |2611 | | | | | |
 |[WA Sim Series](https://members.iracing.com/membersite/member/LeagueView.do?league=8819){:target="_blank"} |WA Midget Series |21 |2291 | | | | | |
 |[midwest dirt](https://members.iracing.com/membersite/member/LeagueView.do?league=14602){:target="_blank"} |midwest dirt \(midgets\) |18 |2122 | | | | | |
@@ -122,9 +123,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------|--------------------------|-------|----|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
-|[VRA iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12976){:target="_blank"} |nokhu season 3 dirt micros |18 |1449 |Both |Chili Bowl |Mon, December 14 08:00PM EST |Tue, December 15 01:00AM GMT |Tue, December 15 12:00PM AEDT |
-|[Valued Alliance Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=14114){:target="_blank"} |Monday Night Mayhem |13 |1655 | |USA International Speedway |Mon, December 14 07:00PM EST |Tue, December 15 12:00AM GMT |Tue, December 15 11:00AM AEDT |
+|--------------------------------------------------------------------------------------------------------------------|--------------------------|-------|----|-----|---------------------|----------------------------|----------------------------|-----------------------------|
+|[VRA iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12976){:target="_blank"} |nokhu season 3 dirt micros |18 |1462 |Both |Volusia Speedway Park |Mon, December 21 08:00PM EST |Tue, December 22 01:00AM GMT |Tue, December 22 12:00PM AEDT |
+|[Valued Alliance Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=14114){:target="_blank"} |Monday Night Mayhem |14 |1663 | | | | | |
 
 ### Dirt SprintCar - 305
 
@@ -186,9 +187,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|-------|----|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
+|----------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|-------|----|-----|-----------------------|----------------------------|----------------------------|-----------------------------|
 |[Monsters of Dirt](https://members.iracing.com/membersite/member/LeagueView.do?league=3310){:target="_blank"} |MOD STREET STOCK \(Season 18\) |84 |4327 |Fixed | | | | |
-|[United Sim Racing Confederation](https://members.iracing.com/membersite/member/LeagueView.do?league=13335){:target="_blank"} |United Sim Racing Confederation 2026/2027 Season |58 |2651 |Fixed |USA International Speedway |Mon, December 14 08:30PM EST |Tue, December 15 01:30AM GMT |Tue, December 15 12:30PM AEDT |
+|[United Sim Racing Confederation](https://members.iracing.com/membersite/member/LeagueView.do?league=13335){:target="_blank"} |United Sim Racing Confederation 2026/2027 Season |58 |2651 |Fixed |Eldora Speedway |Wed, December 16 07:00PM EST |Thu, December 17 12:00AM GMT |Thu, December 17 11:00AM AEDT |
 |[Elite Dirt Sim League](https://members.iracing.com/membersite/member/LeagueView.do?league=15195){:target="_blank"} |EDSL SSD SERIES |55 |2824 |Fixed | | | | |
 |[Dirty South Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11933){:target="_blank"} |Sunday Night Show Downs |52 |4591 |Fixed | | | | |
 |[Dirt Warrior Racing League \(DWRL presented by DWR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2763){:target="_blank"} |STREET FIGHTS S25 |42 |4291 |Fixed | | | | |
@@ -205,10 +206,11 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-------|----|-----|---------------|----------------------------|----------------------------|-----------------------------|
+|--------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-------|----|-----|-------------|--------|------|------|
 |[Lone Star Modified Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14655){:target="_blank"} |Lone Star Modified Series Season 1 |73 |2393 | | | | | |
 |[Right Rear Racing TV UMP MODIFIEDS](https://members.iracing.com/membersite/member/LeagueView.do?league=11227){:target="_blank"} |Season 2 UMPS Presented by Deadeye Construction |36 |2838 | | | | | |
-|[TRL Super League](https://members.iracing.com/membersite/member/LeagueView.do?league=5340){:target="_blank"} |TRL UMP Modifieds Super Series 2026 |32 |3071 | |Kokomo Speedway |Mon, December 14 05:00AM EST |Mon, December 14 10:00AM GMT |Mon, December 14 09:00PM AEDT |
+|[TRL Super League](https://members.iracing.com/membersite/member/LeagueView.do?league=5340){:target="_blank"} |TRL UMP Modifieds Super Series 2026 |36 |3168 | | | | | |
+|[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C\-UMP mods |24 |2358 |Open | | | | |
 |[Speedway Alliance Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11952){:target="_blank"} |OUTLAW UMP S1 |22 |2924 |Both | | | | |
 |[Over The Limit](https://members.iracing.com/membersite/member/LeagueView.do?league=6425){:target="_blank"} |Season 4 UMP |20 |2830 | | | | | |
 |[Silver Bullet Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8704){:target="_blank"} |SBR FIXED UMPS |19 |2868 |Both | | | | |
@@ -220,16 +222,16 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|-------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|-------|----|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
+|-------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|-------|----|-----|-----------------------|----------------------------|----------------------------|-----------------------------|
 |[DIRTcar eSports \| Digital Dash III](https://members.iracing.com/membersite/member/LeagueView.do?league=10762){:target="_blank"} |2026 DIRTcar eSports |231 |4351 |Fixed | | | | |
 |[Dirt Sprint Car Championship Series \(DSCCS\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2547){:target="_blank"} |2026 DSCCS 410 Tour |171 |5179 |Open | | | | |
 |[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- BIG  BLOCK MODS |115 |2582 |Open | | | | |
 |[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- PRO LATE MODELS |112 |2663 |Open | | | | |
 |[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- HH \- 360 |111 |2525 |Open | | | | |
 |[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- HH \- MIDGET |72 |2308 |Open | | | | |
-|[La Série QUÉBEC DIRT](https://members.iracing.com/membersite/member/LeagueView.do?league=10837){:target="_blank"} |hiver 2026\-2027 |61 |2212 | | | | | |
+|[La Série QUÉBEC DIRT](https://members.iracing.com/membersite/member/LeagueView.do?league=10837){:target="_blank"} |hiver 2026\-2027 |61 |2212 | |Lincoln Speedway |Mon, December 14 07:15PM EST |Tue, December 15 12:15AM GMT |Tue, December 15 11:15AM AEDT |
 |[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- MATINEE 358 DIRT MODS |60 |2050 |Open | | | | |
-|[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- MATINEE 360 |59 |2044 |Open |Limaland Motorsports Park |Mon, December 14 01:30PM EST |Mon, December 14 06:30PM GMT |Tue, December 15 05:30AM AEDT |
+|[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- MATINEE 360 |59 |2045 |Open | | | | |
 |[Wheels Up Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12227){:target="_blank"} |season 2 |58 |3815 | | | | | |
 |[Micro Sprint Hub \- Micro Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13771){:target="_blank"} |Micro Sprint Hub Winter Championship |58 |2844 | | | | | |
 |[Dirt Track Junkies](https://members.iracing.com/membersite/member/LeagueView.do?league=13031){:target="_blank"} |DTJ Season 4 |53 |2170 |Fixed | | | | |
@@ -242,12 +244,12 @@
 |[International Dirt Racing Association \- IDRA](https://members.iracing.com/membersite/member/LeagueView.do?league=15355){:target="_blank"} |IDRA Season 1 |19 |1478 | | | | | |
 |[OTL Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=2587){:target="_blank"} |OTL Midwest Sprint Car Series |19 |2126 | | | | | |
 |[midwest iracing league](https://members.iracing.com/membersite/member/LeagueView.do?league=15634){:target="_blank"} |midwest |19 |1650 | | | | | |
-|[VRA iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12976){:target="_blank"} |VRA Outlaws |17 |1482 |Both |Knoxville Raceway |Mon, December 14 09:00PM EST |Tue, December 15 02:00AM GMT |Tue, December 15 01:00PM AEDT |
+|[VRA iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12976){:target="_blank"} |VRA Outlaws |17 |1482 |Both |Eldora Speedway |Mon, December 21 09:00PM EST |Tue, December 22 02:00AM GMT |Tue, December 22 01:00PM AEDT |
 |[Four in The Mud Touring Series Bud](https://members.iracing.com/membersite/member/LeagueView.do?league=13612){:target="_blank"} |FITMITS \- Season 2 |14 |1897 | | | | | |
 |[Four in The Mud Touring Series Bud](https://members.iracing.com/membersite/member/LeagueView.do?league=13612){:target="_blank"} |Four in The Mud Touring Series Bud Season \#1 |13 |1944 | | | | | |
 |[The Big Dance super series](https://members.iracing.com/membersite/member/LeagueView.do?league=14737){:target="_blank"} |26\-27 Big Blocks/358s |13 |2000 |Fixed | | | | |
 |[MO Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=4895){:target="_blank"} |2026\-2027 WINTER |13 |2818 | |Chili Bowl |Mon, December 14 08:45PM EST |Tue, December 15 01:45AM GMT |Tue, December 15 12:45PM AEDT |
 |[4 Stooges Outrageous Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=12027){:target="_blank"} |Stooges Saturday Night Speedway |12 |1199 | |Williams Grove Speedway |Fri, December 18 07:00PM EST |Sat, December 19 12:00AM GMT |Sat, December 19 11:00AM AEDT |
-|[Retro Rebels Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=6553){:target="_blank"} |Fall Brawl Dirt Racing Tour |12 |1832 | |Lanier National Speedway |Mon, December 14 07:30PM EST |Tue, December 15 12:30AM GMT |Tue, December 15 11:30AM AEDT |
+|[Retro Rebels Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=6553){:target="_blank"} |Fall Brawl Dirt Racing Tour |12 |1832 | |Oswego Speedway |Mon, December 21 07:30PM EST |Tue, December 22 12:30AM GMT |Tue, December 22 11:30AM AEDT |
 |[Northwest Oval Series](https://members.iracing.com/membersite/member/LeagueView.do?league=7783){:target="_blank"} |Northwest Dirt Oval Series |11 |1379 |Fixed | | | | |
 

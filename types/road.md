@@ -29,10 +29,12 @@
 |[GRS Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14973){:target="_blank"} |Caterham 420R Season 2 |19 |1416 |Both |Snetterton Circuit |Fri, December 18 03:00PM EST |Fri, December 18 08:00PM GMT |Sat, December 19 07:00AM AEDT |
 |[Diode Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=12886){:target="_blank"} |Diode Cup Season 5 |18 |2150 | | | | | |
 |[Green Villain Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=13613){:target="_blank"} |GVM Season 5 |14 |1677 | |Rudskogen Motorsenter |Tue, December 15 08:00PM EST |Wed, December 16 01:00AM GMT |Wed, December 16 12:00PM AEDT |
+|[60PLUS Racing Adventures](https://members.iracing.com/membersite/member/LeagueView.do?league=2022){:target="_blank"} |60 Plus Season 41 \- Caterham 420 |14 |1719 |Fixed |Oulton Park Circuit |Mon, December 21 02:00PM EST |Mon, December 21 07:00PM GMT |Tue, December 22 06:00AM AEDT |
 |[Retro Rebels Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=6553){:target="_blank"} |Caterham 420 Series |12 |1022 | | | | | |
 |[PARC](https://members.iracing.com/membersite/member/LeagueView.do?league=14455){:target="_blank"} |9\-3\-7 Championship |12 |1425 |Fixed |Canadian Tire Motorsports Park |Sun, December 20 07:00PM EST |Mon, December 21 12:00AM GMT |Mon, December 21 11:00AM AEDT |
 |[BMWCCA Buckeye Chapter eSports](https://members.iracing.com/membersite/member/LeagueView.do?league=5084){:target="_blank"} |2026 Season 4: Wednesday 420R |11 |2053 | | | | | |
 |[Direct Drive Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=12413){:target="_blank"} |Caterham 420 R Series |11 |1400 |Open |Road Atlanta |Tue, November 17 07:30PM EST |Wed, November 18 12:30AM GMT |Wed, November 18 11:30AM AEDT |
+|[Maxx Bantz Open](https://members.iracing.com/membersite/member/LeagueView.do?league=2706){:target="_blank"} |Maxx Bantz \| Revolution |11 |2096 |Fixed | | | | |
 
 ### Caterham Academy
 
@@ -78,12 +80,12 @@
 |[SIMCO](https://members.iracing.com/membersite/member/LeagueView.do?league=11871){:target="_blank"} |BMW M2 Cup 2026 |19 |2194 |Open | | | | |
 |[Positive Perception \- iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15451){:target="_blank"} |Positive Perception iRacing \- Season 1 |19 |2122 |Open | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 4 |19 |2520 |Fixed |Oulton Park Circuit |Wed, December 16 10:00AM EST |Wed, December 16 03:00PM GMT |Thu, December 17 02:00AM AEDT |
-|[Podium Wolves Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15482){:target="_blank"} |M2 Inaugural |18 |1626 |Both |Tsukuba Circuit |Sun, December 20 01:00PM EST |Sun, December 20 06:00PM GMT |Mon, December 21 05:00AM AEDT |
+|[Podium Wolves Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15482){:target="_blank"} |M2 Inaugural |18 |1626 |Both |Tsukuba Circuit |Sun, December 20 03:00PM EST |Sun, December 20 08:00PM GMT |Mon, December 21 07:00AM AEDT |
 |[Skitter Creek Drivers Club](https://members.iracing.com/membersite/member/LeagueView.do?league=8870){:target="_blank"} |Club S6 |16 |1337 |Fixed | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 1 |15 |3230 |Fixed | | | | |
 |[Skip Barber Sim Racing Fall Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15383){:target="_blank"} |Fall 2026 |14 |2020 | | | | | |
+|[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 2 |14 |2934 |Fixed | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 3 |14 |2415 |Fixed |Oulton Park Circuit |Tue, December 15 10:00AM EST |Tue, December 15 03:00PM GMT |Wed, December 16 02:00AM AEDT |
-|[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 2 |13 |2946 |Fixed |Oulton Park Circuit |Mon, December 14 10:00AM EST |Mon, December 14 03:00PM GMT |Tue, December 15 02:00AM AEDT |
 |[Slow & Sweaty Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12249){:target="_blank"} |SZN 11 \- RETURN TO THE THUNDERDOME |12 |2173 | |Indianapolis Motor Speedway |Tue, December 15 10:30PM EST |Wed, December 16 03:30AM GMT |Wed, December 16 02:30PM AEDT |
 
 ### SRX
@@ -109,4 +111,5 @@
 |[OzOval V8SC Oval Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10491){:target="_blank"} |2026B |45 |2190 |Fixed | | | | |
 |[TRL Super League](https://members.iracing.com/membersite/member/LeagueView.do?league=5340){:target="_blank"} |TRL Supercars Super Series 2026 |40 |1266 | | | | | |
 |[OZ\-E SIM RACING \- V8](https://members.iracing.com/membersite/member/LeagueView.do?league=11564){:target="_blank"} |V8  SUPERCARS GEN3 SEASON 10 |37 |1860 |Both | | | | |
+|[AUS SPRINT SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=8178){:target="_blank"} |Aus Sprints S30 Saturday |21 |1582 | | | | | |
 
