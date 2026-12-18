@@ -5,29 +5,13 @@
 
 # NASCAR
 
-### ARCA
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------|-------------------------|-----|------------------------|----------------------------|----------------------------|-----------------------------|
-|[60PLUS Racing Adventures](https://members.iracing.com/membersite/member/LeagueView.do?league=2022){:target="_blank"} |60 Plus Season 41 \- ARCA |Fixed |Charlotte Motor Speedway |Thu, December 17 12:00PM EST |Thu, December 17 05:00PM GMT |Fri, December 18 04:00AM AEDT |
-
-### NASCAR O'Reilly Series
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------|--------------------------------------|-----|---------------|----------------------------|----------------------------|-----------------------------|
-|[KCERacing](https://members.iracing.com/membersite/member/LeagueView.do?league=7607){:target="_blank"} |KCERacing O'Reilly Series \- Season 10 |Fixed |Kansas Speedway |Thu, December 17 08:00PM EST |Fri, December 18 01:00AM GMT |Fri, December 18 12:00PM AEDT |
-
 ### NASCAR Truck Series
 
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |-----------------------------------------------------------------------------------------------------------------------|---------------------------|-----|-----------------------|----------------------------|----------------------------|-----------------------------|
-|[The Pickle Gang Race Hub](https://members.iracing.com/membersite/member/LeagueView.do?league=9228){:target="_blank"} |Saturday Racing League |Fixed |Martinsville Speedway |Sat, December 19 04:00PM EST |Sat, December 19 09:00PM GMT |Sun, December 20 08:00AM AEDT |
+|[The Pickle Gang Race Hub](https://members.iracing.com/membersite/member/LeagueView.do?league=9228){:target="_blank"} |Saturday Racing League |Fixed |Martinsville Speedway |Sat, December 19 06:00PM EST |Sat, December 19 11:00PM GMT |Sun, December 20 10:00AM AEDT |
 |[Lake Effect Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14914){:target="_blank"} |Super Speedway Truck Series |Fixed |Talladega Superspeedway |Mon, December 21 08:30PM EST |Tue, December 22 01:30AM GMT |Tue, December 22 12:30PM AEDT |
 
 # Oval
@@ -55,14 +39,6 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |------------------------------------------------------------------------------------------------------------------------------------------|-----------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[VFW's Combat Tested Gaming Jr Iracing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15368){:target="_blank"} |CTG Jr\. Season 2 |Fixed |Nashville Fairgrounds Speedway |Sun, December 20 06:00PM EST |Sun, December 20 11:00PM GMT |Mon, December 21 10:00AM AEDT |
-
-### Sprint Car
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-------------------------------------------------------------------------------------------------------------|------------------------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
-|[Roc Wyler Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=1546){:target="_blank"} |2027 Winter Silver Crown |Fixed |USA International Speedway |Thu, December 17 07:00PM EST |Fri, December 18 12:00AM GMT |Fri, December 18 11:00AM AEDT |
 
 ### Super Late Model
 
@@ -101,13 +77,13 @@
 |[FV Weekend Warriors](https://members.iracing.com/membersite/member/LeagueView.do?league=6956){:target="_blank"} |WW FV 2027 S1 |Open |Long Beach Street Circuit |Sat, December 19 01:30PM EST |Sat, December 19 06:30PM GMT |Sun, December 20 05:30AM AEDT |
 |[Formula Vee Trophy by TGR NATION](https://members.iracing.com/membersite/member/LeagueView.do?league=13632){:target="_blank"} |Formula Vee Trophy S5 |Fixed |Charlotte Motor Speedway |Sun, December 20 06:59PM EST |Sun, December 20 11:59PM GMT |Mon, December 21 10:59AM AEDT |
 
-### Hosted All Cars Class
+### Lotus 79
 
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------|-----------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
-|[Blue Flags & Dads](https://members.iracing.com/membersite/member/LeagueView.do?league=12713){:target="_blank"} |2027S1 FLDR |Both |Autodromo Nazionale Monza |Thu, December 17 08:30PM EST |Fri, December 18 01:30AM GMT |Fri, December 18 12:30PM AEDT |
+|---------------------------------------------------------------------------------------------------------------------------|--------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
+|[Sim Racers Group Saturday 79s](https://members.iracing.com/membersite/member/LeagueView.do?league=11561){:target="_blank"} |2027 S1 Saturday 79s |Fixed |Circuit Gilles Villeneuve |Sat, December 19 09:00PM EST |Sun, December 20 02:00AM GMT |Sun, December 20 01:00PM AEDT |
 
 ### Skip Barber Race Series
 
@@ -132,9 +108,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------------|--------------------------------------|-----|--------------------|----------------------------|----------------------------|-----------------------------|
+|-----------------------------------------------------------------------------------------------------------------|-------------------------------------|-----|--------------------|----------------------------|----------------------------|-----------------------------|
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S19 Euro/Global Porsche Cup Challenge |Both |Nürburgring Combined |Sun, December 20 02:00PM EST |Sun, December 20 07:00PM GMT |Mon, December 21 06:00AM AEDT |
-|[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S19 The Americas Porsche Cup Challenge |Both |Nürburgring Combined |Thu, December 17 08:00PM EST |Fri, December 18 01:00AM GMT |Fri, December 18 12:00PM AEDT |
 
 ### GT4 Class
 
@@ -150,17 +125,8 @@
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
-|[Club Scandinavia League](https://members.iracing.com/membersite/member/LeagueView.do?league=1367){:target="_blank"} |2027 S1 Academy Series |Both |Lime Rock Park |Thu, December 17 02:00PM EST |Thu, December 17 07:00PM GMT |Fri, December 18 06:00AM AEDT |
 |[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 WCR Slow Car Sunday Presented by Trophi\.ai |Open |Tsukuba Circuit |Sun, December 20 09:00PM EST |Mon, December 21 02:00AM GMT |Mon, December 21 01:00PM AEDT |
 |[Friendly Sim Racing \(FSR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2061){:target="_blank"} |SCR Season 5 |Both |Watkins Glen International |Wed, December 23 06:00PM EST |Wed, December 23 11:00PM GMT |Thu, December 24 10:00AM AEDT |
-
-### Renault Clio
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------|------------------|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
-|[Clio Community](https://members.iracing.com/membersite/member/LeagueView.do?league=13974){:target="_blank"} |Clio Dirt Season 3 |Both |Crandon International Raceway |Thu, December 17 01:30PM EST |Thu, December 17 06:30PM GMT |Fri, December 18 05:30AM AEDT |
 
 ### Toyota GR86
 
@@ -170,15 +136,15 @@
 |------------------------------------------------------------------------------------------------------|-----------|-----|------------|----------------------------|----------------------------|-----------------------------|
 |[APEX THIS](https://members.iracing.com/membersite/member/LeagueView.do?league=3265){:target="_blank"} |S30 \- GR86 |Both |Road Atlanta |Sun, December 20 07:00PM EST |Mon, December 21 12:00AM GMT |Mon, December 21 11:00AM AEDT |
 
-# Prototype
-
-### Radical SR10
+### VW Jetta TDI Cup
 
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------|---------------------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
-|[Radical Race Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5547){:target="_blank"} |Radical Race Series 2027 Season 1 |Open |Circuit Gilles Villeneuve |Thu, December 17 02:15PM EST |Thu, December 17 07:15PM GMT |Fri, December 18 06:15AM AEDT |
+|----------------------------------------------------------------------------------------------------------|--------------------|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
+|[FHP\-Funliga](https://members.iracing.com/membersite/member/LeagueView.do?league=15747){:target="_blank"} |FHP\-Weihnachtsfeier | |Motorsport Arena Oschersleben |Fri, December 18 12:30PM EST |Fri, December 18 05:30PM GMT |Sat, December 19 04:30AM AEDT |
+
+# Prototype
 
 ### Spec Racer Ford
 
@@ -190,14 +156,6 @@
 
 # Road
 
-### Caterham 420R
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------|---------------------------------|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
-|[UK Sim Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=2378){:target="_blank"} |UKSR Caterham 420r \- Thursday S2 |Open |Donington Park Racing Circuit |Thu, December 17 01:00PM EST |Thu, December 17 06:00PM GMT |Fri, December 18 05:00AM AEDT |
-
 ### Supercars Gen 3
 
 [Back to Top](#)  
@@ -206,24 +164,6 @@
 |---------------------------------------------------------------------------------------------------------|-------------------------|-----|------------------------|----------------------------|----------------------------|-----------------------------|
 |[ILP Leagues](https://members.iracing.com/membersite/member/LeagueView.do?league=12585){:target="_blank"} |OzOvals V8 Supercars 2027 | |Charlotte Motor Speedway |Sun, December 20 03:30AM EST |Sun, December 20 08:30AM GMT |Sun, December 20 07:30PM AEDT |
 
-# Dirt Oval
-
-### Dirt Late Model - Pro
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------|-----------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
-|[BURP THE THROTTLE](https://members.iracing.com/membersite/member/LeagueView.do?league=15702){:target="_blank"} |BURP THE THROTTLE | |Port Royal Speedway |Thu, December 17 07:00PM EST |Fri, December 18 12:00AM GMT |Fri, December 18 11:00AM AEDT |
-
-### Dirt Midget
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------------------|----------------------------|-----|---------------|----------------------------|----------------------------|-----------------------------|
-|[Brayden's Iracing Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15646){:target="_blank"} |Midget Championship Season 1 | |Eldora Speedway |Fri, December 18 02:55AM EST |Fri, December 18 07:55AM GMT |Fri, December 18 06:55PM AEDT |
-
 # Multi-class/Unclassified
 
 ### GT3 2025
@@ -231,11 +171,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
-|[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 WCR GT3 by Trophi\.ai |Open |Autodromo Nazionale Monza |Thu, December 17 09:00PM EST |Fri, December 18 02:00AM GMT |Fri, December 18 01:00PM AEDT |
+|---------------------------------------------------------------------------------------------------------------------|------------------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Club50](https://members.iracing.com/membersite/member/LeagueView.do?league=13069){:target="_blank"} |Club50 GT3 2027S1 | |Willow Springs International Raceway |Sun, December 20 02:00PM EST |Sun, December 20 07:00PM GMT |Mon, December 21 06:00AM AEDT |
 |[60PLUS Racing Adventures](https://members.iracing.com/membersite/member/LeagueView.do?league=2022){:target="_blank"} |60 Plus Season 41 \- GT3 |Fixed |Willow Springs International Raceway |Fri, December 18 02:00PM EST |Fri, December 18 07:00PM GMT |Sat, December 19 06:00AM AEDT |
-|[OMFG League \+ more\!](https://members.iracing.com/membersite/member/LeagueView.do?league=13710){:target="_blank"} |Season 4\! Starting to get rowdy\! Elbows out\! |Open |Autodromo Nazionale Monza |Thu, December 17 10:10PM EST |Fri, December 18 03:10AM GMT |Fri, December 18 02:10PM AEDT |
 
 ### GT3Career
 
