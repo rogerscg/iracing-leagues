@@ -60,14 +60,6 @@
 |[iGPFun](https://members.iracing.com/membersite/member/LeagueView.do?league=637){:target="_blank"} |F4 \- 2027 Season 1 |Open |Oulton Park Circuit |Sun, December 20 01:30PM EST |Sun, December 20 06:30PM GMT |Mon, December 21 05:30AM AEDT |
 |[PHA Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=10304){:target="_blank"} |2027 PHA F4  |Fixed |Lime Rock Park |Sun, December 20 07:15PM EST |Mon, December 21 12:15AM GMT |Mon, December 21 11:15AM AEDT |
 
-### Formula Vee - Classic
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------|-----------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
-|[A Bunch of Vegetables](https://members.iracing.com/membersite/member/LeagueView.do?league=7845){:target="_blank"} |test season | |Mount Washington Hillclimb |Fri, December 18 01:07PM EST |Fri, December 18 06:07PM GMT |Sat, December 19 05:07AM AEDT |
-
 ### Formula Vees - Base
 
 [Back to Top](#)  
@@ -127,6 +119,7 @@
 |------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
 |[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 WCR Slow Car Sunday Presented by Trophi\.ai |Open |Tsukuba Circuit |Sun, December 20 09:00PM EST |Mon, December 21 02:00AM GMT |Mon, December 21 01:00PM AEDT |
 |[Friendly Sim Racing \(FSR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2061){:target="_blank"} |SCR Season 5 |Both |Watkins Glen International |Wed, December 23 06:00PM EST |Wed, December 23 11:00PM GMT |Thu, December 24 10:00AM AEDT |
+|[\#GRIDLIFE iRacers](https://members.iracing.com/membersite/member/LeagueView.do?league=3001){:target="_blank"} |Test for 2027 |Both |Road Atlanta |Tue, December 22 07:29PM EST |Wed, December 23 12:29AM GMT |Wed, December 23 11:29AM AEDT |
 
 ### Toyota GR86
 
@@ -136,14 +129,6 @@
 |------------------------------------------------------------------------------------------------------|-----------|-----|------------|----------------------------|----------------------------|-----------------------------|
 |[APEX THIS](https://members.iracing.com/membersite/member/LeagueView.do?league=3265){:target="_blank"} |S30 \- GR86 |Both |Road Atlanta |Sun, December 20 07:00PM EST |Mon, December 21 12:00AM GMT |Mon, December 21 11:00AM AEDT |
 
-### VW Jetta TDI Cup
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------|--------------------|-----|-----------------------------|----------------------------|----------------------------|-----------------------------|
-|[FHP\-Funliga](https://members.iracing.com/membersite/member/LeagueView.do?league=15747){:target="_blank"} |FHP\-Weihnachtsfeier | |Motorsport Arena Oschersleben |Fri, December 18 12:30PM EST |Fri, December 18 05:30PM GMT |Sat, December 19 04:30AM AEDT |
-
 # Prototype
 
 ### Spec Racer Ford
@@ -151,8 +136,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------|--------------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
-|[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 Friday Night SRF |Open |Circuito de Navarra |Fri, December 18 09:00PM EST |Sat, December 19 02:00AM GMT |Sat, December 19 01:00PM AEDT |
+|-----------------------------------------------------------------------------------------------------------------|--------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
+|[SRF Weekend Warriors](https://members.iracing.com/membersite/member/LeagueView.do?league=1566){:target="_blank"} |2027 S1 SRF WW |Open |Circuito de Navarra |Sun, December 20 01:40PM EST |Sun, December 20 06:40PM GMT |Mon, December 21 05:40AM AEDT |
 
 # Road
 
@@ -171,9 +156,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------|------------------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
+|----------------------------------------------------------------------------------------------------|-----------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Club50](https://members.iracing.com/membersite/member/LeagueView.do?league=13069){:target="_blank"} |Club50 GT3 2027S1 | |Willow Springs International Raceway |Sun, December 20 02:00PM EST |Sun, December 20 07:00PM GMT |Mon, December 21 06:00AM AEDT |
-|[60PLUS Racing Adventures](https://members.iracing.com/membersite/member/LeagueView.do?league=2022){:target="_blank"} |60 Plus Season 41 \- GT3 |Fixed |Willow Springs International Raceway |Fri, December 18 02:00PM EST |Fri, December 18 07:00PM GMT |Sat, December 19 06:00AM AEDT |
 
 ### GT3Career
 
@@ -188,8 +172,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------|-------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
+|-------------------------------------------------------------------------------------------------------------------------|-------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Xcelerate Racing 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=5884){:target="_blank"} |XRL’s 2026 Snow Ball | |Five Flags Speedway |Sat, December 19 07:30PM EST |Sun, December 20 12:30AM GMT |Sun, December 20 11:30AM AEDT |
 |[Farmen Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11807){:target="_blank"} |Funraces | |Mount Washington Hillclimb |Sun, December 20 02:00PM EST |Sun, December 20 07:00PM GMT |Mon, December 21 06:00AM AEDT |
 |[Home Motorsports \(HMS\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7888){:target="_blank"} |GT3/GT4 Sunday 2027\-S01 Winter |Fixed |Daytona International Speedway |Sun, December 20 01:00PM EST |Sun, December 20 06:00PM GMT |Mon, December 21 05:00AM AEDT |
+|[Clark St\. James GT3 League](https://members.iracing.com/membersite/member/LeagueView.do?league=11737){:target="_blank"} |Festive Fun Races | |Oulton Park Circuit |Mon, December 21 02:00PM EST |Mon, December 21 07:00PM GMT |Tue, December 22 06:00AM AEDT |
 
