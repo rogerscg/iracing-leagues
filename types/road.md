@@ -73,7 +73,7 @@
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
 |--------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------|----|-----|---------------|----------------------------|----------------------------|-----------------------------|
-|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Pre\-Qualifying |161 |1926 |Fixed |Lime Rock Park |Sat, December 19 11:00AM EST |Sat, December 19 04:00PM GMT |Sun, December 20 03:00AM AEDT |
+|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Pre\-Qualifying |188 |1955 |Fixed |Lime Rock Park |Sun, December 20 02:00PM EST |Sun, December 20 07:00PM GMT |Mon, December 21 06:00AM AEDT |
 |[Race Place Simracing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=13330){:target="_blank"} |RP M2 Cup \- Season 1 |54 |1953 |Fixed | | | | |
 |[Kansas City Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9275){:target="_blank"} |DLB Precision ///M Spec Tour |36 |1957 |Both | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj Race |33 |2591 |Fixed | | | | |
@@ -105,12 +105,12 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|-------------------|----------------------------|----------------------------|-----------------------------|
+|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|-------------|--------|------|------|
 |[V8SCOPS](https://members.iracing.com/membersite/member/LeagueView.do?league=9964){:target="_blank"} |2026 Pre\-Qualifying |176 |None |Open | | | | |
 |[GSRC\.inc Trophi\.AI V8 Supercar Elite Seires](https://members.iracing.com/membersite/member/LeagueView.do?league=5308){:target="_blank"} |2026D V8SC Elite Series \- Trophi\.AI |101 |2620 | | | | | |
 |[The Gentlemen's Sim Racing Club Inc](https://members.iracing.com/membersite/member/LeagueView.do?league=3143){:target="_blank"} |2026D V8SC Development Series \- Trophi\.AI |83 |1846 |Both | | | | |
+|[OZ\-E SIM RACING \- V8](https://members.iracing.com/membersite/member/LeagueView.do?league=11564){:target="_blank"} |V8 SUPERCARS GEN3 SEASON 11 |75 |2144 |Both | | | | |
 |[AUS SPRINT SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=8178){:target="_blank"} |Aus Sprints season 29 Saturday |73 |1520 | | | | | |
-|[OZ\-E SIM RACING \- V8](https://members.iracing.com/membersite/member/LeagueView.do?league=11564){:target="_blank"} |V8 SUPERCARS GEN3 SEASON 11 |73 |2085 |Both |Oulton Park Circuit |Sun, December 20 03:00AM EST |Sun, December 20 08:00AM GMT |Sun, December 20 07:00PM AEDT |
 |[STONECOLD RACING LEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=5970){:target="_blank"} |Stonecold V8 Thursdays \- Season 2 2026 |55 |1630 | | | | | |
 |[OzOval V8SC Oval Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10491){:target="_blank"} |2026B |45 |2190 |Fixed | | | | |
 |[TRL Super League](https://members.iracing.com/membersite/member/LeagueView.do?league=5340){:target="_blank"} |TRL Supercars Super Series 2026 |40 |1266 | | | | | |

@@ -11,26 +11,9 @@
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |-----------------------------------------------------------------------------------------------------------------------|---------------------------|-----|-----------------------|----------------------------|----------------------------|-----------------------------|
-|[The Pickle Gang Race Hub](https://members.iracing.com/membersite/member/LeagueView.do?league=9228){:target="_blank"} |Saturday Racing League |Fixed |Martinsville Speedway |Sat, December 19 06:00PM EST |Sat, December 19 11:00PM GMT |Sun, December 20 10:00AM AEDT |
 |[Lake Effect Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14914){:target="_blank"} |Super Speedway Truck Series |Fixed |Talladega Superspeedway |Mon, December 21 08:30PM EST |Tue, December 22 01:30AM GMT |Tue, December 22 12:30PM AEDT |
 
 # Oval
-
-### Gen 4 Grand National
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------------|-------------------------|-----|--------------------|----------------------------|----------------------------|-----------------------------|
-|[Good Brothers Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=3487){:target="_blank"} |GBR Grand National Season |Both |Chicagoland Speedway |Sat, December 19 09:45PM EST |Sun, December 20 02:45AM GMT |Sun, December 20 01:45PM AEDT |
-
-### Hosted All Cars Class
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------|-----------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
-|[2026 Elite Winter Derby](https://members.iracing.com/membersite/member/LeagueView.do?league=2326){:target="_blank"} |2026 Winter Derby |Fixed |Five Flags Speedway |Sat, December 19 08:00PM EST |Sun, December 20 01:00AM GMT |Sun, December 20 12:00PM AEDT |
 
 ### Late Model Stock
 
@@ -50,6 +33,14 @@
 
 # Open-wheel
 
+### Dallara IR18
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|----------------------------------------------------------------------------------------------------------------|----------------------------|-----|--------------------|----------------------------|----------------------------|-----------------------------|
+|[Vortex Open Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15344){:target="_blank"} |INDY Open Series \- Season 1 |Fixed |Texas Motor Speedway |Sun, December 27 11:30AM EST |Sun, December 27 04:30PM GMT |Mon, December 28 03:30AM AEDT |
+
 ### FIA F4
 
 [Back to Top](#)  
@@ -65,17 +56,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------|---------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
-|[FV Weekend Warriors](https://members.iracing.com/membersite/member/LeagueView.do?league=6956){:target="_blank"} |WW FV 2027 S1 |Open |Long Beach Street Circuit |Sat, December 19 01:30PM EST |Sat, December 19 06:30PM GMT |Sun, December 20 05:30AM AEDT |
+|------------------------------------------------------------------------------------------------------------------------------|---------------------|-----|------------------------|----------------------------|----------------------------|-----------------------------|
 |[Formula Vee Trophy by TGR NATION](https://members.iracing.com/membersite/member/LeagueView.do?league=13632){:target="_blank"} |Formula Vee Trophy S5 |Fixed |Charlotte Motor Speedway |Sun, December 20 06:59PM EST |Sun, December 20 11:59PM GMT |Mon, December 21 10:59AM AEDT |
-
-### Lotus 79
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------------|--------------------|-----|-------------------------|----------------------------|----------------------------|-----------------------------|
-|[Sim Racers Group Saturday 79s](https://members.iracing.com/membersite/member/LeagueView.do?league=11561){:target="_blank"} |2027 S1 Saturday 79s |Fixed |Circuit Gilles Villeneuve |Sat, December 19 09:00PM EST |Sun, December 20 02:00AM GMT |Sun, December 20 01:00PM AEDT |
 
 ### Skip Barber Race Series
 
@@ -139,16 +121,6 @@
 |-----------------------------------------------------------------------------------------------------------------|--------------|-----|-------------------|----------------------------|----------------------------|-----------------------------|
 |[SRF Weekend Warriors](https://members.iracing.com/membersite/member/LeagueView.do?league=1566){:target="_blank"} |2027 S1 SRF WW |Open |Circuito de Navarra |Sun, December 20 01:40PM EST |Sun, December 20 06:40PM GMT |Mon, December 21 05:40AM AEDT |
 
-# Road
-
-### Supercars Gen 3
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------|-------------------------|-----|------------------------|----------------------------|----------------------------|-----------------------------|
-|[ILP Leagues](https://members.iracing.com/membersite/member/LeagueView.do?league=12585){:target="_blank"} |OzOvals V8 Supercars 2027 | |Charlotte Motor Speedway |Sun, December 20 03:30AM EST |Sun, December 20 08:30AM GMT |Sun, December 20 07:30PM AEDT |
-
 # Multi-class/Unclassified
 
 ### GT3 2025
@@ -156,8 +128,9 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------|-----------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
+|-----------------------------------------------------------------------------------------------------------------------------|-----------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
 |[Club50](https://members.iracing.com/membersite/member/LeagueView.do?league=13069){:target="_blank"} |Club50 GT3 2027S1 | |Willow Springs International Raceway |Sun, December 20 02:00PM EST |Sun, December 20 07:00PM GMT |Mon, December 21 06:00AM AEDT |
+|[GT3 Xperience by BavarianSimTec](https://members.iracing.com/membersite/member/LeagueView.do?league=13425){:target="_blank"} |2027/1 |Open |Autodromo Nazionale Monza |Tue, December 22 11:45AM EST |Tue, December 22 04:45PM GMT |Wed, December 23 03:45AM AEDT |
 
 ### GT3Career
 
@@ -173,7 +146,6 @@
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |-------------------------------------------------------------------------------------------------------------------------|-------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
-|[Xcelerate Racing 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=5884){:target="_blank"} |XRL’s 2026 Snow Ball | |Five Flags Speedway |Sat, December 19 07:30PM EST |Sun, December 20 12:30AM GMT |Sun, December 20 11:30AM AEDT |
 |[Farmen Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11807){:target="_blank"} |Funraces | |Mount Washington Hillclimb |Sun, December 20 02:00PM EST |Sun, December 20 07:00PM GMT |Mon, December 21 06:00AM AEDT |
 |[Home Motorsports \(HMS\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7888){:target="_blank"} |GT3/GT4 Sunday 2027\-S01 Winter |Fixed |Daytona International Speedway |Sun, December 20 01:00PM EST |Sun, December 20 06:00PM GMT |Mon, December 21 05:00AM AEDT |
 |[Clark St\. James GT3 League](https://members.iracing.com/membersite/member/LeagueView.do?league=11737){:target="_blank"} |Festive Fun Races | |Oulton Park Circuit |Mon, December 21 02:00PM EST |Mon, December 21 07:00PM GMT |Tue, December 22 06:00AM AEDT |
