@@ -2,10 +2,6 @@
 
 | League Name | Discord | About |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[FishNChips](https://members.iracing.com/membersite/member/LeagueView.do?league=15691){:target="_blank"} | |WOT |
-|[New England Modified Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=15689){:target="_blank"} | |Fixed Tour Type Modified racing |
-|[Xtreme Team Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15692){:target="_blank"} | |Community Focused iRacing NASCAR League |
-|[Empire Super Dirt Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15688){:target="_blank"} | |Dirt Oval League |
 |[HTX SIM LEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=15696){:target="_blank"} | |HTX SIM LEAGUE runs Tuesday\-night GT3 and GTP multiclass racing with separate drivers’ championships\. Season 1 runs January 12–April 13, 2027\. Lobby opens at 8:45 PM Central, open qualifying starts at 9:45 PM, and the green flag is at 10:00 PM\. Compete • Improve • Belong\. |
 |[The Dirt Dynasty Midget Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15697){:target="_blank"} | |Home of the drivers that chase DYNASTY\! Since 2026, The DDMS has grown to be a strong, well built league we hope people look forward to racing\. Free entry to join\! |
 |[The Proving Ground \| Special Events](https://members.iracing.com/membersite/member/LeagueView.do?league=15695){:target="_blank"} | | |
@@ -13,7 +9,7 @@
 |[8 Mile Grid](https://members.iracing.com/membersite/member/LeagueView.do?league=15699){:target="_blank"} | |The Ultimate Head\-to\-Head |
 |[BURP THE THROTTLE](https://members.iracing.com/membersite/member/LeagueView.do?league=15702){:target="_blank"} | |DIRT PRO\-LATE MODELS |
 |[Grid Up practice](https://members.iracing.com/membersite/member/LeagueView.do?league=15703){:target="_blank"} | |practice session |
-|[KMRL TBD League](https://members.iracing.com/membersite/member/LeagueView.do?league=15698){:target="_blank"} | |TBD |
+|[KMRL ARCA League](https://members.iracing.com/membersite/member/LeagueView.do?league=15698){:target="_blank"} | |TBD |
 |[DLN Holiday Shootout](https://members.iracing.com/membersite/member/LeagueView.do?league=15700){:target="_blank"} | |J Henny Promotions |
 |[Lil Bundy's Midget Showdown](https://members.iracing.com/membersite/member/LeagueView.do?league=15704){:target="_blank"} | | |
 |[KMRL Late Model PRO League](https://members.iracing.com/membersite/member/LeagueView.do?league=15705){:target="_blank"} | |Late Model\- Pro Series |
@@ -66,4 +62,8 @@
 |[SSR E\-Sport](https://members.iracing.com/membersite/member/LeagueView.do?league=15758){:target="_blank"} | |Private league for SSR eSport team members\. Dedicated to team practice, race preparation, setup development and endurance racing\. |
 |[All Assist Off League](https://members.iracing.com/membersite/member/LeagueView.do?league=15762){:target="_blank"} | |Racing for fun |
 |[Let's Go Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15761){:target="_blank"} | |Let's Go Racing |
+|[American Truck Racing League \(ATRL\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15775){:target="_blank"} |[Discord](https://discord.gg/KWS6wQP4d){:target="_blank"} |truck series |
+|[Beer Money Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15763){:target="_blank"} | |The Beer Money Racing Series is a weekly series consisting of free and paid events every week\. We feature six classes Super Late Model, Street Stock, 1987 Legend NASCARs, NASCAR Cup Next Gen, NASCAR Gen 4 Cup, NASCAR Trucks |
+|[Ironman gt3 challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=15776){:target="_blank"} | |Charity Event |
+|[National Stock Car Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=15764){:target="_blank"} | | |
 
