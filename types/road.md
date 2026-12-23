@@ -72,17 +72,18 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------|----|-----|-------------|--------|------|------|
-|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Pre\-Qualifying |225 |1936 |Fixed | | | | |
+|--------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------|----|-----|------------------------|----------------------------|----------------------------|-----------------------------|
+|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Pre\-Qualifying |227 |1933 |Fixed | | | | |
 |[Race Place Simracing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=13330){:target="_blank"} |RP M2 Cup \- Season 1 |54 |1953 |Fixed | | | | |
 |[Kansas City Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9275){:target="_blank"} |DLB Precision ///M Spec Tour |36 |1957 |Both | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj Race |33 |2591 |Fixed | | | | |
 |[Midwest Racing Fun League](https://members.iracing.com/membersite/member/LeagueView.do?league=9851){:target="_blank"} |BMW Blast road course series |26 |1071 |Both | | | | |
+|[Atlantic Canada iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8235){:target="_blank"} |ACiL Fall 2026 M2 Cup |22 |1932 | | | | | |
 |[Podium Wolves Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15482){:target="_blank"} |M2 Inaugural |20 |1614 |Both | | | | |
 |[SIMCO](https://members.iracing.com/membersite/member/LeagueView.do?league=11871){:target="_blank"} |BMW M2 Cup 2026 |19 |2194 |Open | | | | |
 |[Positive Perception \- iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15451){:target="_blank"} |Positive Perception iRacing \- Season 1 |19 |2122 |Open | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 4 |19 |2545 |Fixed | | | | |
-|[铎铎杯 Mi Simulator 超级联赛](https://members.iracing.com/membersite/member/LeagueView.do?league=15727){:target="_blank"} |2027 铎铎杯 Mi Simulator iRacing超级联赛 |18 |1335 | | | | | |
+|[铎铎杯 Mi Simulator 超级联赛](https://members.iracing.com/membersite/member/LeagueView.do?league=15727){:target="_blank"} |2027 铎铎杯 Mi Simulator iRacing超级联赛 |18 |1335 | |Charlotte Motor Speedway |Thu, December 24 09:00AM EST |Thu, December 24 02:00PM GMT |Fri, December 25 01:00AM AEDT |
 |[Skitter Creek Drivers Club](https://members.iracing.com/membersite/member/LeagueView.do?league=8870){:target="_blank"} |Club S6 |16 |1337 |Fixed | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 1 |15 |3230 |Fixed | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 3 |15 |2504 |Fixed | | | | |
@@ -104,7 +105,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|-------------|--------|------|------|
+|------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|-----------------------|----------------------------|----------------------------|-----------------------------|
 |[V8SCOPS](https://members.iracing.com/membersite/member/LeagueView.do?league=9964){:target="_blank"} |2026 Pre\-Qualifying |176 |None |Open | | | | |
 |[GSRC\.inc Trophi\.AI V8 Supercar Elite Seires](https://members.iracing.com/membersite/member/LeagueView.do?league=5308){:target="_blank"} |2026D V8SC Elite Series \- Trophi\.AI |101 |2620 | | | | | |
 |[The Gentlemen's Sim Racing Club Inc](https://members.iracing.com/membersite/member/LeagueView.do?league=3143){:target="_blank"} |2026D V8SC Development Series \- Trophi\.AI |83 |1846 |Both | | | | |
@@ -116,5 +117,5 @@
 |[OZ\-E SIM RACING \- V8](https://members.iracing.com/membersite/member/LeagueView.do?league=11564){:target="_blank"} |V8  SUPERCARS GEN3 SEASON 10 |37 |1860 |Both | | | | |
 |[AUS SPRINT SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=8178){:target="_blank"} |Aus Sprints S30 Tuesday |28 |1587 | | | | | |
 |[AUS SPRINT SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=8178){:target="_blank"} |Aus Sprints S30 Saturday |21 |1582 | | | | | |
-|[FMA](https://members.iracing.com/membersite/member/LeagueView.do?league=11768){:target="_blank"} |FMA Supercars Season 1 |17 |1514 |Fixed | | | | |
+|[FMA](https://members.iracing.com/membersite/member/LeagueView.do?league=11768){:target="_blank"} |FMA Supercars Season 1 |17 |1514 |Fixed |Adelaide Street Circuit |Wed, December 30 08:15PM EST |Thu, December 31 01:15AM GMT |Thu, December 31 12:15PM AEDT |
 
