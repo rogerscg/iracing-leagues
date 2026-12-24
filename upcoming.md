@@ -13,6 +13,14 @@
 |-----------------------------------------------------------------------------------------------------------------|---------------------|-----|-------------|----------------------------|----------------------------|-----------------------------|
 |[ARCA 727/BRP Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15212){:target="_blank"} |727 Motorsports I BRP | |Iowa Speedway |Mon, December 28 10:00PM EST |Tue, December 29 03:00AM GMT |Tue, December 29 02:00PM AEDT |
 
+### NASCAR Truck Series
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------------------------------------------|--------------|-----|-----------------------|----------------------------|---------------------------|----------------------------|
+|[Racers Elite \- Special Events \(Fixed\)](https://members.iracing.com/membersite/member/LeagueView.do?league=12943){:target="_blank"} |New Year's Eve |Fixed |Talladega Superspeedway |Thu, December 31 07:50PM EST |Fri, January 01 12:50AM GMT |Fri, January 01 11:50AM AEDT |
+
 # Open-wheel
 
 ### Dallara IR18
@@ -52,14 +60,6 @@
 |[UNIZONE](https://members.iracing.com/membersite/member/LeagueView.do?league=11512){:target="_blank"} |UNIZONE '26 10/31 Rd\.5 スプリントレース④ 予備ホスト | |Autodromo Internazionale del Mugello |Tue, December 29 04:19PM EST |Tue, December 29 09:19PM GMT |Wed, December 30 08:19AM AEDT |
 |[UNIZONE](https://members.iracing.com/membersite/member/LeagueView.do?league=11512){:target="_blank"} |UNIZONE '26 10/31 Rd\.5 スプリントレース⑤ 予備ホスト | |Autodromo Internazionale del Mugello |Tue, December 29 04:19PM EST |Tue, December 29 09:19PM GMT |Wed, December 30 08:19AM AEDT |
 
-### Mazda MX-5 Cup 2016
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------|------------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
-|[Friendly Sim Racing \(FSR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2061){:target="_blank"} |SCR Season 5 |Both |Watkins Glen International |Wed, December 23 06:00PM EST |Wed, December 23 11:00PM GMT |Thu, December 24 10:00AM AEDT |
-
 ### [Legacy] Mercedes-AMG GT3
 
 [Back to Top](#)  
@@ -69,14 +69,6 @@
 |[Machinecult Eseries](https://members.iracing.com/membersite/member/LeagueView.do?league=4153){:target="_blank"} |Sports Sedans S20 |Both |Knockhill Racing Circuit |Sat, December 26 02:00AM EST |Sat, December 26 07:00AM GMT |Sat, December 26 06:00PM AEDT |
 
 # Dirt Oval
-
-### Dirt SprintCar - 360
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-------------------------------------------------------------------------------------------------------------------------|------------------------|-----|---------------------------|----------------------------|----------------------------|-----------------------------|
-|[Pit Road Speed Limit Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=12735){:target="_blank"} |Dirty Christmas Showdown |Fixed |The Dirt Track at Charlotte |Wed, December 23 08:00PM EST |Thu, December 24 01:00AM GMT |Thu, December 24 12:00PM AEDT |
 
 ### Dirt Sprintcar - 410
 
@@ -93,6 +85,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------------------------|--------------------------|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
+|-----------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
 |[The Bass Pro Shops Wildman 410s](https://members.iracing.com/membersite/member/LeagueView.do?league=15278){:target="_blank"} |Winchester Street Shootout | |Watkins Glen International |Mon, December 28 07:45PM EST |Tue, December 29 12:45AM GMT |Tue, December 29 11:45AM AEDT |
+|[Clutch Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15676){:target="_blank"} |Clutch 24 Hours of Daytona Qualification 2027 | |Daytona International Speedway |Thu, December 31 07:00PM EST |Fri, January 01 12:00AM GMT |Fri, January 01 11:00AM AEDT |
+|[SimRaces Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15653){:target="_blank"} |2027 Holiday Series | |Barber Motorsports Park |Thu, December 31 09:00PM EST |Fri, January 01 02:00AM GMT |Fri, January 01 01:00PM AEDT |
 

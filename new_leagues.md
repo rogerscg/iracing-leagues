@@ -2,11 +2,6 @@
 
 | League Name | Discord | About |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[8 Mile Grid](https://members.iracing.com/membersite/member/LeagueView.do?league=15699){:target="_blank"} | |The Ultimate Head\-to\-Head |
-|[BURP THE THROTTLE](https://members.iracing.com/membersite/member/LeagueView.do?league=15702){:target="_blank"} | |DIRT PRO\-LATE MODELS |
-|[Grid Up practice](https://members.iracing.com/membersite/member/LeagueView.do?league=15703){:target="_blank"} | |practice session |
-|[KMRL ARCA League](https://members.iracing.com/membersite/member/LeagueView.do?league=15698){:target="_blank"} | |TBD |
-|[DLN Holiday Shootout](https://members.iracing.com/membersite/member/LeagueView.do?league=15700){:target="_blank"} | |J Henny Promotions |
 |[Lil Bundy's Midget Showdown](https://members.iracing.com/membersite/member/LeagueView.do?league=15704){:target="_blank"} | | |
 |[KMRL Late Model PRO League](https://members.iracing.com/membersite/member/LeagueView.do?league=15705){:target="_blank"} | |Late Model\- Pro Series |
 |[Delta V Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15706){:target="_blank"} | |Delta V Racing by Conspit & Akkodis ASP |
@@ -64,4 +59,5 @@
 |[National Stock Car Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=15764){:target="_blank"} | |me |
 |[LEG87NDS SERIES 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=15778){:target="_blank"} | |LEG87NDS SERIES is a NASCAR championship for the NASCAR Legends 1987 category, which aims to unite the world's best drivers from this category and give drivers the opportunity to compete side by side with the best virtual drivers\. |
 |[OutCast Motorsports Short Track Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15779){:target="_blank"} | | |
+|[Dragon Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15783){:target="_blank"} | |This is a test, please ignore |
 
