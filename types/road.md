@@ -65,14 +65,13 @@
 |[BillyOirish Caterham Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=15328){:target="_blank"} |Billy Oirish Caterham Challenge |28 |2279 | | | | | |
 |[Racing League Romania](https://members.iracing.com/membersite/member/LeagueView.do?league=350){:target="_blank"} |RLR S9 \- Road To Pro \(Caterham\) |25 |2788 | | | | | |
 |[AXRL PC](https://members.iracing.com/membersite/member/LeagueView.do?league=14282){:target="_blank"} |AXRL PC Supercars \- Season 3 \- Formula Down1der |20 |1487 |Both | | | | |
-|[Odyssey Motorsport Charity League](https://members.iracing.com/membersite/member/LeagueView.do?league=14503){:target="_blank"} |2026 Charity League |13 |2427 | | | | | |
 
 ### NEC M2 Cup
 
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------|----|-----|------------------------|----------------------------|----------------------------|-----------------------------|
+|--------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------|----|-----|-------------|--------|------|------|
 |[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Pre\-Qualifying |227 |1933 |Fixed | | | | |
 |[Race Place Simracing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=13330){:target="_blank"} |RP M2 Cup \- Season 1 |54 |1953 |Fixed | | | | |
 |[Kansas City Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9275){:target="_blank"} |DLB Precision ///M Spec Tour |36 |1957 |Both | | | | |
@@ -83,7 +82,7 @@
 |[SIMCO](https://members.iracing.com/membersite/member/LeagueView.do?league=11871){:target="_blank"} |BMW M2 Cup 2026 |19 |2194 |Open | | | | |
 |[Positive Perception \- iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15451){:target="_blank"} |Positive Perception iRacing \- Season 1 |19 |2122 |Open | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 4 |19 |2545 |Fixed | | | | |
-|[铎铎杯 Mi Simulator 超级联赛](https://members.iracing.com/membersite/member/LeagueView.do?league=15727){:target="_blank"} |2027 铎铎杯 Mi Simulator iRacing超级联赛 |18 |1335 | |Charlotte Motor Speedway |Thu, December 24 09:00AM EST |Thu, December 24 02:00PM GMT |Fri, December 25 01:00AM AEDT |
+|[铎铎杯 Mi Simulator 超级联赛](https://members.iracing.com/membersite/member/LeagueView.do?league=15727){:target="_blank"} |2027 铎铎杯 Mi Simulator iRacing超级联赛 |19 |1344 | | | | | |
 |[Skitter Creek Drivers Club](https://members.iracing.com/membersite/member/LeagueView.do?league=8870){:target="_blank"} |Club S6 |16 |1337 |Fixed | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 1 |15 |3230 |Fixed | | | | |
 |[dmsj \- SimRacing\-Junior\-Cup 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=2529){:target="_blank"} |dmsj \- Practice 3 |15 |2504 |Fixed | | | | |

@@ -21,6 +21,16 @@
 |--------------------------------------------------------------------------------------------------------------------------------------|--------------|-----|-----------------------|----------------------------|---------------------------|----------------------------|
 |[Racers Elite \- Special Events \(Fixed\)](https://members.iracing.com/membersite/member/LeagueView.do?league=12943){:target="_blank"} |New Year's Eve |Fixed |Talladega Superspeedway |Thu, December 31 07:50PM EST |Fri, January 01 12:50AM GMT |Fri, January 01 11:50AM AEDT |
 
+# Oval
+
+### Legends
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|----------------------------------------------------------------------------------------------------------------|-----------------------------|-----|------------------------|---------------------------|---------------------------|----------------------------|
+|[The Big Dipper Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=15584){:target="_blank"} |Late Night Legends — Season 1 | |Charlotte Motor Speedway |Fri, January 01 11:00PM EST |Sat, January 02 04:00AM GMT |Sat, January 02 03:00PM AEDT |
+
 # Open-wheel
 
 ### Dallara IR18
@@ -56,9 +66,18 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------|---------------------------------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
+|---------------------------------------------------------------------------------------------------------|---------------------------------------|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
 |[UNIZONE](https://members.iracing.com/membersite/member/LeagueView.do?league=11512){:target="_blank"} |UNIZONE '26 10/31 Rd\.5 スプリントレース④ 予備ホスト | |Autodromo Internazionale del Mugello |Tue, December 29 04:19PM EST |Tue, December 29 09:19PM GMT |Wed, December 30 08:19AM AEDT |
 |[UNIZONE](https://members.iracing.com/membersite/member/LeagueView.do?league=11512){:target="_blank"} |UNIZONE '26 10/31 Rd\.5 スプリントレース⑤ 予備ホスト | |Autodromo Internazionale del Mugello |Tue, December 29 04:19PM EST |Tue, December 29 09:19PM GMT |Wed, December 30 08:19AM AEDT |
+|[Penny Arcade](https://members.iracing.com/membersite/member/LeagueView.do?league=4778){:target="_blank"} |PATCO season 1 2027 |Both |Circuit des 24 Heures du Mans |Fri, January 01 10:15PM EST |Sat, January 02 03:15AM GMT |Sat, January 02 02:15PM AEDT |
+
+### Mazda MX-5 Cup 2016
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------------|------------------------|-----|--------------|---------------------------|---------------------------|----------------------------|
+|[HNG League](https://members.iracing.com/membersite/member/LeagueView.do?league=15559){:target="_blank"} |Mazda MX5 Season 2027 Q1 | |Lime Rock Park |Fri, January 01 01:57PM EST |Fri, January 01 06:57PM GMT |Sat, January 02 05:57AM AEDT |
 
 ### [Legacy] Mercedes-AMG GT3
 
@@ -70,6 +89,14 @@
 
 # Dirt Oval
 
+### Dirt Late Model - Limited
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|----------------------------------------------------------------------------------------------------------------|-----------------|-----|-------------------------|---------------------------|---------------------------|----------------------------|
+|[KoD Dirtcar Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15570){:target="_blank"} |2027 King of Dirt | |Limaland Motorsports Park |Fri, January 01 08:00PM EST |Sat, January 02 01:00AM GMT |Sat, January 02 12:00PM AEDT |
+
 ### Dirt Sprintcar - 410
 
 [Back to Top](#)  
@@ -79,6 +106,14 @@
 |[The Bass Pro Shops Wildman 410s](https://members.iracing.com/membersite/member/LeagueView.do?league=15278){:target="_blank"} |410 Winter Slide | |Kokomo Speedway |Wed, December 30 08:00PM EST |Thu, December 31 01:00AM GMT |Thu, December 31 12:00PM AEDT |
 
 # Multi-class/Unclassified
+
+### GT3Career
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|----------------------------------------------------------------------------------------------------------------------|------|-----|-----------------------|---------------------------|---------------------------|----------------------------|
+|[NW Sim September Monthly](https://members.iracing.com/membersite/member/LeagueView.do?league=15242){:target="_blank"} |NW SIM | |Circuit of the Americas |Fri, January 01 02:21AM EST |Fri, January 01 07:21AM GMT |Fri, January 01 06:21PM AEDT |
 
 ### Hosted All Cars Class
 
