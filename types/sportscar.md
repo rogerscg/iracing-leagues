@@ -40,7 +40,7 @@
 |[SIM RACING\-SERIES SRS](https://members.iracing.com/membersite/member/LeagueView.do?league=12546){:target="_blank"} |Porsche Cup 2026 |42 |2148 | | | | | |
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S19 Euro/Global Porsche Cup Challenge |37 |2720 |Both |Autódromo José Carlos Pace |Sun, December 27 02:00PM EST |Sun, December 27 07:00PM GMT |Mon, December 28 06:00AM AEDT |
 |[JT Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=14217){:target="_blank"} |Heroes and Hobos \- Season 1 |35 |2397 |Open | | | | |
-|[E\-Sports SimRacing ESR](https://members.iracing.com/membersite/member/LeagueView.do?league=14064){:target="_blank"} |Porsche Cup Series |33 |2378 |Open | | | | |
+|[E\-Sports SimRacing ESR](https://members.iracing.com/membersite/member/LeagueView.do?league=14064){:target="_blank"} |Porsche Cup Series |33 |2378 |Open |Circuit de Spa-Francorchamps |Sun, January 03 12:00PM EST |Sun, January 03 05:00PM GMT |Mon, January 04 04:00AM AEDT |
 |[NARL Porsche Cup \(AM Race\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7584){:target="_blank"} |NARL Porsche Cup Season 4 AM Division |29 |2182 | | | | | |
 |[SPR \| 6H Daytona](https://members.iracing.com/membersite/member/LeagueView.do?league=14757){:target="_blank"} |Training |29 |None | | | | | |
 |[DRSCCA Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10649){:target="_blank"} |DRSCCA PCUP fall |29 |2046 |Both | | | | |
@@ -111,7 +111,7 @@
 |------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
 |[PCA ENTRY](https://members.iracing.com/membersite/member/LeagueView.do?league=7358){:target="_blank"} |Entry Class A/B Group eDE |324 |1400 | | | | | |
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S12 Americas MX5/GT4 Challenge |110 |2282 |Both | | | | |
-|[PCA ENTRY](https://members.iracing.com/membersite/member/LeagueView.do?league=7358){:target="_blank"} |PCA S15 Entry |96 |1318 | | | | | |
+|[PCA ENTRY](https://members.iracing.com/membersite/member/LeagueView.do?league=7358){:target="_blank"} |PCA S15 Entry |96 |1318 | |Watkins Glen International |Sun, January 03 09:00PM EST |Mon, January 04 02:00AM GMT |Mon, January 04 01:00PM AEDT |
 |[SimRacing International Transatlantic Trophi \- S1](https://members.iracing.com/membersite/member/LeagueView.do?league=14771){:target="_blank"} |SRi Transatlantic Trophi Season 1 |74 |2528 | | | | | |
 |[Esports Racing Canada](https://members.iracing.com/membersite/member/LeagueView.do?league=13095){:target="_blank"} |ERC Endurance Development |64 |1560 |Both | | | | |
 |[Spare](https://members.iracing.com/membersite/member/LeagueView.do?league=11848){:target="_blank"} |2026 Moza Porsche Pro Invitational |60 |4695 | | | | | |
@@ -173,7 +173,7 @@
 |[MX5 WORLD SIM SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=3259){:target="_blank"} |The 2100 club |34 |1793 |Fixed | | | | |
 |[WISELAPS MX5 Sport](https://members.iracing.com/membersite/member/LeagueView.do?league=9337){:target="_blank"} |MX5 Sport 2026/4 |32 |1732 | | | | | |
 |[Club Scandinavia League](https://members.iracing.com/membersite/member/LeagueView.do?league=1367){:target="_blank"} |2026 S4 CSL MX\-5 Showdown |30 |2678 |Both | | | | |
-|[Philly SCCA](https://members.iracing.com/membersite/member/LeagueView.do?league=2619){:target="_blank"} |2026/2027 Winter Series |29 |1855 | | | | | |
+|[Philly SCCA](https://members.iracing.com/membersite/member/LeagueView.do?league=2619){:target="_blank"} |2026/2027 Winter Series |29 |1855 | |Circuit de Lédenon |Sun, January 03 06:45PM EST |Sun, January 03 11:45PM GMT |Mon, January 04 10:45AM AEDT |
 |[Kart Canada iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=7635){:target="_blank"} |2026 Winter Mazdas |28 |1775 |Fixed | | | | |
 |[///OGRL Old Guy Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9339){:target="_blank"} |Mazda Speed Season 7 |25 |1697 |Both | | | | |
 |[Casual Sim Racers League \- Speed Sunday](https://members.iracing.com/membersite/member/LeagueView.do?league=11934){:target="_blank"} |Speed Sunday Series 1 |24 |2043 |Fixed | | | | |
@@ -184,7 +184,7 @@
 |[WISELAPS Production Series](https://members.iracing.com/membersite/member/LeagueView.do?league=8629){:target="_blank"} |MX5 Master 2026/4 |20 |3535 | | | | | |
 |[Lucky Motorsports Solutions Road Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=4373){:target="_blank"} |MX\-5 |18 |1739 |Open | | | | |
 |[O30C Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13246){:target="_blank"} |Fall 2026 |17 |1804 | | | | | |
-|[Home Motorsports \(HMS\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7888){:target="_blank"} |MX\-5 Sunday 2027\-S01 Winter |17 |1391 |Fixed | | | | |
+|[Home Motorsports \(HMS\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7888){:target="_blank"} |MX\-5 Sunday 2027\-S01 Winter |17 |1391 |Fixed |Okayama International Circuit |Sun, January 03 11:00AM EST |Sun, January 03 04:00PM GMT |Mon, January 04 03:00AM AEDT |
 |[GLR MX\-5](https://members.iracing.com/membersite/member/LeagueView.do?league=13162){:target="_blank"} |MX\-5 Season 2 |14 |1355 | | | | | |
 |[Skid Mark Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10396){:target="_blank"} |2026 Organised Chaos Season 9 \- MX5 |14 |2178 |Fixed |Canadian Tire Motorsports Park |Sun, December 27 08:00PM EST |Mon, December 28 01:00AM GMT |Mon, December 28 12:00PM AEDT |
 |[Cantor Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15324){:target="_blank"} |MX\-5 Cup Season 1 |13 |2106 |Open | | | | |
@@ -194,7 +194,6 @@
 |[Ohio Miata Nerd Collective](https://members.iracing.com/membersite/member/LeagueView.do?league=15311){:target="_blank"} |Ohio Miata Nerd Collective \- Fall Season 2026 |12 |1258 | |Okayama International Circuit |Wed, December 30 07:00PM EST |Thu, December 31 12:00AM GMT |Thu, December 31 11:00AM AEDT |
 |[Club Scandinavia League](https://members.iracing.com/membersite/member/LeagueView.do?league=1367){:target="_blank"} |2027 S1 Academy Series |12 |1246 |Both | | | | |
 |[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 WCR Slow Car Sunday Presented by Trophi\.ai |12 |1921 |Open |Circuit des 24 Heures du Mans |Sun, December 27 09:00PM EST |Mon, December 28 02:00AM GMT |Mon, December 28 01:00PM AEDT |
-|[TWR Multi\-Class Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=15547){:target="_blank"} |TWR Multi\-Class Challenge 2026\-27 |12 |1605 | | | | | |
 |[Shake n' Bake](https://members.iracing.com/membersite/member/LeagueView.do?league=12984){:target="_blank"} |MX5 \- 2026 |11 |None |Both | | | | |
 |[UK Sim Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=2378){:target="_blank"} |UKSR MX5 Pro Series \- Autumn 2026 |11 |1984 |Open | | | | |
 |[Friendly Sim Racing \(FSR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2061){:target="_blank"} |SCR Season 5 |11 |1157 |Both |Lime Rock Park |Wed, December 30 06:00PM EST |Wed, December 30 11:00PM GMT |Thu, December 31 10:00AM AEDT |
@@ -235,7 +234,6 @@
 |[National Auto Sport Association](https://members.iracing.com/membersite/member/LeagueView.do?league=15254){:target="_blank"} |NASA 2026 |89 |2052 | | | | | |
 |[Esports Racing Canada](https://members.iracing.com/membersite/member/LeagueView.do?league=13095){:target="_blank"} |Road Development League \| Season 4 \| GR86 Cup |76 |1458 |Both | | | | |
 |[ChampCar iRacing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=2580){:target="_blank"} |2026 Team Enduro Season |58 |2788 |Fixed | | | | |
-|[NASRS](https://members.iracing.com/membersite/member/LeagueView.do?league=14295){:target="_blank"} |NASRS Season 2 \- Part 1 \- GR86 |52 |1877 | | | | | |
 |[APEX THIS](https://members.iracing.com/membersite/member/LeagueView.do?league=3265){:target="_blank"} |S30 \- GR86 |48 |2417 |Both |Okayama International Circuit |Sun, December 27 07:00PM EST |Mon, December 28 12:00AM GMT |Mon, December 28 11:00AM AEDT |
 |[GRS Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14973){:target="_blank"} |GR86 Season 1 |41 |1548 |Both | | | | |
 |[PRNZ Simracing](https://members.iracing.com/membersite/member/LeagueView.do?league=7764){:target="_blank"} |PRNZ GR86 II |40 |2802 |Open | | | | |
