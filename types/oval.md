@@ -31,8 +31,8 @@
 |[Madness Racing League \(MRL\)](https://members.iracing.com/membersite/member/LeagueView.do?league=11268){:target="_blank"} |MRL's Gen\-4 Grand National |32 |2017 |Fixed | | | | |
 |[TDFW's Events Server](https://members.iracing.com/membersite/member/LeagueView.do?league=6850){:target="_blank"} |TDFW Thanksgiving Invitational 2026 |31 |2479 |Fixed | | | | |
 |[American Appalachian E\-Sports](https://members.iracing.com/membersite/member/LeagueView.do?league=14042){:target="_blank"} |AAES Grand National Series |27 |1741 |Fixed | | | | |
-|[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |Bushwacker Grand National Series |27 |1966 | | | | | |
-|[Twisted Chassis Grand National Iracing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=10613){:target="_blank"} |Grand National Season 1 |25 |1869 | | | | | |
+|[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |Bushwacker Grand National Series |27 |1966 | |Rockingham Speedway |Mon, January 04 07:00PM EST |Tue, January 05 12:00AM GMT |Tue, January 05 11:00AM AEDT |
+|[Twisted Chassis Grand National Iracing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=10613){:target="_blank"} |Grand National Season 1 |25 |1869 | |New Hampshire Motor Speedway |Mon, January 04 07:25PM EST |Tue, January 05 12:25AM GMT |Tue, January 05 11:25AM AEDT |
 |[PAC NW NASCAR LEAGUE](https://members.iracing.com/membersite/member/LeagueView.do?league=13526){:target="_blank"} |PAC NW NASCAR 26/1 7\.0 |24 |2134 |Open | | | | |
 |[Ten10 Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=13434){:target="_blank"} |Oval Thursday \- Season 4 \- Gen 4 Grand National \(Legacy ARCA\) |19 |1889 |Fixed | | | | |
 |[Just Pixels Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8441){:target="_blank"} |2026 Grand National Season 1 |17 |2016 |Fixed | | | | |
@@ -44,10 +44,10 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|-------|----|-----|-------------|--------|------|------|
+|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|-------|----|-----|---------------|---------------------------|---------------------------|----------------------------|
 |[New Year's Bash](https://members.iracing.com/membersite/member/LeagueView.do?league=13666){:target="_blank"} |2026 Mystic Mini Stock Tour |57 |2500 | | | | | |
 |[2026 Elite Winter Derby](https://members.iracing.com/membersite/member/LeagueView.do?league=2326){:target="_blank"} |2026 Winter Derby |47 |3057 |Fixed | | | | |
-|[Northern Ohio Sim Racer Association](https://members.iracing.com/membersite/member/LeagueView.do?league=2797){:target="_blank"} |2026\-27 NOSRA Special Events |38 |1771 |Fixed | | | | |
+|[Northern Ohio Sim Racer Association](https://members.iracing.com/membersite/member/LeagueView.do?league=2797){:target="_blank"} |2026\-27 NOSRA Special Events |38 |1771 |Fixed |Oswego Speedway |Fri, January 01 08:30PM EST |Sat, January 02 01:30AM GMT |Sat, January 02 12:30PM AEDT |
 |[Worn Out Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=652){:target="_blank"} |05 \- Worn Out Racers Legacy Friday's |24 |1582 |Fixed | | | | |
 |[RJ Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15557){:target="_blank"} |Road To Cup |18 |1933 |Fixed | | | | |
 |[THUNDERSTRUCK SUPER SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=5378){:target="_blank"} |Mini Stock Madness |15 |2267 | | | | | |
@@ -59,7 +59,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|-------|----|-----|--------------------------|----------------------------|----------------------------|-----------------------------|
+|------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|-------|----|-----|----------------------|----------------------------|----------------------------|-----------------------------|
 |[SARA \- Sim Auto Racing Association](https://members.iracing.com/membersite/member/LeagueView.do?league=1080){:target="_blank"} |Contender Series \- 26/27 Season |124 |4050 |Open | | | | |
 |[Xcelerate Racing 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=5884){:target="_blank"} |XRL Monday Late Model Stock Season 5 |86 |1957 | | | | | |
 |[MRL \| Misfit Touring Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11109){:target="_blank"} |Season 4 |61 |3770 |Open | | | | |
@@ -78,15 +78,15 @@
 |[Lake Effect Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14914){:target="_blank"} |Lake Effect Late Model Series |31 |1428 |Fixed | | | | |
 |[FullThrotl Media Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15298){:target="_blank"} |LMSC Season 1 |31 |1898 | | | | | |
 |[Southern Prospects Racing League \(SPRL\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15359){:target="_blank"} |Southern Prospects Racing League Season 1 |31 |1934 |Fixed | | | | |
+|[VFW's Combat Tested Gaming's Weekly Series](https://members.iracing.com/membersite/member/LeagueView.do?league=13101){:target="_blank"} |Late Model Stock Season 4 |31 |1524 |Fixed |The Bullring |Sun, January 03 07:15PM EST |Mon, January 04 12:15AM GMT |Mon, January 04 11:15AM AEDT |
 |[AERA LMS TOUR](https://members.iracing.com/membersite/member/LeagueView.do?league=14889){:target="_blank"} |LMS S1 |30 |2952 | | | | | |
 |[Red Solo Cup Series \(LMSC & ARCA\)](https://members.iracing.com/membersite/member/LeagueView.do?league=5280){:target="_blank"} |LMSC S15 |30 |2303 |Fixed | | | | |
-|[VFW's Combat Tested Gaming's Weekly Series](https://members.iracing.com/membersite/member/LeagueView.do?league=13101){:target="_blank"} |Late Model Stock Season 4 |29 |1511 |Fixed |USA International Speedway |Sun, December 27 07:15PM EST |Mon, December 28 12:15AM GMT |Mon, December 28 11:15AM AEDT |
 |[SRA \- Pro Late Model Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11586){:target="_blank"} |SRA \- Pro Late Model Series \- Fall 2026 Season |28 |1971 |Fixed | | | | |
 |[LMS League](https://members.iracing.com/membersite/member/LeagueView.do?league=15450){:target="_blank"} |LMS League |28 |2063 | |Hickory Motor Speedway |Mon, December 28 10:00PM EST |Tue, December 29 03:00AM GMT |Tue, December 29 02:00PM AEDT |
 |[Elite Late Model Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=14992){:target="_blank"} |Elite Late Model Tour S2 |27 |3736 | | | | | |
 |[Work Night Blue Collar Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15177){:target="_blank"} |Late Model Stock \- Season 1 |26 |2026 |Fixed | | | | |
 |[BRL Late Model Invitational](https://members.iracing.com/membersite/member/LeagueView.do?league=3762){:target="_blank"} |LM S36 |26 |2108 |Fixed | | | | |
-|[NASTRACK MOTORSPORTS](https://members.iracing.com/membersite/member/LeagueView.do?league=82){:target="_blank"} |Winter Late Models |26 |1788 | | | | | |
+|[NASTRACK MOTORSPORTS](https://members.iracing.com/membersite/member/LeagueView.do?league=82){:target="_blank"} |Winter Late Models |26 |1788 | |Hickory Motor Speedway |Mon, December 28 07:00PM EST |Tue, December 29 12:00AM GMT |Tue, December 29 11:00AM AEDT |
 |[Retro Rebels Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=6553){:target="_blank"} |Thursday Night Thunder |24 |1504 | | | | | |
 |[Black Flag Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=13544){:target="_blank"} |Late Models |24 |1480 |Fixed | | | | |
 |[Home Motorsports \(HMS\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7888){:target="_blank"} |HMS 2026 Late Model Stocks Winter Series |24 |1633 |Fixed | | | | |
@@ -98,19 +98,19 @@
 |[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |Late Model Season 3 |20 |2434 | | | | | |
 |[Racers Elite \- Wednesday O'Reilly Series \(Fixed\)](https://members.iracing.com/membersite/member/LeagueView.do?league=9180){:target="_blank"} |Racers Elite \- Fixed Late Model Stock Series \(Season 2\) |18 |2046 |Fixed | | | | |
 |[Appalachian Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=10860){:target="_blank"} |BRLM 2026 |17 |1649 | | | | | |
+|[SWAR](https://members.iracing.com/membersite/member/LeagueView.do?league=15504){:target="_blank"} |SWAR Southern Wisconsin Asphalt Racing |17 |1563 | |Myrtle Beach Speedway |Sun, January 03 08:30PM EST |Mon, January 04 01:30AM GMT |Mon, January 04 12:30PM AEDT |
 |[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |2026 Winter CARS Tour |16 |2058 | | | | | |
-|[SWAR](https://members.iracing.com/membersite/member/LeagueView.do?league=15504){:target="_blank"} |SWAR Southern Wisconsin Asphalt Racing |15 |1546 | |Bristol Motor Speedway |Sun, December 27 08:30PM EST |Mon, December 28 01:30AM GMT |Mon, December 28 12:30PM AEDT |
 |[Lone Wolf's Thursday Night Throwdown](https://members.iracing.com/membersite/member/LeagueView.do?league=15551){:target="_blank"} |Thursday Night LMS Thunder Series |14 |1616 | | | | | |
 |[National Short Track Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14316){:target="_blank"} |NSTS Season 1 LMSC |12 |1686 | | | | | |
 |[Torque Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13963){:target="_blank"} |Hometown Series |11 |1341 | | | | | |
-|[Finishline Graphics Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13033){:target="_blank"} |FGRL LMSC SERIES |11 |2093 |Fixed | | | | |
+|[Finishline Graphics Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13033){:target="_blank"} |FGRL LMSC SERIES |11 |2093 |Fixed |Martinsville Speedway |Mon, January 04 08:00PM EST |Tue, January 05 01:00AM GMT |Tue, January 05 12:00PM AEDT |
 
 ### Legends
 
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|-------|----|-----|---------------------|----------------------------|----------------------------|-----------------------------|
+|---------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|-------|----|-----|---------------|----------------------------|----------------------------|-----------------------------|
 |[Xcelerate Racing 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=5884){:target="_blank"} |XRL Legends season 2 |53 |1605 | | | | | |
 |[Apollo Advanced Legends League](https://members.iracing.com/membersite/member/LeagueView.do?league=10650){:target="_blank"} |Apollo Advanced Legends Season 9 |39 |2067 |Fixed | | | | |
 |[TDR League of Legends\-Sponsored by The Johnson iRacing Team](https://members.iracing.com/membersite/member/LeagueView.do?league=5883){:target="_blank"} |S19\-A Passing Fancy |28 |1784 | | | | | |
@@ -119,7 +119,7 @@
 |[Saturday Night Lights at The Apollo](https://members.iracing.com/membersite/member/LeagueView.do?league=13091){:target="_blank"} |Saturday Night Lights @ The Apollo Season 2 |24 |2348 | | | | | |
 |[YesterYear Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10518){:target="_blank"} |2026 YesterYear Racing '34 Legends Series |20 |1962 |Fixed | | | | |
 |[Almost Aussie Racing Cars](https://members.iracing.com/membersite/member/LeagueView.do?league=10367){:target="_blank"} |AARC Season 5 |17 |2348 |Fixed | | | | |
-|[The Gang 34 Ford](https://members.iracing.com/membersite/member/LeagueView.do?league=13648){:target="_blank"} |34 Fords |15 |1712 | |Martinsville Speedway |Sun, December 27 07:30PM EST |Mon, December 28 12:30AM GMT |Mon, December 28 11:30AM AEDT |
+|[The Gang 34 Ford](https://members.iracing.com/membersite/member/LeagueView.do?league=13648){:target="_blank"} |34 Fords |15 |1735 | |Oswego Speedway |Sun, January 03 07:30PM EST |Mon, January 04 12:30AM GMT |Mon, January 04 11:30AM AEDT |
 |[After Hours Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=12460){:target="_blank"} |AHR Legends |13 |2783 | | | | | |
 |[SRFD Central PA Division](https://members.iracing.com/membersite/member/LeagueView.do?league=10390){:target="_blank"} |I am Legend\! |13 |1434 |Both |Lime Rock Park |Tue, December 29 09:00PM EST |Wed, December 30 02:00AM GMT |Wed, December 30 01:00PM AEDT |
 |[National Short Track Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14316){:target="_blank"} |NSTS Season 1 Legends |10 |1552 | | | | | |
@@ -159,14 +159,14 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|-------|----|-----|-------------|--------|------|------|
+|---------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|-------|----|-----|----------------|----------------------------|----------------------------|-----------------------------|
 |[PINNED](https://members.iracing.com/membersite/member/LeagueView.do?league=12518){:target="_blank"} |UNPINNED \- Season 1 |55 |2736 |Open | | | | |
-|[Northern Ohio Sim Racer Association](https://members.iracing.com/membersite/member/LeagueView.do?league=2797){:target="_blank"} |2026\-27 NOSRA Grand Nationals |54 |2117 |Fixed | | | | |
+|[Northern Ohio Sim Racer Association](https://members.iracing.com/membersite/member/LeagueView.do?league=2797){:target="_blank"} |2026\-27 NOSRA Grand Nationals |54 |2117 |Fixed |The Bullring |Wed, December 30 08:30PM EST |Thu, December 31 01:30AM GMT |Thu, December 31 12:30PM AEDT |
 |[Xcelerate Racing 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=5884){:target="_blank"} |XRL Thursday Street Stock Season 2 |52 |1950 | | | | | |
 |[Thunder Valley Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=11759){:target="_blank"} |2026 SEAsON \#6 Street Stock Championship |50 |1912 |Fixed | | | | |
 |[CFM Street Stock Series](https://members.iracing.com/membersite/member/LeagueView.do?league=13925){:target="_blank"} |Season 2 |48 |1897 |Fixed | | | | |
 |[Chicken Dinner](https://members.iracing.com/membersite/member/LeagueView.do?league=13699){:target="_blank"} |Chicken Dinner Season 1 |45 |2638 | | | | | |
-|[Full Throttle Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=10782){:target="_blank"} |The Winter Street Stock Championship 2026/27 |43 |2177 | | | | | |
+|[Full Throttle Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=10782){:target="_blank"} |The Winter Street Stock Championship 2026/27 |45 |2165 | | | | | |
 |[American Sim Racing Club \(Street Stocks\)](https://members.iracing.com/membersite/member/LeagueView.do?league=6311){:target="_blank"} |2026 FALL/WINTER STREET STOCKS |42 |3048 | | | | | |
 |[H&H Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=12307){:target="_blank"} |HHR Speedway Series Season 4 |40 |2291 |Both | | | | |
 |[O'Leary Racing Productions SS Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14970){:target="_blank"} |O'Leary Racing Productions Street Stocks |39 |2015 | | | | | |
@@ -176,7 +176,7 @@
 |[FullThrotl Media Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15298){:target="_blank"} |Winter Shootout |29 |1782 | | | | | |
 |[Bawls To The Wall Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=14028){:target="_blank"} |BTTW BANGER//SS RACING |25 |1333 |Fixed | | | | |
 |[end of yr race](https://members.iracing.com/membersite/member/LeagueView.do?league=12636){:target="_blank"} |Street Stocks season 1 |22 |2342 |Fixed | | | | |
-|[Street Stock Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15487){:target="_blank"} |Street Stock Series S1 |22 |2026 | | | | | |
+|[Street Stock Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15487){:target="_blank"} |Street Stock Series S1 |22 |2026 | |Slinger Speedway |Mon, January 04 06:00PM EST |Mon, January 04 11:00PM GMT |Tue, January 05 10:00AM AEDT |
 |[Street Stock Shootout powered by the EFRL](https://members.iracing.com/membersite/member/LeagueView.do?league=8578){:target="_blank"} |Street Stock Shootout Season 10 |21 |1823 | | | | | |
 |[SMR](https://members.iracing.com/membersite/member/LeagueView.do?league=8725){:target="_blank"} |2026 Street Stocks |20 |2158 |Fixed | | | | |
 |[///OGRL Old Guy Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9339){:target="_blank"} |Short Track S14 SS |20 |1964 |Both | | | | |
@@ -194,12 +194,12 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-------|----|-----|--------------------|----------------------------|----------------------------|-----------------------------|
+|--------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------|-------|----|-----|----------------------------------|----------------------------|----------------------------|-----------------------------|
 |[All Pro Sim Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=97){:target="_blank"} |All Pro Sim Racing League 2026 Season |83 |2776 | | | | | |
 |[American Sim Racing Club \(Super Late Models\)](https://members.iracing.com/membersite/member/LeagueView.do?league=11734){:target="_blank"} |2026 FALL/WINTER SUPER LATE MODELS |51 |3288 |Fixed | | | | |
 |[Tater Chip Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=7720){:target="_blank"} |tater chip racing series super late models |51 |2295 | | | | | |
 |[SARA \- Super Series](https://members.iracing.com/membersite/member/LeagueView.do?league=1412){:target="_blank"} |Super Series \- 26/27 Season |46 |5798 |Open | | | | |
-|[The OBRL presented by VctryLnSprts](https://members.iracing.com/membersite/member/LeagueView.do?league=2293){:target="_blank"} |2026 \- Monday Night Super Late Model Series |35 |1958 |Fixed | | | | |
+|[The OBRL presented by VctryLnSprts](https://members.iracing.com/membersite/member/LeagueView.do?league=2293){:target="_blank"} |2026 \- Monday Night Super Late Model Series |35 |1958 |Fixed |Southern National Motorsports Park |Mon, January 04 08:00PM EST |Tue, January 05 01:00AM GMT |Tue, January 05 12:00PM AEDT |
 |[USSA \- SUPER LATE MODEL SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=14741){:target="_blank"} |SLM SEASON 1\. |34 |2162 | | | | | |
 |[Universal Motorsports Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=13487){:target="_blank"} |SNOWBALL BRAWL |30 |2675 | | | | | |
 |[House Party iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=14836){:target="_blank"} |HP Super Late Models |25 |1564 |Fixed | | | | |
@@ -208,6 +208,7 @@
 |[USSA \- SUPER LATE MODEL SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=14741){:target="_blank"} |SLM SEASON 2\. |24 |2112 | |Five Flags Speedway |Mon, December 28 07:00PM EST |Tue, December 29 12:00AM GMT |Tue, December 29 11:00AM AEDT |
 |[ERA Super Late Model Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=14991){:target="_blank"} |1st Annual Super Winter Series |20 |2838 | | | | | |
 |[Racers United](https://members.iracing.com/membersite/member/LeagueView.do?league=14037){:target="_blank"} |SLM Tour |18 |1714 |Fixed | | | | |
+|[RevLine Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=13972){:target="_blank"} |Revline Super Late Models Season 1 |15 |1428 | | | | | |
 |[National Short Track Super Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15158){:target="_blank"} |NSTSS SEASON 1 |13 |1458 | | | | | |
 |[NOSSCAR Pro Canadian Cup Series](https://members.iracing.com/membersite/member/LeagueView.do?league=8085){:target="_blank"} |2027 NOSSCAR Pro Canadian Cup Series |13 |2853 | |Dover Motor Speedway |Mon, December 28 07:30PM EST |Tue, December 29 12:30AM GMT |Tue, December 29 11:30AM AEDT |
 
