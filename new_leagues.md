@@ -2,13 +2,6 @@
 
 | League Name | Discord | About |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[GT Racing Masters](https://members.iracing.com/membersite/member/LeagueView.do?league=15736){:target="_blank"} | | |
-|[LOVERS RACING](https://members.iracing.com/membersite/member/LeagueView.do?league=15737){:target="_blank"} | |Simracing Champions League |
-|[LVV Racing Events](https://members.iracing.com/membersite/member/LeagueView.do?league=15741){:target="_blank"} | |Events hosted by LVV Racing |
-|[Olympus Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15735){:target="_blank"} | |Sports Cars \- Oval \- Formula |
-|[RSRL](https://members.iracing.com/membersite/member/LeagueView.do?league=15738){:target="_blank"} | |North American seasonal racing league |
-|[SCCA H\-Production iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15742){:target="_blank"} | |Winter iRacing league for HProd and friends |
-|[TallGuys Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=15740){:target="_blank"} | | |
 |[E\-Racing Paddock League](https://members.iracing.com/membersite/member/LeagueView.do?league=15743){:target="_blank"} | |This is a test league\. |
 |[Black Knight Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15745){:target="_blank"} | | |
 |[NJMPK 5 Week Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=15744){:target="_blank"} | |The goal of the league is close, clean and competitive racing\. Respect your competitors, race hard and enjoy the league\. |
@@ -25,7 +18,7 @@
 |[All Assist Off League](https://members.iracing.com/membersite/member/LeagueView.do?league=15762){:target="_blank"} | |Racing for fun |
 |[Let's Go Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15761){:target="_blank"} | |Let's Go Racing |
 |[American Truck Racing League \(ATRL\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15775){:target="_blank"} |[Discord](https://discord.gg/KWS6wQP4d){:target="_blank"} |truck series |
-|[Beer Money Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15763){:target="_blank"} | |The Beer Money Racing Series is a weekly series consisting of free and paid events every week\. We feature six classes Super Late Model, Street Stock, 1987 Legend NASCARs, NASCAR Cup Next Gen, NASCAR Gen 4 Cup, NASCAR Trucks |
+|[Beer Money Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15763){:target="_blank"} | |The Beer Money Racing Series is a weekly series consisting of free and paid events every week\. |
 |[Ironman Gt3 Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=15776){:target="_blank"} | |Charity Event |
 |[National Stock Car Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=15764){:target="_blank"} | |me |
 |[LEG87NDS SERIES 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=15778){:target="_blank"} | |LEG87NDS SERIES is a NASCAR championship for the NASCAR Legends 1987 category, which aims to unite the world's best drivers from this category and give drivers the opportunity to compete side by side with the best virtual drivers\. |
@@ -47,4 +40,8 @@
 |[LRI Rowdy Router Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15799){:target="_blank"} | | |
 |[TPL Special Event Group](https://members.iracing.com/membersite/member/LeagueView.do?league=15798){:target="_blank"} | |Race once a month different events |
 |[Vortex PM Aniversario](https://members.iracing.com/membersite/member/LeagueView.do?league=15797){:target="_blank"} | |4FUN by Vortex |
+|[GT Revival 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=15803){:target="_blank"} | |GTE & GT4 multiclass, close racing, prices and participation credit\. Join our discord through the website to take part\!\! |
+|[iCRO Eclipse Diecast Super Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15800){:target="_blank"} | | |
+|[Iracing Winter Series presented by BKB Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15802){:target="_blank"} | | |
+|[TVR\-Esports](https://members.iracing.com/membersite/member/LeagueView.do?league=15801){:target="_blank"} | |League vs, League Races on Live feed at TVR\-Esports on YouTube\. |
 
