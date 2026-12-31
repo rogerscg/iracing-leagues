@@ -17,7 +17,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|-------|----|-----|----------------------------------|----------------------------|----------------------------|-----------------------------|
+|------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|-------|----|-----|----------------------------------|---------------------------|---------------------------|----------------------------|
 |[Copa Martillo](https://members.iracing.com/membersite/member/LeagueView.do?league=13946){:target="_blank"} |Copa Martillo Porsche Cup |103 |2435 |Fixed | | | | |
 |[Porsche Esports F1BC](https://members.iracing.com/membersite/member/LeagueView.do?league=9335){:target="_blank"} |Porsche 500km Interlagos 2026 |96 |2652 |Both | | | | |
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S18 Euro/Global Porsche Cup Challenge |65 |2864 |Both | | | | |
@@ -27,7 +27,7 @@
 |[PCA PRO 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=5812){:target="_blank"} |PCA Pro \- S16 |59 |2703 | | | | | |
 |[MCM Racing Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=9442){:target="_blank"} |MCM Racing Porsche Cup NA 2026 \- ELITE |59 |2642 |Fixed | | | | |
 |[RECART\-SIM](https://members.iracing.com/membersite/member/LeagueView.do?league=10758){:target="_blank"} |RECART Porsche CUP 2026/2027 |55 |2926 | | | | | |
-|[Road to SIMCUP 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=15465){:target="_blank"} |Road to SIMCUP 2027 |55 |2426 |Fixed |Sebring International Raceway |Wed, December 30 12:00PM EST |Wed, December 30 05:00PM GMT |Thu, December 31 04:00AM AEDT |
+|[Road to SIMCUP 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=15465){:target="_blank"} |Road to SIMCUP 2027 |55 |2426 |Fixed |Sebring International Raceway |Tue, January 05 12:45PM EST |Tue, January 05 05:45PM GMT |Wed, January 06 04:45AM AEDT |
 |[PCA CLUB 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=13041){:target="_blank"} |PCA Club \- S16 |54 |1822 | | | | | |
 |[Road to SIMCUP 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=15465){:target="_blank"} |Road to SIMCUP 2027 Pre\-kval |53 |None |Fixed | | | | |
 |[Simunation Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11242){:target="_blank"} |Porsche cup bajnokság |50 |2610 |Both | | | | |
@@ -40,15 +40,15 @@
 |[SIM RACING\-SERIES SRS](https://members.iracing.com/membersite/member/LeagueView.do?league=12546){:target="_blank"} |Porsche Cup 2026 |42 |2148 | | | | | |
 |[JT Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=14217){:target="_blank"} |Heroes and Hobos \- Season 1 |35 |2397 |Open | | | | |
 |[E\-Sports SimRacing ESR](https://members.iracing.com/membersite/member/LeagueView.do?league=14064){:target="_blank"} |Porsche Cup Series |33 |2378 |Open |Circuit de Spa-Francorchamps |Sun, January 03 12:00PM EST |Sun, January 03 05:00PM GMT |Mon, January 04 04:00AM AEDT |
+|[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S19 The Americas Porsche Cup Challenge |33 |2044 |Both |Watkins Glen International |Thu, January 07 08:00PM EST |Fri, January 08 01:00AM GMT |Fri, January 08 12:00PM AEDT |
 |[NARL Porsche Cup \(AM Race\)](https://members.iracing.com/membersite/member/LeagueView.do?league=7584){:target="_blank"} |NARL Porsche Cup Season 4 AM Division |29 |2182 | | | | | |
 |[SPR \| 6H Daytona](https://members.iracing.com/membersite/member/LeagueView.do?league=14757){:target="_blank"} |Training |29 |None | | | | | |
 |[DRSCCA Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10649){:target="_blank"} |DRSCCA PCUP fall |29 |2046 |Both | | | | |
-|[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S19 The Americas Porsche Cup Challenge |29 |2106 |Both |Suzuka International Racing Course |Wed, December 30 08:00PM EST |Thu, December 31 01:00AM GMT |Thu, December 31 12:00PM AEDT |
 |[Club Scandinavia League](https://members.iracing.com/membersite/member/LeagueView.do?league=1367){:target="_blank"} |2027 S1 CSL P\-Cup Series |26 |2764 |Both | | | | |
 |[Porsche Owners Club Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4172){:target="_blank"} |2026\-2 |23 |1449 |Fixed | | | | |
 |[SIMCO](https://members.iracing.com/membersite/member/LeagueView.do?league=11871){:target="_blank"} |Porsche Supercup 2026 |23 |2528 |Open | | | | |
 |[Half Fast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10925){:target="_blank"} |Who picked THIS track? |23 |1973 |Fixed |Circuit de Nevers Magny-Cours |Tue, January 05 08:00PM EST |Wed, January 06 01:00AM GMT |Wed, January 06 12:00PM AEDT |
-|[CAS \- Porsche Community Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=12124){:target="_blank"} |CAS\-Porsche Community Cup S6 |23 |2452 | | | | | |
+|[CAS \- Porsche Community Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=12124){:target="_blank"} |CAS\-Porsche Community Cup S6 |23 |2452 | |Sachsenring |Thu, January 07 01:00PM EST |Thu, January 07 06:00PM GMT |Fri, January 08 05:00AM AEDT |
 |[Half Fast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10925){:target="_blank"} |HFR \- 2nd Annual Fall Classic |22 |1900 |Fixed | | | | |
 |[Virtual Racing e\. V\.](https://members.iracing.com/membersite/member/LeagueView.do?league=84){:target="_blank"} |Porsche Cup XIX \- offizielles Training |21 |3317 |Open | | | | |
 |[SimCAR](https://members.iracing.com/membersite/member/LeagueView.do?league=5221){:target="_blank"} |SimCAR Porsche Cup Season 2 |21 |2095 |Open | | | | |
@@ -56,7 +56,7 @@
 |[OMSSA](https://members.iracing.com/membersite/member/LeagueView.do?league=14490){:target="_blank"} |Porsche 911 Cup \(992\.2\) |14 |1376 | | | | | |
 |[Racing Club Nederland](https://members.iracing.com/membersite/member/LeagueView.do?league=15225){:target="_blank"} |RCN iRacing Porsche Cup |13 |1596 | | | | | |
 |[Rennsimulator\.ch](https://members.iracing.com/membersite/member/LeagueView.do?league=14238){:target="_blank"} |Season 2 |11 |2158 |Fixed | | | | |
-|[LARL Porsche Cup Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14632){:target="_blank"} |LARL Porsche Cup Season 2 |11 |2441 |Open | | | | |
+|[LARL Porsche Cup Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14632){:target="_blank"} |LARL Porsche Cup Season 2 |11 |2441 |Open |Autodromo Nazionale Monza |Thu, January 07 08:00PM EST |Fri, January 08 01:00AM GMT |Fri, January 08 12:00PM AEDT |
 |[3 J's Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12909){:target="_blank"} |3 J's Racing Porsche Cup 992\.2 Season 1 |10 |1630 |Both | | | | |
 |[Alpha Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=12386){:target="_blank"} |Practicas MCM |10 |None | | | | | |
 
@@ -107,7 +107,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|------------------------------------|----------------------------|----------------------------|-----------------------------|
+|------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|-------|----|-----|-----------------------------|---------------------------|---------------------------|----------------------------|
 |[PCA ENTRY](https://members.iracing.com/membersite/member/LeagueView.do?league=7358){:target="_blank"} |Entry Class A/B Group eDE |324 |1400 | |Watkins Glen International |Tue, January 05 09:00PM EST |Wed, January 06 02:00AM GMT |Wed, January 06 01:00PM AEDT |
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S12 Americas MX5/GT4 Challenge |110 |2282 |Both | | | | |
 |[PCA ENTRY](https://members.iracing.com/membersite/member/LeagueView.do?league=7358){:target="_blank"} |PCA S15 Entry |96 |1318 | |Watkins Glen International |Sun, January 03 09:00PM EST |Mon, January 04 02:00AM GMT |Mon, January 04 01:00PM AEDT |
@@ -123,15 +123,13 @@
 |[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 Tuesday PCup/GT4 Multiclass |39 |2539 |Open |Mount Panorama Circuit |Tue, January 05 09:00PM EST |Wed, January 06 02:00AM GMT |Wed, January 06 01:00PM AEDT |
 |[Mybroga Iracing](https://members.iracing.com/membersite/member/LeagueView.do?league=13580){:target="_blank"} |MYBROGA Rising Sun Cup \(Mazda\-Toyota\) |36 |1443 |Fixed | | | | |
 |[Porsche Owners Club Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4172){:target="_blank"} |2026 Practice |26 |1574 |Fixed | | | | |
-|[AOLL Racing's Sportsman Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5052){:target="_blank"} |2026 Winter Series GR86/MX\-5 |26 |1344 |Fixed |Willow Springs International Raceway |Wed, December 30 06:00PM EST |Wed, December 30 11:00PM GMT |Thu, December 31 10:00AM AEDT |
+|[AOLL Racing's Sportsman Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5052){:target="_blank"} |2026 Winter Series GR86/MX\-5 |26 |1348 |Fixed |Okayama International Circuit |Wed, January 06 06:00PM EST |Wed, January 06 11:00PM GMT |Thu, January 07 10:00AM AEDT |
 |[AlgaeCup World Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15640){:target="_blank"} |2027 AlgaeCup World Championship |26 |3034 | | | | | |
 |[Ten10 Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=13434){:target="_blank"} |Moonday Night Racing Season 5 \- Multiclass |21 |1920 |Fixed |Sebring International Raceway |Mon, January 04 07:25PM EST |Tue, January 05 12:25AM GMT |Tue, January 05 11:25AM AEDT |
 |[HiPole iRacing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=14408){:target="_blank"} |嗨跑赛车 iRacing 白银冲刺赛2026 全新赛季 |20 |2694 | | | | | |
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S1 Europe MX5/GT4 Challenge |18 |2247 |Both | | | | |
 |[OMSSA](https://members.iracing.com/membersite/member/LeagueView.do?league=14490){:target="_blank"} |GT4 |13 |1333 | | | | | |
 |[tracc\.eu Racing Community](https://members.iracing.com/membersite/member/LeagueView.do?league=10622){:target="_blank"} |Miata Open Cup |12 |1917 |Fixed | | | | |
-|[UNIZONE](https://members.iracing.com/membersite/member/LeagueView.do?league=11512){:target="_blank"} |UNIZONE Rd\.5 リバリー確認ホスト GT3 |12 |None | | | | | |
-|[Malta National Sim Racing GT3 Championship 2026](https://members.iracing.com/membersite/member/LeagueView.do?league=14905){:target="_blank"} |Malta National GT3 Championship 2026 |10 |3068 | | | | | |
 
 ### Mazda MX-5 Cup
 
@@ -177,15 +175,15 @@
 |[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 WCR Slow Car Sunday Presented by Trophi\.ai |16 |1914 |Open |Sebring International Raceway |Sun, January 03 09:00PM EST |Mon, January 04 02:00AM GMT |Mon, January 04 01:00PM AEDT |
 |[GLR MX\-5](https://members.iracing.com/membersite/member/LeagueView.do?league=13162){:target="_blank"} |MX\-5 Season 2 |14 |1355 | | | | | |
 |[Skid Mark Sim Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10396){:target="_blank"} |2026 Organised Chaos Season 9 \- MX5 |14 |2232 |Fixed | | | | |
+|[Open Top Sim Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=15642){:target="_blank"} |Season 1 |14 |1615 | | | | | |
+|[Friendly Sim Racing \(FSR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2061){:target="_blank"} |SCR Season 5 |14 |1150 |Both |Brands Hatch Circuit |Wed, January 06 06:00PM EST |Wed, January 06 11:00PM GMT |Thu, January 07 10:00AM AEDT |
 |[Cantor Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15324){:target="_blank"} |MX\-5 Cup Season 1 |13 |2106 |Open | | | | |
 |[Free Time Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=11526){:target="_blank"} |OnlyDudes MX\-5 |13 |913 |Fixed | | | | |
 |[KittySpeed](https://members.iracing.com/membersite/member/LeagueView.do?league=9624){:target="_blank"} |KittySpeed Season 8 |13 |1512 | | | | | |
-|[Open Top Sim Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=15642){:target="_blank"} |Season 1 |13 |1573 | |Lanier National Speedway |Wed, December 30 08:15PM EST |Thu, December 31 01:15AM GMT |Thu, December 31 12:15PM AEDT |
-|[Ohio Miata Nerd Collective](https://members.iracing.com/membersite/member/LeagueView.do?league=15311){:target="_blank"} |Ohio Miata Nerd Collective \- Fall Season 2026 |12 |1258 | |Okayama International Circuit |Wed, December 30 07:00PM EST |Thu, December 31 12:00AM GMT |Thu, December 31 11:00AM AEDT |
-|[Club Scandinavia League](https://members.iracing.com/membersite/member/LeagueView.do?league=1367){:target="_blank"} |2027 S1 Academy Series |12 |1246 |Both | | | | |
+|[Ohio Miata Nerd Collective](https://members.iracing.com/membersite/member/LeagueView.do?league=15311){:target="_blank"} |Ohio Miata Nerd Collective \- Fall Season 2026 |12 |1264 | |Circuito de Navarra |Wed, January 06 07:00PM EST |Thu, January 07 12:00AM GMT |Thu, January 07 11:00AM AEDT |
+|[Club Scandinavia League](https://members.iracing.com/membersite/member/LeagueView.do?league=1367){:target="_blank"} |2027 S1 Academy Series |12 |1246 |Both |Summit Point Raceway |Thu, January 07 02:00PM EST |Thu, January 07 07:00PM GMT |Fri, January 08 06:00AM AEDT |
 |[Shake n' Bake](https://members.iracing.com/membersite/member/LeagueView.do?league=12984){:target="_blank"} |MX5 \- 2026 |11 |None |Both | | | | |
 |[UK Sim Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=2378){:target="_blank"} |UKSR MX5 Pro Series \- Autumn 2026 |11 |1984 |Open | | | | |
-|[Friendly Sim Racing \(FSR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2061){:target="_blank"} |SCR Season 5 |11 |1157 |Both |Lime Rock Park |Wed, December 30 06:00PM EST |Wed, December 30 11:00PM GMT |Thu, December 31 10:00AM AEDT |
 
 ### Porsche 718 Cayman GT4 Clubsport MR
 
@@ -219,7 +217,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-------|----|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
+|--------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-------|----|-----|------------------------------|---------------------------|---------------------------|----------------------------|
 |[National Auto Sport Association](https://members.iracing.com/membersite/member/LeagueView.do?league=15254){:target="_blank"} |NASA 2026 |89 |2052 | | | | | |
 |[Esports Racing Canada](https://members.iracing.com/membersite/member/LeagueView.do?league=13095){:target="_blank"} |Road Development League \| Season 4 \| GR86 Cup |76 |1458 |Both | | | | |
 |[ChampCar iRacing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=2580){:target="_blank"} |2026 Team Enduro Season |58 |2788 |Fixed | | | | |
@@ -234,7 +232,7 @@
 |[End Game Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=10357){:target="_blank"} |EGR GR86 Challenge Season 2 |29 |1846 |Both | | | | |
 |[LIGA SERRUCHO](https://members.iracing.com/membersite/member/LeagueView.do?league=15092){:target="_blank"} |LIGA SERRUCHO COPA TOYOTA GR 86 |26 |1669 |Fixed | | | | |
 |[Cars and Canards](https://members.iracing.com/membersite/member/LeagueView.do?league=12341){:target="_blank"} |2026 Cars & Canards GR Cup Fall Showdown |24 |1580 |Open | | | | |
-|[GRS Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14973){:target="_blank"} |GR86 Season 2 |24 |1346 |Both |Circuit of the Americas |Wed, December 30 03:00PM EST |Wed, December 30 08:00PM GMT |Thu, December 31 07:00AM AEDT |
+|[GRS Road Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14973){:target="_blank"} |GR86 Season 2 |24 |1348 |Both |Oran Park Raceway |Wed, January 06 03:00PM EST |Wed, January 06 08:00PM GMT |Thu, January 07 07:00AM AEDT |
 |[Cooldown Laps](https://members.iracing.com/membersite/member/LeagueView.do?league=13479){:target="_blank"} |Cooldown Laps GR86 Season 1 |22 |2162 | |Sachsenring |Mon, January 04 08:00PM EST |Tue, January 05 01:00AM GMT |Tue, January 05 12:00PM AEDT |
 |[Mid\-Atlantic 86 Club iRacing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8721){:target="_blank"} |Season 17 |22 |2031 |Open |Virginia International Raceway |Tue, January 05 06:30PM EST |Tue, January 05 11:30PM GMT |Wed, January 06 10:30AM AEDT |
 |[Cantor Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15324){:target="_blank"} |GR86 Season 1 |21 |2108 |Open | | | | |

@@ -13,6 +13,8 @@
 |---------------------------------------------------------------------------------------------------------------------------------|------------------------|-----|------------------------------|---------------------------|---------------------------|----------------------------|
 |[ARA Sunday ARCA League](https://members.iracing.com/membersite/member/LeagueView.do?league=14215){:target="_blank"} |Sunday ARCA League | |Canadian Tire Motorsports Park |Sun, January 03 11:00AM EST |Sun, January 03 04:00PM GMT |Mon, January 04 03:00AM AEDT |
 |[\#0 Clean Racing League Arca Series](https://members.iracing.com/membersite/member/LeagueView.do?league=12364){:target="_blank"} |CRL Arca Series Season 5 |Fixed |Daytona International Speedway |Wed, January 06 07:30PM EST |Thu, January 07 12:30AM GMT |Thu, January 07 11:30AM AEDT |
+|[Rolling Thunder Gaming](https://members.iracing.com/membersite/member/LeagueView.do?league=14290){:target="_blank"} |Season 70 ARCA | |Kentucky Speedway |Tue, January 05 07:00PM EST |Wed, January 06 12:00AM GMT |Wed, January 06 11:00AM AEDT |
+|[The BALLISTIC ACRA  Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14486){:target="_blank"} |Season 2 | |Daytona International Speedway |Thu, January 07 08:00PM EST |Fri, January 08 01:00AM GMT |Fri, January 08 12:00PM AEDT |
 
 ### Hosted All Cars Class
 
@@ -47,13 +49,14 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |-------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|-----|------------------------------|---------------------------|---------------------------|----------------------------|
 |[WSRLRacing\.com](https://members.iracing.com/membersite/member/LeagueView.do?league=100){:target="_blank"} |Season 56 \- Tuesday Series |Fixed |Talladega Superspeedway |Tue, January 05 09:30PM EST |Wed, January 06 02:30AM GMT |Wed, January 06 01:30PM AEDT |
-|[FSB Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=613){:target="_blank"} |FSB Racing Trucks Season 57 |Both |Daytona International Speedway |Wed, January 06 08:00PM EST |Thu, January 07 01:00AM GMT |Thu, January 07 12:00PM AEDT |
 |[The Proving Ground \| Challenger Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15611){:target="_blank"} |Season 1 Trucks | |Daytona International Speedway |Sun, January 03 07:00PM EST |Mon, January 04 12:00AM GMT |Mon, January 04 11:00AM AEDT |
 |[\#0 Clean Racing League Monday Truck Fix Setup](https://members.iracing.com/membersite/member/LeagueView.do?league=4861){:target="_blank"} |CRL Truck Series Season 27 |Fixed |Daytona International Speedway |Mon, January 04 07:30PM EST |Tue, January 05 12:30AM GMT |Tue, January 05 11:30AM AEDT |
 |[Outcast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=7861){:target="_blank"} |Outcast Racing League Truck Series | |Charlotte Motor Speedway |Wed, January 06 06:00PM EST |Wed, January 06 11:00PM GMT |Thu, January 07 10:00AM AEDT |
 |[Premier Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15624){:target="_blank"} |Season 1 | |Daytona International Speedway |Sat, January 02 08:00PM EST |Sun, January 03 01:00AM GMT |Sun, January 03 12:00PM AEDT |
+|[Llama League](https://members.iracing.com/membersite/member/LeagueView.do?league=13581){:target="_blank"} |Oval Season 1 \- Trucks | |Indianapolis Motor Speedway |Thu, January 07 03:00PM EST |Thu, January 07 08:00PM GMT |Fri, January 08 07:00AM AEDT |
 |[Thunder Valley Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=11759){:target="_blank"} |NASCAR Trucks season 7 |Fixed |Daytona International Speedway |Wed, January 06 09:00PM EST |Thu, January 07 02:00AM GMT |Thu, January 07 01:00PM AEDT |
 |[LOL iRL](https://members.iracing.com/membersite/member/LeagueView.do?league=7000){:target="_blank"} |Season 14 |Fixed |EchoPark Speedway (Atlanta) |Mon, January 04 08:29PM EST |Tue, January 05 01:29AM GMT |Tue, January 05 12:29PM AEDT |
+|[Summit Racing Series \- Truck Series](https://members.iracing.com/membersite/member/LeagueView.do?league=6748){:target="_blank"} |Summit Racing League Truck Series | |Charlotte Motor Speedway |Thu, January 07 09:00PM EST |Fri, January 08 02:00AM GMT |Fri, January 08 01:00PM AEDT |
 
 ### Whelen Modified
 
@@ -71,17 +74,19 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------------|-------------------------|-----|-------------------|---------------------------|---------------------------|----------------------------|
+|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------|-----|------------------------------|---------------------------|---------------------------|----------------------------|
 |[Good Brothers Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=3487){:target="_blank"} |GBR Grand National Season |Both |Rockingham Speedway |Sat, January 02 09:45PM EST |Sun, January 03 02:45AM GMT |Sun, January 03 01:45PM AEDT |
+|[Burnt Rubber Racing Association Cup Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11279){:target="_blank"} |BRRA Cup Series Season 5 |Fixed |Daytona International Speedway |Thu, January 07 08:00PM EST |Fri, January 08 01:00AM GMT |Fri, January 08 12:00PM AEDT |
 
 ### Late Model Stock
 
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|-----|-------------------|---------------------------|---------------------------|----------------------------|
+|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|-----|----------------------|---------------------------|---------------------------|----------------------------|
 |[FSB Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=613){:target="_blank"} |FSB Racing Late Models Season 57 |Both |Five Flags Speedway |Sun, January 03 07:30PM EST |Mon, January 04 12:30AM GMT |Mon, January 04 11:30AM AEDT |
 |[I\-85 Asphalt Series \- Late Model Div\.](https://members.iracing.com/membersite/member/LeagueView.do?league=13238){:target="_blank"} |Late Model Season 6 \- 2027 | |LA Coliseum Raceway |Tue, January 05 08:28PM EST |Wed, January 06 01:28AM GMT |Wed, January 06 12:28PM AEDT |
+|[SERL National Short Track Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=14136){:target="_blank"} |STT Season 1 | |Hickory Motor Speedway |Mon, January 04 08:00PM EST |Tue, January 05 01:00AM GMT |Tue, January 05 12:00PM AEDT |
 
 ### Legends
 
@@ -97,6 +102,7 @@
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |-------------------------------------------------------------------------------------------------------------------|---------------------|-----|------------------------|---------------------------|---------------------------|----------------------------|
+|[Merica](https://members.iracing.com/membersite/member/LeagueView.do?league=15718){:target="_blank"} |second sucks | |South Boston Speedway |Thu, January 07 08:00PM EST |Fri, January 08 01:00AM GMT |Fri, January 08 12:00PM AEDT |
 |[Thunder Valley Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=11759){:target="_blank"} |Street Stock Season 7 |Fixed |Charlotte Motor Speedway |Wed, January 06 07:30PM EST |Thu, January 07 12:30AM GMT |Thu, January 07 11:30AM AEDT |
 |[PINNED](https://members.iracing.com/membersite/member/LeagueView.do?league=12518){:target="_blank"} |PINNED 2027 |Open |Iowa Speedway |Mon, January 04 07:30PM EST |Tue, January 05 12:30AM GMT |Tue, January 05 11:30AM AEDT |
 
@@ -127,6 +133,14 @@
 |---------------------------------------------------------------------------------------------------------------------|------------------|-----|------------|---------------------------|---------------------------|----------------------------|
 |[Apex Hunter Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=13356){:target="_blank"} |F1 W12 \- Season 5 |Both |Hungaroring |Sun, January 03 06:30PM EST |Sun, January 03 11:30PM GMT |Mon, January 04 10:30AM AEDT |
 
+### Super Formula Lights
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|-----------------------------------------------------------------------------------------------------------------------------|------------------|-----|-------------------------|---------------------------|---------------------------|----------------------------|
+|[Fantastic Ultimate Club Klassic](https://members.iracing.com/membersite/member/LeagueView.do?league=14677){:target="_blank"} |27S1 SFL Thursdays | |Autodromo Nazionale Monza |Thu, January 07 07:00PM EST |Fri, January 08 12:00AM GMT |Fri, January 08 11:00AM AEDT |
+
 # Sports Car
 
 ### Crev PCup 2026
@@ -134,7 +148,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------|------------------------------|-----|--------------|---------------------------|---------------------------|----------------------------|
+|----------------------------------------------------------------------------------------------------------------------------|------------------------------|-----|--------------------------|---------------------------|---------------------------|----------------------------|
+|[SDR \| Porsche Cup \| Season 4](https://members.iracing.com/membersite/member/LeagueView.do?league=13857){:target="_blank"} |SDR PCup \- Season 4 | |Watkins Glen International |Thu, January 07 01:45PM EST |Thu, January 07 06:45PM GMT |Fri, January 08 05:45AM AEDT |
 |[Llama League](https://members.iracing.com/membersite/member/LeagueView.do?league=13581){:target="_blank"} |Season 5 \- Porsche Cup 992\.2 | |Sonoma Raceway |Sun, January 03 03:00PM EST |Sun, January 03 08:00PM GMT |Mon, January 04 07:00AM AEDT |
 
 ### GT4 Class
@@ -145,6 +160,14 @@
 |-----------------------------------------------------------------------------------------------------------------------|-----------------------------------|-----|------------------------------|---------------------------|---------------------------|----------------------------|
 |[Dark Helmet Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9172){:target="_blank"} |DHRL Tuesday GT4 Cup Season 12 |Both |Canadian Tire Motorsports Park |Tue, January 05 08:00PM EST |Wed, January 06 01:00AM GMT |Wed, January 06 12:00PM AEDT |
 |[Chasing the Delta Academy](https://members.iracing.com/membersite/member/LeagueView.do?league=11482){:target="_blank"} |Chasing The Delta Academy Season 10 |Fixed |Mount Panorama Circuit |Sun, January 03 07:00PM EST |Mon, January 04 12:00AM GMT |Mon, January 04 11:00AM AEDT |
+
+### GTE Class
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|-------------------------------------------------------------------------------------------------------------------|------------------|-----|-----------------|---------------------------|---------------------------|----------------------------|
+|[Late Apex Racing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=12435){:target="_blank"} |Season 4\.5 \- GTE |Open |Circuit Zandvoort |Thu, January 07 07:00PM EST |Fri, January 08 12:00AM GMT |Fri, January 08 11:00AM AEDT |
 
 ### Hosted All Cars Class
 
@@ -195,6 +218,14 @@
 
 # Dirt Oval
 
+### Dirt 358 Modified
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|------------------------------------------------------------------------------------------------|------------------|-----|------------------------|---------------------------|---------------------------|----------------------------|
+|[SMR](https://members.iracing.com/membersite/member/LeagueView.do?league=8725){:target="_blank"} |2027 358 Modifieds |Fixed |Lanier National Speedway |Thu, January 07 09:35PM EST |Fri, January 08 02:35AM GMT |Fri, January 08 01:35PM AEDT |
+
 ### Dirt Late Model - Limited
 
 [Back to Top](#)  
@@ -203,6 +234,14 @@
 |----------------------------------------------------------------------------------------------------------------|-----------------|-----|-------------------------|---------------------------|---------------------------|----------------------------|
 |[KoD Dirtcar Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15570){:target="_blank"} |2027 King of Dirt | |Limaland Motorsports Park |Fri, January 01 08:00PM EST |Sat, January 02 01:00AM GMT |Sat, January 02 12:00PM AEDT |
 
+### Dirt Late Model - Pro
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------|---------------------------|-----|-------------------|---------------------------|---------------------------|----------------------------|
+|[RDRA](https://members.iracing.com/membersite/member/LeagueView.do?league=15438){:target="_blank"} |Season 3 DG Pro Late Models | |Port Royal Speedway |Sun, January 03 08:30PM EST |Mon, January 04 01:30AM GMT |Mon, January 04 12:30PM AEDT |
+
 ### Dirt Late Model - Super
 
 [Back to Top](#)  
@@ -210,14 +249,6 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |---------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-----|------------------------------------|---------------------------|---------------------------|----------------------------|
 |[World of Outlaws Pro Series \- Late Models](https://members.iracing.com/membersite/member/LeagueView.do?league=8313){:target="_blank"} |2026\-27 WoO Late Model Season | |Federated Auto Parts Raceway at I-55 |Mon, January 04 07:45PM EST |Tue, January 05 12:45AM GMT |Tue, January 05 11:45AM AEDT |
-
-### Dirt Sprintcar - 410
-
-[Back to Top](#)  
-
-| League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------------------------|----------------|-----|---------------|----------------------------|----------------------------|-----------------------------|
-|[The Bass Pro Shops Wildman 410s](https://members.iracing.com/membersite/member/LeagueView.do?league=15278){:target="_blank"} |410 Winter Slide | |Kokomo Speedway |Wed, December 30 08:00PM EST |Thu, December 31 01:00AM GMT |Thu, December 31 12:00PM AEDT |
 
 ### Dirt Street Stock
 
@@ -232,9 +263,10 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|----------------------------------------------------------------------------------------------------------------|----------------------|-----|------------------------|---------------------------|---------------------------|----------------------------|
+|----------------------------------------------------------------------------------------------------------------|----------------------|-----|------------------------------------|---------------------------|---------------------------|----------------------------|
 |[RWS](https://members.iracing.com/membersite/member/LeagueView.do?league=2825){:target="_blank"} |RWS UMP Series | |Lanier National Speedway |Wed, January 06 02:00PM EST |Wed, January 06 07:00PM GMT |Thu, January 07 06:00AM AEDT |
 |[Trench Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=14583){:target="_blank"} |Season 4 UMP Modifieds | |Cedar Lake Speedway |Sun, January 03 10:00PM EST |Mon, January 04 03:00AM GMT |Mon, January 04 02:00PM AEDT |
+|[RDRA](https://members.iracing.com/membersite/member/LeagueView.do?league=15438){:target="_blank"} |Season 3 CLSC Ump Mods | |Federated Auto Parts Raceway at I-55 |Sun, January 03 07:00PM EST |Mon, January 04 12:00AM GMT |Mon, January 04 11:00AM AEDT |
 
 ### Hosted All Cars Class
 
@@ -244,7 +276,25 @@
 |---------------------------------------------------------------------------------------------------------------------|--------------------|-----|---------------|---------------------------|---------------------------|----------------------------|
 |[The Pickle Gang Race Hub](https://members.iracing.com/membersite/member/LeagueView.do?league=9228){:target="_blank"} |Saturday Dirt League |Fixed |Eldora Speedway |Sat, January 02 04:00PM EST |Sat, January 02 09:00PM GMT |Sun, January 03 08:00AM AEDT |
 
+# Rallycross
+
+### VW Beetle Lite
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|-----|------------------------|---------------------------|---------------------------|----------------------------|
+|[Grassroots Racing \- RallyX Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14835){:target="_blank"} |Season 1 \(27Q1\) \- Rallycross Lites |Open |Charlotte Motor Speedway |Thu, January 07 08:30PM EST |Fri, January 08 01:30AM GMT |Fri, January 08 12:30PM AEDT |
+
 # Dirt Road
+
+### Hosted All Cars Class
+
+[Back to Top](#)  
+
+| League Name | Season | Setup | Season Start | New York | London | Sydney |
+|-------------------------------------------------------------------------------------------------------------|-----------------------------------------|-----|--------------------------|---------------------------|---------------------------|----------------------------|
+|[\#Yes2Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=5789){:target="_blank"} |Pro 2x4 Trucks West \- 2027/Jan \(Thurs\) |Fixed |Wild West Motorsports Park |Thu, January 07 07:00PM EST |Fri, January 08 12:00AM GMT |Fri, January 08 11:00AM AEDT |
 
 ### Pro 2 Lite Truck
 
@@ -263,7 +313,9 @@
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
 |--------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|-----|------------------------------|---------------------------|---------------------------|----------------------------|
 |[SKR Development Sim Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=13265){:target="_blank"} |SKR Development League Season 1 \(2027\) | |Watkins Glen International |Wed, January 06 06:00PM EST |Wed, January 06 11:00PM GMT |Thu, January 07 10:00AM AEDT |
+|[EGT Canada \- GT3 Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=10487){:target="_blank"} |Classification | |Motorsport Arena Oschersleben |Thu, January 07 07:00PM EST |Fri, January 08 12:00AM GMT |Fri, January 08 11:00AM AEDT |
 |[ACTION Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=9837){:target="_blank"} |GT3 Winter AI Challenge |Fixed |Daytona International Speedway |Sat, January 02 07:30PM EST |Sun, January 03 12:30AM GMT |Sun, January 03 11:30AM AEDT |
+|[MC Motorsport](https://members.iracing.com/membersite/member/LeagueView.do?league=11035){:target="_blank"} |Easy Moto Spares GT3 \- Season 9 |Both |Road Atlanta |Thu, January 07 01:00AM EST |Thu, January 07 06:00AM GMT |Thu, January 07 05:00PM AEDT |
 |[International Racers Pro Am Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11829){:target="_blank"} |IRPAS SEASON 12 |Fixed |Mobility Resort Motegi |Sat, January 02 04:00PM EST |Sat, January 02 09:00PM GMT |Sun, January 03 08:00AM AEDT |
 |[CORE Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=3500){:target="_blank"} |GT Series Season 18 |Both |Watkins Glen International |Mon, January 04 08:00PM EST |Tue, January 05 01:00AM GMT |Tue, January 05 12:00PM AEDT |
 
@@ -281,7 +333,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|-------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|-----|------------------------------|----------------------------|----------------------------|-----------------------------|
+|------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------|-----|------------------------------|----------------------------|---------------------------|----------------------------|
 |[Monsters of Dirt](https://members.iracing.com/membersite/member/LeagueView.do?league=3310){:target="_blank"} |MOD Winter 2027 |Fixed |Port Royal Speedway |Mon, January 04 08:45PM EST |Tue, January 05 01:45AM GMT |Tue, January 05 12:45PM AEDT |
 |[Clutch Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15676){:target="_blank"} |Clutch 24 Hours of Daytona Qualification 2027 | |Daytona International Speedway |Thu, December 31 07:00PM EST |Fri, January 01 12:00AM GMT |Fri, January 01 11:00AM AEDT |
 |[SimRaces Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15653){:target="_blank"} |2027 Holiday Series | |Barber Motorsports Park |Thu, December 31 09:00PM EST |Fri, January 01 02:00AM GMT |Fri, January 01 01:00PM AEDT |
@@ -290,9 +342,10 @@
 |[TRC \- The Racing Club](https://members.iracing.com/membersite/member/LeagueView.do?league=12484){:target="_blank"} |The Winter Classic |Both |Road America |Wed, January 06 08:00PM EST |Thu, January 07 01:00AM GMT |Thu, January 07 12:00PM AEDT |
 |[Fantastic Ultimate Club Klassic](https://members.iracing.com/membersite/member/LeagueView.do?league=14677){:target="_blank"} |27S1 Left Turn Tuesday | |Charlotte Motor Speedway |Tue, January 05 07:00PM EST |Wed, January 06 12:00AM GMT |Wed, January 06 11:00AM AEDT |
 |[Fritosport Racing Series \- OVAL Ladder Series](https://members.iracing.com/membersite/member/LeagueView.do?league=7841){:target="_blank"} |Fritosport Oval Ladder Series | |Langley Speedway |Mon, January 04 08:00PM EST |Tue, January 05 01:00AM GMT |Tue, January 05 12:00PM AEDT |
-|[ACTION Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=9837){:target="_blank"} |DAVID VS\. FORTY GOLIATHS |Fixed |Lime Rock Park |Wed, December 30 07:00PM EST |Thu, December 31 12:00AM GMT |Thu, December 31 11:00AM AEDT |
 |[AXRL PC](https://members.iracing.com/membersite/member/LeagueView.do?league=14282){:target="_blank"} |AXRL PC Supercars Pre\-Season |Both |Summit Point Raceway |Tue, January 05 03:00AM EST |Tue, January 05 08:00AM GMT |Tue, January 05 07:00PM AEDT |
 |[CLUBE DA VELOCIDADE](https://members.iracing.com/membersite/member/LeagueView.do?league=14506){:target="_blank"} |CDV GT Masters — T1/2027 \- GT3 | |Circuit de Spa-Francorchamps |Tue, January 05 06:00PM EST |Tue, January 05 11:00PM GMT |Wed, January 06 10:00AM AEDT |
+|[Iracing Winter Series presented by BKB Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15802){:target="_blank"} |2027 Race Season | |Lernerville Speedway |Sun, January 03 08:00PM EST |Mon, January 04 01:00AM GMT |Mon, January 04 12:00PM AEDT |
+|[SMR](https://members.iracing.com/membersite/member/LeagueView.do?league=8725){:target="_blank"} |2027 Iron\-Man |Fixed |Charlotte Motor Speedway |Thu, January 07 08:30PM EST |Fri, January 08 01:30AM GMT |Fri, January 08 12:30PM AEDT |
 
 ### IMSA23
 
@@ -307,6 +360,7 @@
 [Back to Top](#)  
 
 | League Name | Season | Setup | Season Start | New York | London | Sydney |
-|--------------------------------------------------------------------------------------------------------------------|------|-----|--------------------------|---------------------------|---------------------------|----------------------------|
+|----------------------------------------------------------------------------------------------------------------------|--------------|-----|-----------------------------|---------------------------|---------------------------|----------------------------|
 |[Alpha Touring Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=6243){:target="_blank"} |ATC19 |Open |Autódromo José Carlos Pace |Mon, January 04 07:00PM EST |Tue, January 05 12:00AM GMT |Tue, January 05 11:00AM AEDT |
+|[EGT Canada \- TCR Series](https://members.iracing.com/membersite/member/LeagueView.do?league=10104){:target="_blank"} |Classification | |Motorsport Arena Oschersleben |Thu, January 07 07:00PM EST |Fri, January 08 12:00AM GMT |Fri, January 08 11:00AM AEDT |
 

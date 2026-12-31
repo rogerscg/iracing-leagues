@@ -2,13 +2,10 @@
 
 | League Name | Discord | About |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[E\-Racing Paddock League](https://members.iracing.com/membersite/member/LeagueView.do?league=15743){:target="_blank"} | |This is a test league\. |
-|[Black Knight Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15745){:target="_blank"} | | |
-|[NJMPK 5 Week Challenge](https://members.iracing.com/membersite/member/LeagueView.do?league=15744){:target="_blank"} | |The goal of the league is close, clean and competitive racing\. Respect your competitors, race hard and enjoy the league\. |
 |[dirt heads](https://members.iracing.com/membersite/member/LeagueView.do?league=15748){:target="_blank"} | | |
 |[FHP\-Funliga](https://members.iracing.com/membersite/member/LeagueView.do?league=15747){:target="_blank"} | | |
 |[High Performance Racing League Gen 4 Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15754){:target="_blank"} |[Discord](https://discord.gg/bKQxhFQhtN){:target="_blank"} |HPRL Gen 4 Sunday night fixed series\.  Come check us out on discord\.gg/bKQxhFQhtN for more info\! |
-|[Hudson Autoworks Late Model Dirt Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15750){:target="_blank"} | | |
+|[Legend Cars Series National Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15750){:target="_blank"} | | |
 |[Oliver White Testing](https://members.iracing.com/membersite/member/LeagueView.do?league=15752){:target="_blank"} | | |
 |[Rookie Roadster Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15756){:target="_blank"} | |We are a new iracing league dedicated to dirt track racing\. We are encouraging new drivers to join in order for a comfortable but also competitive place to practice dirt track racing\. |
 |[SWC Moonlight Haulin Truck Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15751){:target="_blank"} | |The SWC Moonlight Racing League is built around clean racing, respect, and community\. Our races emphasize long\-run racing, strategy, and racecraft in an organized and welcoming environment\. Whether you are new to league racing or a seasoned driver, our goal is to provide competitive races where drivers can learn, improve, and enjoy racing together |
@@ -39,9 +36,15 @@
 |[SOOA](https://members.iracing.com/membersite/member/LeagueView.do?league=15796){:target="_blank"} | | |
 |[LRI Rowdy Router Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15799){:target="_blank"} | | |
 |[TPL Special Event Group](https://members.iracing.com/membersite/member/LeagueView.do?league=15798){:target="_blank"} | |Race once a month different events |
-|[Vortex PM Aniversario](https://members.iracing.com/membersite/member/LeagueView.do?league=15797){:target="_blank"} | |4FUN by Vortex |
+|[Vortex PM Aniversario](https://members.iracing.com/membersite/member/LeagueView.do?league=15797){:target="_blank"} |[Discord](https://discord.gg/kfk7GBxJPz){:target="_blank"} |4FUN by Vortex |
 |[GT Revival 2027](https://members.iracing.com/membersite/member/LeagueView.do?league=15803){:target="_blank"} | |GTE & GT4 multiclass, close racing, prices and participation credit\. Join our discord through the website to take part\!\! |
 |[iCRO Eclipse Diecast Super Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15800){:target="_blank"} | | |
 |[Iracing Winter Series presented by BKB Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15802){:target="_blank"} | | |
 |[TVR\-Esports](https://members.iracing.com/membersite/member/LeagueView.do?league=15801){:target="_blank"} | |League vs, League Races on Live feed at TVR\-Esports on YouTube\. |
+|[CPMMachining\.com MRL Sprint Car Tour](https://members.iracing.com/membersite/member/LeagueView.do?league=15809){:target="_blank"} | | |
+|[Cushin Pushin Racin League](https://members.iracing.com/membersite/member/LeagueView.do?league=15810){:target="_blank"} | |More Cushin for the Pushin |
+|[No Limit Racing Team](https://members.iracing.com/membersite/member/LeagueView.do?league=15806){:target="_blank"} | |Training and more |
+|[Racers Elite \- Monthly Charity Series \(Fixed\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15808){:target="_blank"} |[Discord](https://discord.gg/JwDEKwz72X){:target="_blank"} |Join our Discord for Additional Information\! https://discord\.gg/JwDEKwz72X |
+|[Mid Pack Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15807){:target="_blank"} | |Street Stock Racing Series |
+|[Pidgin Racing Global](https://members.iracing.com/membersite/member/LeagueView.do?league=15811){:target="_blank"} | |Memes |
 
