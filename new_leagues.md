@@ -2,8 +2,6 @@
 
 | League Name | Discord | About |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|[dirt heads](https://members.iracing.com/membersite/member/LeagueView.do?league=15748){:target="_blank"} | | |
-|[FHP\-Funliga](https://members.iracing.com/membersite/member/LeagueView.do?league=15747){:target="_blank"} | | |
 |[High Performance Racing League Gen 4 Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15754){:target="_blank"} |[Discord](https://discord.gg/bKQxhFQhtN){:target="_blank"} |HPRL Gen 4 Sunday night fixed series\.  Come check us out on discord\.gg/bKQxhFQhtN for more info\! |
 |[Legend Cars Series National Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=15750){:target="_blank"} | | |
 |[Oliver White Testing](https://members.iracing.com/membersite/member/LeagueView.do?league=15752){:target="_blank"} | | |
@@ -47,4 +45,7 @@
 |[Racers Elite \- Monthly Charity Series \(Fixed\)](https://members.iracing.com/membersite/member/LeagueView.do?league=15808){:target="_blank"} |[Discord](https://discord.gg/JwDEKwz72X){:target="_blank"} |Join our Discord for Additional Information\! https://discord\.gg/JwDEKwz72X |
 |[Mid Pack Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=15807){:target="_blank"} | |Street Stock Racing Series |
 |[Pidgin Racing Global](https://members.iracing.com/membersite/member/LeagueView.do?league=15811){:target="_blank"} | |Memes |
+|[Faith Fueled Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15812){:target="_blank"} | |This group was created to build an environment where we build up each other both on the track and off it\. Sharing in our Faith in God and joy of racing the two combined fuels the sport We welcome other teams that share the same Faith and Values in Jesus to participate\#FaithFueledMotorspots |
+|[LBK Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15814){:target="_blank"} | | |
+|[sambrook shootout](https://members.iracing.com/membersite/member/LeagueView.do?league=15813){:target="_blank"} | | |
 
