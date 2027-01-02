@@ -28,7 +28,7 @@
 |[FMA](https://members.iracing.com/membersite/member/LeagueView.do?league=11768){:target="_blank"} |FMA John Dobias O'Reilly Series |39 |2163 |Fixed | | | | |
 |[RGR Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9913){:target="_blank"} |RGR BGN Series 2026\-27 |39 |2551 |Fixed |Dover Motor Speedway |Mon, January 04 08:00PM EST |Tue, January 05 01:00AM GMT |Tue, January 05 12:00PM AEDT |
 |[OTSS Contender Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14803){:target="_blank"} |Season 2 |37 |2624 | |Richmond Raceway |Thu, January 07 08:00PM EST |Fri, January 08 01:00AM GMT |Fri, January 08 12:00PM AEDT |
-|[Madness Racing League \(MRL\)](https://members.iracing.com/membersite/member/LeagueView.do?league=11268){:target="_blank"} |MRL's Gen\-4 Grand National |32 |2017 |Fixed | | | | |
+|[Madness Racing League \(MRL\)](https://members.iracing.com/membersite/member/LeagueView.do?league=11268){:target="_blank"} |MRL's Gen\-4 Grand National |32 |2017 |Fixed |Michigan International Speedway |Sat, January 09 08:29PM EST |Sun, January 10 01:29AM GMT |Sun, January 10 12:29PM AEDT |
 |[TDFW's Events Server](https://members.iracing.com/membersite/member/LeagueView.do?league=6850){:target="_blank"} |TDFW Thanksgiving Invitational 2026 |31 |2479 |Fixed | | | | |
 |[American Appalachian E\-Sports](https://members.iracing.com/membersite/member/LeagueView.do?league=14042){:target="_blank"} |AAES Grand National Series |27 |1741 |Fixed | | | | |
 |[Bushwacker Race Team](https://members.iracing.com/membersite/member/LeagueView.do?league=9770){:target="_blank"} |Bushwacker Grand National Series |27 |1966 | |Rockingham Speedway |Mon, January 04 07:00PM EST |Tue, January 05 12:00AM GMT |Tue, January 05 11:00AM AEDT |
@@ -46,9 +46,9 @@
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
 |--------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|-------|----|-----|-------------------------|---------------------------|---------------------------|----------------------------|
 |[New Year's Bash](https://members.iracing.com/membersite/member/LeagueView.do?league=13666){:target="_blank"} |2026 Mystic Mini Stock Tour |57 |2500 | | | | | |
+|[Northern Ohio Sim Racer Association](https://members.iracing.com/membersite/member/LeagueView.do?league=2797){:target="_blank"} |2026\-27 NOSRA Special Events |52 |1823 |Fixed | | | | |
 |[2026 Elite Winter Derby](https://members.iracing.com/membersite/member/LeagueView.do?league=2326){:target="_blank"} |2026 Winter Derby |47 |3057 |Fixed | | | | |
-|[Northern Ohio Sim Racer Association](https://members.iracing.com/membersite/member/LeagueView.do?league=2797){:target="_blank"} |2026\-27 NOSRA Special Events |38 |1771 |Fixed |Oswego Speedway |Fri, January 01 08:30PM EST |Sat, January 02 01:30AM GMT |Sat, January 02 12:30PM AEDT |
-|[Worn Out Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=652){:target="_blank"} |05 \- Worn Out Racers Legacy Friday's |24 |1582 |Fixed |Martinsville Speedway |Fri, January 01 08:15PM EST |Sat, January 02 01:15AM GMT |Sat, January 02 12:15PM AEDT |
+|[Worn Out Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=652){:target="_blank"} |05 \- Worn Out Racers Legacy Friday's |30 |1577 |Fixed | | | | |
 |[RJ Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=15557){:target="_blank"} |Road To Cup |18 |1933 |Fixed |North Wilkesboro Speedway |Fri, January 08 07:30PM EST |Sat, January 09 12:30AM GMT |Sat, January 09 11:30AM AEDT |
 |[THUNDERSTRUCK SUPER SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=5378){:target="_blank"} |Mini Stock Madness |15 |2267 | | | | | |
 |[Half Decent Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=12215){:target="_blank"} |Late Model Stocks |15 |1703 |Fixed | | | | |
@@ -98,6 +98,7 @@
 |[Racers Elite \- Wednesday O'Reilly Series \(Fixed\)](https://members.iracing.com/membersite/member/LeagueView.do?league=9180){:target="_blank"} |Racers Elite \- Fixed Late Model Stock Series \(Season 2\) |18 |2046 |Fixed | | | | |
 |[Appalachian Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=10860){:target="_blank"} |BRLM 2026 |17 |1649 | | | | | |
 |[SWAR](https://members.iracing.com/membersite/member/LeagueView.do?league=15504){:target="_blank"} |SWAR Southern Wisconsin Asphalt Racing |17 |1563 | |Myrtle Beach Speedway |Sun, January 03 08:30PM EST |Mon, January 04 01:30AM GMT |Mon, January 04 12:30PM AEDT |
+|[Weekend & Weeknight Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=15524){:target="_blank"} |Late Model Series \- Season 3 |17 |2089 |Fixed |North Wilkesboro Speedway |Fri, January 08 08:00PM EST |Sat, January 09 01:00AM GMT |Sat, January 09 12:00PM AEDT |
 |[Racing For Jesus Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=179){:target="_blank"} |2026 Winter CARS Tour |16 |2058 | |Nashville Fairgrounds Speedway |Thu, January 07 08:15PM EST |Fri, January 08 01:15AM GMT |Fri, January 08 12:15PM AEDT |
 |[Lone Wolf's Thursday Night Throwdown](https://members.iracing.com/membersite/member/LeagueView.do?league=15551){:target="_blank"} |Thursday Night LMS Thunder Series |14 |1616 | |South Boston Speedway |Thu, January 07 09:15PM EST |Fri, January 08 02:15AM GMT |Fri, January 08 01:15PM AEDT |
 |[National Short Track Series](https://members.iracing.com/membersite/member/LeagueView.do?league=14316){:target="_blank"} |NSTS Season 1 LMSC |12 |1686 | | | | | |

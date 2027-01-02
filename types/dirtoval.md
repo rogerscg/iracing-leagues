@@ -30,11 +30,11 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|-------|----|-----|-------------|--------|------|------|
+|------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------|-------|----|-----|----------------------------|---------------------------|---------------------------|----------------------------|
 |[Dirty Old Bastards Dirt Division](https://members.iracing.com/membersite/member/LeagueView.do?league=1898){:target="_blank"} |DOB Big Blocks Season 9 |72 |3204 |Open | | | | |
 |[Elite Dirt Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=14087){:target="_blank"} |SZN 4 EDRL Super DIRTcar Series Big Block Modifieds |56 |2997 | | | | | |
 |[CAN\-AM SIM RACING](https://members.iracing.com/membersite/member/LeagueView.do?league=13167){:target="_blank"} |Can\-Am DIRT 2026\-2027 |40 |2019 | | | | | |
-|[Hales Corners Speedway SIM Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4161){:target="_blank"} |Winter 26\-27 Big Block Modifieds |30 |2296 |Fixed | | | | |
+|[Hales Corners Speedway SIM Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4161){:target="_blank"} |Winter 26\-27 Big Block Modifieds |30 |2296 |Fixed |Kevin Harvick's Kern Raceway |Sun, January 03 07:45PM EST |Mon, January 04 12:45AM GMT |Mon, January 04 11:45AM AEDT |
 |[Southern Tier Elite Series](https://members.iracing.com/membersite/member/LeagueView.do?league=13454){:target="_blank"} |STES Season 2 |29 |2824 |Fixed | | | | |
 |[DOB SDW Big Blocks](https://members.iracing.com/membersite/member/LeagueView.do?league=3680){:target="_blank"} |2026 SDW Big Blocks |24 |4108 |Open | | | | |
 |[battle of the borders](https://members.iracing.com/membersite/member/LeagueView.do?league=3821){:target="_blank"} |2026\-27 big block |23 |2076 |Fixed | | | | |
@@ -63,10 +63,10 @@
 |[Trench Motorsports](https://members.iracing.com/membersite/member/LeagueView.do?league=14583){:target="_blank"} |Season 3 PLM |46 |2834 | | | | | |
 |[APPALACHIAN DIRT TOUR](https://members.iracing.com/membersite/member/LeagueView.do?league=14981){:target="_blank"} |PRO LATES SEASON 1 |45 |2230 | | | | | |
 |[RPES Pavement Elite Series](https://members.iracing.com/membersite/member/LeagueView.do?league=11710){:target="_blank"} |2026 RPES Trash Panda Graphix Dirt Late Model Series |39 |3418 |Fixed | | | | |
-|[APPALACHIAN DIRT TOUR](https://members.iracing.com/membersite/member/LeagueView.do?league=14981){:target="_blank"} |PRO LATE MODELS PRESENTED BY FLASH SIM SPORTS |36 |2200 | |Lucas Oil Speedway |Fri, January 01 08:59PM EST |Sat, January 02 01:59AM GMT |Sat, January 02 12:59PM AEDT |
+|[APPALACHIAN DIRT TOUR](https://members.iracing.com/membersite/member/LeagueView.do?league=14981){:target="_blank"} |PRO LATE MODELS PRESENTED BY FLASH SIM SPORTS |36 |2258 | |Kokomo Speedway |Fri, January 08 08:59PM EST |Sat, January 09 01:59AM GMT |Sat, January 09 12:59PM AEDT |
 |[BYGAWD \*\*\* TOUR](https://members.iracing.com/membersite/member/LeagueView.do?league=14864){:target="_blank"} |bygawd hell tour season 1 |33 |3801 | | | | | |
 |[H\.A\.D\.R\.A\.](https://members.iracing.com/membersite/member/LeagueView.do?league=14650){:target="_blank"} |HADRA |33 |3680 | | | | | |
-|[Hales Corners Speedway SIM Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4161){:target="_blank"} |Winter 26\-27 Pro Late Models |29 |2306 |Fixed | | | | |
+|[Hales Corners Speedway SIM Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=4161){:target="_blank"} |Winter 26\-27 Pro Late Models |29 |2306 |Fixed |Huset's Speedway |Sun, January 03 08:45PM EST |Mon, January 04 01:45AM GMT |Mon, January 04 12:45PM AEDT |
 |[VapourTrail Speedway Series](https://members.iracing.com/membersite/member/LeagueView.do?league=6456){:target="_blank"} |2026 Southern Cross Pro Late Model Tour |28 |2668 | | | | | |
 |[DIRTKARS PRO LATE MODEL SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=7932){:target="_blank"} |Season 13 Pro Late Models |27 |1431 | |Limaland Motorsports Park |Thu, January 07 09:00PM EST |Fri, January 08 02:00AM GMT |Fri, January 08 01:00PM AEDT |
 |[The Big Dance super series](https://members.iracing.com/membersite/member/LeagueView.do?league=14737){:target="_blank"} |26\-27 Pro\-Late Models |21 |1952 |Fixed | | | | |
@@ -76,7 +76,7 @@
 |[Côte\-Nord iRacing \- Terre Battue](https://members.iracing.com/membersite/member/LeagueView.do?league=11766){:target="_blank"} |Les Coureurs du Pré\-Dimanche \- Pro Late Model |17 |1661 |Fixed | | | | |
 |[Instigator Winter Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11652){:target="_blank"} |2026 HighLine Designz Pro Lates |16 |1535 | | | | | |
 |[DDD Presents: Dutch's Dirtier Dozen](https://members.iracing.com/membersite/member/LeagueView.do?league=15595){:target="_blank"} |Dutch's Dirter Dozen S1 |14 |1735 |Fixed | | | | |
-|[Race Nation Official](https://members.iracing.com/membersite/member/LeagueView.do?league=14561){:target="_blank"} |Mc graphics pro late model series |13 |2886 |Fixed | | | | |
+|[Race Nation Official](https://members.iracing.com/membersite/member/LeagueView.do?league=14561){:target="_blank"} |Mc graphics pro late model series |13 |2886 |Fixed |Eldora Speedway |Sun, January 03 07:27PM EST |Mon, January 04 12:27AM GMT |Mon, January 04 11:27AM AEDT |
 |[SimStock Racing League \- Dirt Series](https://members.iracing.com/membersite/member/LeagueView.do?league=15492){:target="_blank"} |SSRL Dirt Late Model Tour S1 |13 |1995 | | | | | |
 
 ### Dirt Late Model - Super
@@ -168,9 +168,8 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------|-------|----|-----|-------------------|---------------------------|---------------------------|----------------------------|
+|-----------------------------------------------------------------------------------------------------------------------------|-------------------------------|-------|----|-----|-------------------------|---------------------------|---------------------------|----------------------------|
 |[Dirty Old Bastards Dirt Division](https://members.iracing.com/membersite/member/LeagueView.do?league=1898){:target="_blank"} |DOB 410 Sprints Season 23 |92 |4747 |Open | | | | |
-|[TRL Super League](https://members.iracing.com/membersite/member/LeagueView.do?league=5340){:target="_blank"} |TRL 410 Sprintcar Championship 2026 |77 |3730 | | | | | |
 |[2026/27 ODSE QUALIFER SERIES](https://members.iracing.com/membersite/member/LeagueView.do?league=2595){:target="_blank"} |2026\-2027 Qualifying Series |62 |3855 | | | | | |
 |[Coast2Coast Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=3418){:target="_blank"} |C2C \- fixed 410 |44 |2705 |Open | | | | |
 |[Aussie Dirt Racing Series](https://members.iracing.com/membersite/member/LeagueView.do?league=8922){:target="_blank"} |SUMMER 410 WINGED SPRINTCARS |32 |2748 |Fixed | | | | |
@@ -178,7 +177,7 @@
 |[TCR Sprint Car Series](https://members.iracing.com/membersite/member/LeagueView.do?league=5905){:target="_blank"} |Season 6 |30 |3091 |Fixed | | | | |
 |[Silver Bullet Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8704){:target="_blank"} |SBR 410 SPRINTS |15 |2381 |Both | | | | |
 |[OTL Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=2587){:target="_blank"} |Pre\-Season PA Speedweek Series |13 |1890 | | | | | |
-|[Midwest Racing Fun League](https://members.iracing.com/membersite/member/LeagueView.do?league=9851){:target="_blank"} |Midwest Methanol Mafia |13 |1322 |Both | | | | |
+|[Midwest Racing Fun League](https://members.iracing.com/membersite/member/LeagueView.do?league=9851){:target="_blank"} |Midwest Methanol Mafia |13 |1322 |Both |Limaland Motorsports Park |Fri, January 08 11:20PM EST |Sat, January 09 04:20AM GMT |Sat, January 09 03:20PM AEDT |
 
 ### Dirt Street Stock
 
@@ -188,7 +187,6 @@
 |----------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|-------|----|-----|------------------------------------|---------------------------|---------------------------|----------------------------|
 |[Monsters of Dirt](https://members.iracing.com/membersite/member/LeagueView.do?league=3310){:target="_blank"} |MOD STREET STOCK \(Season 18\) |84 |4327 |Fixed | | | | |
 |[United Sim Racing Confederation](https://members.iracing.com/membersite/member/LeagueView.do?league=13335){:target="_blank"} |United Sim Racing Confederation 2026/2027 Season |67 |2743 |Fixed | | | | |
-|[Elite Dirt Sim League](https://members.iracing.com/membersite/member/LeagueView.do?league=15195){:target="_blank"} |EDSL SSD SERIES |55 |2824 |Fixed | | | | |
 |[Dirty South Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=11933){:target="_blank"} |Sunday Night Show Downs |53 |4568 |Fixed | | | | |
 |[Dirt Warrior Racing League \(DWRL presented by DWR\)](https://members.iracing.com/membersite/member/LeagueView.do?league=2763){:target="_blank"} |STREET FIGHTS S25 |44 |4312 |Fixed | | | | |
 |[PS Enduros](https://members.iracing.com/membersite/member/LeagueView.do?league=7139){:target="_blank"} |PS ENDUROS SEASON 8 |38 |4171 |Fixed |Federated Auto Parts Raceway at I-55 |Tue, January 05 08:30PM EST |Wed, January 06 01:30AM GMT |Wed, January 06 12:30PM AEDT |

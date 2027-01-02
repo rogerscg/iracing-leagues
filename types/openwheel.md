@@ -90,22 +90,18 @@
 |[iGPFun](https://members.iracing.com/membersite/member/LeagueView.do?league=637){:target="_blank"} |F4 \- 2027 Season 1 |49 |2834 |Open |Canadian Tire Motorsports Park |Sun, January 03 01:30PM EST |Sun, January 03 06:30PM GMT |Mon, January 04 05:30AM AEDT |
 |[IFF ESPORT FORMULA](https://members.iracing.com/membersite/member/LeagueView.do?league=12155){:target="_blank"} |IFF F4 CHAMPIONSHIP |47 |2205 | | | | | |
 |[Ozzie Thunder Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=14554){:target="_blank"} |Ozzie Thunder & C&M Consulting F4 Spring Season 3 |44 |1817 | | | | | |
-|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Split 1 |40 |2793 |Fixed | | | | |
 |[British F4 Esports Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=9004){:target="_blank"} |2026 |37 |5660 | | | | | |
 |[TP RACE League F4](https://members.iracing.com/membersite/member/LeagueView.do?league=15271){:target="_blank"} |F4 Preclasificatoria 2027 |35 |1998 | | | | | |
 |[Global Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=8258){:target="_blank"} |S12 F4 Challenge |35 |2068 |Both |Circuit des 24 Heures du Mans |Mon, January 04 07:30PM EST |Tue, January 05 12:30AM GMT |Tue, January 05 11:30AM AEDT |
-|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Split 2 |35 |1922 |Fixed | | | | |
 |[Sim Racers Group Tuesday Intermediate](https://members.iracing.com/membersite/member/LeagueView.do?league=11451){:target="_blank"} |2027 S1 \- Europe |33 |1490 |Fixed |Circuito de Navarra |Tue, January 05 08:58PM EST |Wed, January 06 01:58AM GMT |Wed, January 06 12:58PM AEDT |
 |[FIA F4 eSports Global Championship](https://members.iracing.com/membersite/member/LeagueView.do?league=11277){:target="_blank"} |2026 FIA F4 eSports Global Championship |30 |7614 | | | | | |
 |[RMPT](https://members.iracing.com/membersite/member/LeagueView.do?league=14528){:target="_blank"} |Summer Series \- F4 |30 |2156 | | | | | |
-|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Split 3 |30 |1627 |Fixed | | | | |
 |[Sim Racers Group Tuesday Intermediate](https://members.iracing.com/membersite/member/LeagueView.do?league=11451){:target="_blank"} |2026 S4 \- Global Mixed |29 |1382 |Fixed | | | | |
 |[Sim Racers Group Family Show](https://members.iracing.com/membersite/member/LeagueView.do?league=14032){:target="_blank"} |2026 Season 4 \- Family Show Mixed Global |25 |1443 | | | | | |
 |[ESR Casual](https://members.iracing.com/membersite/member/LeagueView.do?league=3457){:target="_blank"} |ESR Jule  F4 2026 |25 |1844 | | | | | |
 |[Sim Racers Group Sunday Funday](https://members.iracing.com/membersite/member/LeagueView.do?league=11412){:target="_blank"} |2026 |24 |1444 | | | | | |
 |[CLUBE DA VELOCIDADE](https://members.iracing.com/membersite/member/LeagueView.do?league=14506){:target="_blank"} |CDV \- T1/2026 \- FIA F4 |24 |2091 | | | | | |
 |[Esports Racing Canada](https://members.iracing.com/membersite/member/LeagueView.do?league=13095){:target="_blank"} |ERC Formula 4 GCT \| F4 CS S3 |24 |2179 |Both | | | | |
-|[ARA League Season 10](https://members.iracing.com/membersite/member/LeagueView.do?league=15717){:target="_blank"} |Split 4 |24 |1128 |Fixed | | | | |
 |[Sim Racers Group Family Show](https://members.iracing.com/membersite/member/LeagueView.do?league=14032){:target="_blank"} |2027 Season 1 \- Family Show Europe |22 |1649 | |Circuito de Navarra |Tue, January 05 08:58PM EST |Wed, January 06 01:58AM GMT |Wed, January 06 12:58PM AEDT |
 |[LIGA SERRUCHO](https://members.iracing.com/membersite/member/LeagueView.do?league=15092){:target="_blank"} |LIGA SERRUCHO FORMULA 4 |21 |1534 |Fixed | | | | |
 |[AFvRC](https://members.iracing.com/membersite/member/LeagueView.do?league=8081){:target="_blank"} |AF4VRC |20 |1951 |Fixed | | | | |
@@ -148,7 +144,7 @@
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
 |------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|-------|----|-----|----------------------------------|---------------------------|---------------------------|----------------------------|
-|[JPs Chump Kart](https://members.iracing.com/membersite/member/LeagueView.do?league=12775){:target="_blank"} |Chump Kart Season 4 |38 |1376 | | | | | |
+|[JPs Chump Kart](https://members.iracing.com/membersite/member/LeagueView.do?league=12775){:target="_blank"} |Chump Kart Season 4 |38 |1376 | |Texas Motor Speedway |Sat, January 02 08:50PM EST |Sun, January 03 01:50AM GMT |Sun, January 03 12:50PM AEDT |
 |[RSCS Indy Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=5561){:target="_blank"} |RSCS IRL S1 |37 |1561 |Fixed | | | | |
 |[UK FF1600 Esports Cup](https://members.iracing.com/membersite/member/LeagueView.do?league=10078){:target="_blank"} |2025 UK FF1600 Esports Cup |35 |4385 | | | | | |
 |[Copa Magna](https://members.iracing.com/membersite/member/LeagueView.do?league=11110){:target="_blank"} |Formula Cup 2026 |30 |2591 |Fixed | | | | |
@@ -183,12 +179,12 @@
 [Back to Top](#)  
 
 | League Name | Season | Drivers | SoF | Setup | Upcoming Race | New York | London | Sydney |
-|---------------------------------------------------------------------------------------------------------------------------|-------------------------------|-------|----|-----|-------------------------|---------------------------|---------------------------|----------------------------|
+|---------------------------------------------------------------------------------------------------------------------------|-------------------------------|-------|----|-----|---------------------------|---------------------------|---------------------------|----------------------------|
 |[BTR TV \- Historic F1 Masters](https://members.iracing.com/membersite/member/LeagueView.do?league=12110){:target="_blank"} |Season 2/2026 |33 |2257 | | | | | |
 |[The Daredevil Series](https://members.iracing.com/membersite/member/LeagueView.do?league=9822){:target="_blank"} |DAREDEVIL SERIES SEASON 8 |30 |2450 | | | | | |
 |[Retro CART League](https://members.iracing.com/membersite/member/LeagueView.do?league=8719){:target="_blank"} |Season 17 \(Lotus 79\) |23 |1128 |Fixed | | | | |
 |[Worn Out Racers](https://members.iracing.com/membersite/member/LeagueView.do?league=652){:target="_blank"} |04 \- Thursday Night Lotus 79's |20 |1403 |Fixed |Silverstone Circuit |Thu, January 07 07:55PM EST |Fri, January 08 12:55AM GMT |Fri, January 08 11:55AM AEDT |
-|[Retro CART League](https://members.iracing.com/membersite/member/LeagueView.do?league=8719){:target="_blank"} |Season 18 \(Lotus 79\) |13 |1146 |Fixed |Long Beach Street Circuit |Fri, January 01 07:00PM EST |Sat, January 02 12:00AM GMT |Sat, January 02 11:00AM AEDT |
+|[Retro CART League](https://members.iracing.com/membersite/member/LeagueView.do?league=8719){:target="_blank"} |Season 18 \(Lotus 79\) |18 |1237 |Fixed |Indianapolis Motor Speedway |Fri, January 08 07:00PM EST |Sat, January 09 12:00AM GMT |Sat, January 09 11:00AM AEDT |
 
 ### McLaren MP4-30
 

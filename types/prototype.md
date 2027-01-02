@@ -56,4 +56,5 @@
 |[SRF Weekend Warriors](https://members.iracing.com/membersite/member/LeagueView.do?league=1566){:target="_blank"} |2026S4 SRF WW |69 |3163 |Open | | | | |
 |[SRF Weekend Warriors](https://members.iracing.com/membersite/member/LeagueView.do?league=1566){:target="_blank"} |2027 S1 SRF WW |42 |2945 |Open |Oulton Park Circuit |Sun, January 03 01:40PM EST |Sun, January 03 06:40PM GMT |Mon, January 04 05:40AM AEDT |
 |[///OGRL Old Guy Racing League](https://members.iracing.com/membersite/member/LeagueView.do?league=9339){:target="_blank"} |SRF Rookie Road Season 1 |20 |1651 |Both | | | | |
+|[West Coast Racing](https://members.iracing.com/membersite/member/LeagueView.do?league=8093){:target="_blank"} |S20 Friday Night SRF |13 |2047 |Open |Road America |Fri, January 08 09:00PM EST |Sat, January 09 02:00AM GMT |Sat, January 09 01:00PM AEDT |
 
